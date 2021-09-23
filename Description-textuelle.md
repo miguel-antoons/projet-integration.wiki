@@ -7,3 +7,4 @@ Logiciel de scan implémenté dans un frigo avec plusieurs fonctionnalités :
 - Mesurer le temps pendant lequel la lumière est allumée (ducoup temps d'utilisation du frigo)
 - Mesurer la consommation électrique de celui-ci
 - Créer une appli et non un site web de monitoring
+- (Si on a le temps, proposer des recettes avec les aliments stocker)
