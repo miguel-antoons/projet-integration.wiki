@@ -1,6 +1,6 @@
 **Wiki**
 
-* [Home](https://github.com/Miguel-Antoons/projet_webdev/wiki)
-* [User stories](https://github.com/Miguel-Antoons/projet_webdev/wiki/User-Stories)
-* [Choix des technologies](https://github.com/Miguel-Antoons/projet_webdev/wiki/Choix-technologie)
-* [Sources](https://github.com/Miguel-Antoons/projet_webdev/wiki/Sources)
+* [Projet](https://github.com/miguel-antoons/projet-integration/wiki)
+  -[Description textuelle](https://github.com/miguel-antoons/projet-integration/Description textuelle)
+  -[Maquettes](https://github.com/miguel-antoons/projet-integration/Maquettes)
+  -[Liste des contraintes techniques éventuelles](https://github.com/miguel-antoons/projet-integration/Liste des contraintes techniques éventuelles)
