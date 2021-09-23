@@ -4,3 +4,6 @@ Logiciel de scan implémenté dans un frigo avec plusieurs fonctionnalités :
 - Récupération des dates de péremption des aliments
 - Alertes régulières sur l'état des aliments
 - Analyse de la qualité de l'air/température du frigo
+- Mesurer le temps pendant lequel la lumière est allumée (ducoup temps d'utilisation du frigo)
+- Mesurer la consommation électrique de celui-ci
+- Créer une appli et non un site web de monitoring
