@@ -8,3 +8,6 @@ Logiciel de scan implémenté dans un frigo avec plusieurs fonctionnalités :
 - Mesurer la consommation électrique de celui-ci
 - Créer une appli et non un site web de monitoring
 - (Si on a le temps, proposer des recettes avec les aliments stocker)
+
+Un scan avec deux options, une pour ajouter des aliments et une pour enlever des aliments.
+A l'aide d'une détection par camera, l'aliment est identifié et l'utilisateur détermine si il l'ajoute ou l'enlève.
