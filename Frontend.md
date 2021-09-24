@@ -11,6 +11,7 @@ Pour le langage de développement sur android plusieurs solutions se proposent, 
 > * C#  
 
 Bien que le Java est toujours le langage le plus populaire sur Android, nous avons opté pour Kotlin. Kotlin est un langage utilisé dans beaucoup de domaines dans l'informatique. Le langage est assez recent (2011) par rapport aux autres langages proposés et est open source ce qui donne des grands avantages au niveau développement et sécurité du langage. C'est également le langage conseillé par Google pour le développement d'application sur Android.  
+  
 Kotlin a été développé par JetBrains avec pour but de créer une version améliorée du langage Java. Ceci a eu pour conséquence que Kotlin est un langage avec plus de fonctionnalités et qui résout pas mal de problèmes par rapport à Java.  
 Pour l'optimisation de l'application c++ est le meilleur si on maitrise bien le langage. Dans le cas contraire, Kotlin est une très bonne, voire la meilleur alternative.  
   
