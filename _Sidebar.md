@@ -1,12 +1,71 @@
-**Wiki**
+**Projet**
+* [Description](https://github.com/miguel-antoons/projet-integration/wiki/Description-textuelle)
+* [Maquettes](https://github.com/miguel-antoons/projet-integration/wiki/Maquette)
+* [Contraintes]()
 
-* [Liens](https://github.com/miguel-antoons/projet-integration/wiki/Liens)
+**Client**
+* [Description](https://github.com/miguel-antoons/projet-integration/wiki/Client)
+* [Utilisateurs Cibles]()
+* [Réunions]()
+* [Notes]()
 
-* [Projet](https://github.com/miguel-antoons/projet-integration/wiki)
-> - [Description textuelle](https://github.com/miguel-antoons/projet-integration/wiki/Description-textuelle)
-> - [Maquette](https://github.com/miguel-antoons/projet-integration/wiki/Maquette)
+**Backlog**
+* [Types d'Utilisateurs]()
+* [User Stories]()
 
-* [Client](https://github.com/miguel-antoons/projet-integration/wiki/Client)
+**Intégration**
+* [Intégration]()
 
+**Technologies**
+* [Backend]()
+* [Frontend]()
+* [Hardware]()
 
- 
+**Architecture**
+* [Construction]()
+* [Bonnes Pratiques]()
+* [Back-end]()
+* [Database]()
+* [API]()
+
+**Testing**
+* [Unitaires]()
+* [Intégration]()
+* [End 2 end]()
+
+**Sécurité**
+* []()
+
+**DevOps**
+* []()
+
+**GDPR**
+* []()
+
+**RSE**
+* []()
+
+**À mettre en avant**
+* []()
+
+**Installation**
+* [Manuel]()
+
+**Ressources**
+* [Liens]()
+
+**Résumés personnels**
+* [Alexis]()
+* [Eliott]()
+* [Mathis]()
+* [Maxime]()
+* [Merwane]()
+* [Miguel]()
+
+### Sprints
+
+**Sprint 1**
+* [Sprint Planning]()
+* [Daily Scrum]()
+* [Sprint Review]()
+* [Sprint Retrospective]()
