@@ -2,9 +2,9 @@
 
 ## Description du client
 
-Ce projet est conçu pour un étudiant wallon qui kot à Bruxelles dans le cadre de ses études, il effectue souvent des trajets entre son kot et l'ichec car il est aussi membre de leur club : ICHEC Junior Consult . Avec le temps il c'est rendu compte qu'il ne pouvait pas vérifier ses aliments dans son frigo car très occupée. 
+Ce projet est conçu pour un étudiant wallon de 23 ans  qui kot à Stockel. En plus de ses études, il est aussi membre de la plus grande association du campus : ICHEC Junior Consult . Par soucis d'organisation, il fait ses courses en début de semaine, mais n'ayant pas la possibilité de passer beaucoup de temps chez lui, il arrive qu'il oublie de consommer ses aliments avant la date conseillée. 
 
-C'est pour cela qu'il a fait appelle à nous il aimerait un moyen de surveiller son frigo, ainsi que l'état de celui-ci.
+De ce fait, notre client nous a contacté pour concevoir un moyen d'autogestion de son frigo. 
 
 ## Description des utilisateurs cibles
 
