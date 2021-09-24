@@ -4,11 +4,11 @@ Pour le backend nous avons décidé d'utiliser le micro framework open-source  *
 
 * Nous avons de meilleures connaissances du python avec le cours de DEV2 de deuxième , ce qui nous donne envie de rester dans un environnement Python.
 * Nous avons déja une expérience de Flask en tant que Backend puisque nous l'avons utilisé dans notre projet de DEV3 de deuxième.
-*c'est un framework pour de petits sites/application comme notre cas.
-*Serveur Web intégrer (Pas besoin installer Apache ou autre), donc nous pouvons effectuer nos tests directement dessus.
+* C'est un framework pour de petits sites/application comme notre cas.
+* Serveur Web intégrer (Pas besoin installer Apache ou autre), donc nous pouvons effectuer nos tests directement dessus.
 
 
-Bien sur nous aurions pu choisir d'autre langage de backend telle le PHP, Node.js ... . Mais nous somme fortement attachée au python qui est un  langage en croissance.
+Bien sûr nous aurions pu choisir d'autre langage de backend telle le PHP, Node.js ... . Mais nous sommes fortement attachées au python qui est un  langage en croissance.
 
 Le PHP est un langage qui à fait ses preuves en Backend durant tant années, mais le python est de plus en plus populaires et utilisée.
 
