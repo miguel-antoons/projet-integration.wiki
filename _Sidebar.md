@@ -20,7 +20,7 @@
 
 **Technologies**
 * [Backend](https://github.com/miguel-antoons/projet-integration/wiki/Technologie-Backend)
-* [Frontend]()
+* [Frontend](https://github.com/miguel-antoons/projet-integration/wiki/Frontend)
 * [Hardware]()
 
 **Architecture**
