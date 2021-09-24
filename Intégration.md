@@ -1,0 +1,2 @@
+# Intégration 
+L'aspect intégration de ce projet est l'ajout d'un scanneur externe qui permettra de scanner le code barre du produit, l'envoyer à l'application qui rajoutera et traitera les données du produit.
