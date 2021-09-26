@@ -10,6 +10,29 @@ Voici les différentes fonctionnalités dont sera composer notre projet :
  * Analyse de la qualité de l'air/température du frigo
  * Mesurer le temps pendant lequel la lumière est allumée (du coup temps d'utilisation du frigo)
 
-Le projet permettra à l’utilisateur de recevoir les informations des éléments de son frigo et l'état de son frigo lui-même
+Le projet permettra à l’utilisateur de recevoir les informations des éléments de son frigo et l'état de son frigo lui-même partout où il va avec notre application. 
+
+L'utilisateur pourra avoir une liste d'information concernant ses aliments comme : 
+
+> * le pays de l'aliment
+> * le fabriquant de l'aliment
+
+> * le nom de l'aliment
+> * le poid de l'aliment
+> * la date de préremption
+
+À l'aide d'une machine que nous configurerons l'utilisateur aura aussi la possibilité de voir l'état de son frigo telle que :
+
+> * l'humidité contenue dans le frigo
+> * la température du frigo
+> * La lumière qui permetterais de mesurer son temps de fonctionnement pour savoir du coup temps d'utilisation du frigo
+
+
+
+
+
+
+
+
 
 
