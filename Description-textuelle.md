@@ -51,7 +51,7 @@ L'utilisateur pourra surveiller toutes les informations envoyées par le rasberr
 
 Notre utilisateur pourra retrouver : 
 
-**Aliments : **
+**Aliments :**
 
 * une liste d'information concernant ses aliments
 
@@ -60,7 +60,7 @@ Notre utilisateur pourra retrouver :
 * une zone avec les informations sur la température
 * une zone avec les informations sur l’humidité
 
-**Lumière : **
+**Lumière :**
 
 * les informations sur l'utilisation du frigo
 
