@@ -27,9 +27,13 @@ L'utilisateur pourra avoir une liste d'information concernant ses aliments comme
 > * la température du frigo
 > * La lumière qui permetterais de mesurer son temps de fonctionnement pour savoir du coup temps d'utilisation du frigo
 
+La machine sera relier à l'application qui permettras de recevoir les informations en temps réel.
 
+## Logo
 
+Nous avons opté pour une représentation d'un frigo connectée (intelligent) qui représente notre projet, le fait de pouvoir accéder n'importe ou aux éléments de notre frigo est représenté via une image de wifi centrale.
 
+![SmartFridge Logo](https://cdn.discordapp.com/attachments/888370003504689152/891639599049351168/logo.png)
 
 
 
