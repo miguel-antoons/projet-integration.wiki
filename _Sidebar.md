@@ -7,7 +7,7 @@
 
 **Client**
 * [Description](https://github.com/miguel-antoons/projet-integration/wiki/Client)
-* [Utilisateurs Cibles]()
+* [Utilisateurs Cibles](https://github.com/miguel-antoons/projet-integration/wiki/Utilisateurs-Cibles)
 * [Réunions]()
 * [Notes]()
 
