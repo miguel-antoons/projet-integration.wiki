@@ -19,11 +19,11 @@ L'utilisateur pourra avoir une liste d'information concernant ses aliments comme
 > * le poids de l'aliment
 > *  la date limite de consommation
 
-À l'aide d'une machine que nous configurerons l'utilisateur aura aussi la possibilité de voir l'état de son frigo tel que :
+À l'aide d'une machine que nous configurerons, l'utilisateur aura aussi la possibilité de voir l'état de son frigo tel que :
 
 > * l'humidité contenue dans le frigo
 > * la température du frigo
-> * La lumière qui permetterait de mesurer son temps de fonctionnement pour savoir du coup temps d'utilisation du frigo
+> * la lumière qui permettrai de mesurer son temps de fonctionnement pour savoir du coup temps d'utilisation du frigo
 
 La machine sera reliée à l'application qui permettra de recevoir les informations en temps réel.
 
@@ -31,19 +31,19 @@ La machine sera reliée à l'application qui permettra de recevoir les informati
 
 ### Partie Physique
 
-La pièce mère de notre projet est **un Raspberry pie **que nous utiliserons comme scanner, capteur humidité et lumière et mesure de températures.
+La pièce mère de notre projet est **un Raspberry pi** que nous utiliserons comme scanner, capteur humidité et lumière et mesure de températures.
 
 ![Frigo intélligent](https://cdn.discordapp.com/attachments/888370003504689152/891692169017057381/shema_de_frigo.png)
 
 
-Dans le frigo vous retrouverez le rasberry pie avec ses composants : 
+Dans le frigo vous retrouverez le rasberry pi avec ses composants : 
 
 > * Un scanner : Tous les produits seront scanner pour y récupérer les données
-> * Un capteur de température et humidité : Nous permet de surveiller l'état du Frigo
+> * Un capteur de température et humidité : Nous permet de surveiller l'état du frigo
 > * Capteur de lumière : Mesure le temps utilisations du frigo
 
 
-Toutes les données récupérées par le rasberry pie seront envoyées sur notre serveur web et stocké dans une base de données.
+Toutes les données récupérées par le rasberry pi seront envoyées sur notre serveur web et stocké dans une base de données.
 
 ### Partie Logiciel
 
@@ -67,7 +67,7 @@ Notre utilisateur pourra retrouver :
 
 ## Logo
 
-Nous avons opté pour une représentation d'un frigo connecté (intelligent) qui représente notre projet, le fait de pouvoir accéder n'importe ou aux éléments de notre frigo est représenté via une image de WiFi centrale.
+Nous avons opté pour une représentation d'un frigo connecté (intelligent) qui représente notre projet, le fait de pouvoir accéder n'importe où aux éléments de notre frigo est représenté via une image de WiFi centrale.
 
 ![SmartFridge Logo](https://cdn.discordapp.com/attachments/888370003504689152/891639599049351168/logo.png)
 
