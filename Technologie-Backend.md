@@ -14,9 +14,9 @@ Le PHP est un langage qui à fait ses preuves en Backend durant tant années, ma
 
 ![python vs php](https://www.guru99.com/images/1/122118_0442_PythonVsPHP2.png)
 
-Flask ou Django: 
+## Flask ou Django
 
-Tous d'abord  Flask est plus simple d'utilisation et est pratique pour des petites applications. Ensuite nous avons un contrôle total sur la construction de l'application pendant la phase de développement, un serveur est directement intégré ainsi que les tests unitaires. Enfin le framework est beaucoup plus léger avec des fonctionnalités minimalistes, nous devons travailler avec des bases de données qui utilise des requêtes SQL ce qui nous convient puisque nous utilisons MySQL.
+Tout d'abord  Flask est plus simple d'utilisation et est pratique pour des petites applications. Ensuite nous avons un contrôle total sur la construction de l'application pendant la phase de développement, un serveur est directement intégré ainsi que les tests unitaires. Enfin le framework est beaucoup plus léger avec des fonctionnalités minimalistes, nous devons travailler avec des bases de données qui utilise des requêtes SQL ce qui nous convient puisque nous utilisons MySQL.
 
 Tandis que Django nous offre moins  adapté pour de petite application, il utilise un système ORM qui permet de travailler avec  plusieurs bases de données ce qui ne nous conviens pas.
 
