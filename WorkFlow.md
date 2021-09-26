@@ -4,7 +4,7 @@ Dans le cadre d'une intégration continue, nous avons décidé d'utiliser le wor
 
 Ce workflow utilise deux branches au lieu d'une seule branche principale,  _main_ pour sauvegarder l'historique du projet et _develop_ afin d'intégrer les différentes fonctionnalités. 
 
-## Initialistion du workflow:
+## Initialisation du workflow:
 
 Nous devons d'abord créer la branche _develop_ à l'aide des commandes suivantes :
 `git branch develop`
@@ -22,7 +22,7 @@ Une fois la feature terminée, il suffit de la merge avec les commandes suivante
 `git checkout develop`
 `git merge feature_branch`
 
-En tant normal, nous devrons également travailler avec une branche release mais nous n'allons pas le faire car notre projet n'est pas assez conséquent pour qu'une telle utilisation ait du sens. Nous allons donc nous limiter aux branches _Hotfix_ qui permettent une correction de bugs rapide.
+En temps normal, nous devrons également travailler avec une branche release, mais nous n'allons pas le faire, car notre projet n'est pas assez conséquent pour qu'une telle utilisation ait du sens. Nous allons donc nous limiter aux branches _Hotfix_ qui permettent une correction de bugs rapide.
 
 Pour utiliser les branches _Hotfix_, il suffit de taper :
 `git checkout main`
