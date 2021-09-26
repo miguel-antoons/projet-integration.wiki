@@ -36,7 +36,7 @@ La machine sera relier à l'application qui permettras de recevoir les informati
 
 ## Logo
 
-Nous avons opté pour une représentation d'un frigo connectée (intelligent) qui représente notre projet, le fait de pouvoir accéder n'importe ou aux éléments de notre frigo est représenté via une image de wifi centrale.
+Nous avons opté pour une représentation d'un frigo connecté (intelligent) qui représente notre projet, le fait de pouvoir accéder n'importe où aux éléments de notre frigo est représenté via une image de wifi centrale.
 
 ![SmartFridge Logo](https://cdn.discordapp.com/attachments/888370003504689152/891639599049351168/logo.png)
 
