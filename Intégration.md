@@ -2,7 +2,7 @@
 
 * Scanneur de code barre
 * capteur de température 
-* capteur de d'humidité
+* capteur d'humidité
 
 L'aspect intégration de ce projet est l'ajout d'un scanneur externe qui permettra de scanner le code barre du produit. Le client indiquera grâce à un bouton qui se trouve sur le boitier du scanneur, si il veut rajouter ou supprimer le produit du frigo/placard. Le raspberry enverra un signal à l'application (en passant par le wifi) pour lui envoyé le numéro du code barre, ainsi que le mode demandé (Ajout ou suppression du produit).
 
