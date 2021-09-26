@@ -1,6 +1,6 @@
 # Intégration 
 
-Pour ce projet, il nous est demandé d'intégrer le plus possible de la matière vue au cours de ces 3 années à l'Ephec. Ci-dessous, une liste regroupant les différents élépments d'intégration dans notre projet.
+**Pour ce projet, il nous est demandé d'intégrer le plus possible de la matière vue au cours de ces 3 années à l'Ephec. Ci-dessous, une liste regroupant les différents élépments d'intégration dans notre projet.**
 
 ## Électronique
 
