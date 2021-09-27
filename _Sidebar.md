@@ -12,12 +12,12 @@
 * [Notes](https://github.com/miguel-antoons/projet-integration/wiki/Notes-R%C3%A9unions)
 
 **Backlog**
-* [Types d'Utilisateurs]()
+* [Types d'Utilisateurs](https://github.com/miguel-antoons/projet-integration/wiki/Personas)
 * [User Stories](https://github.com/miguel-antoons/projet-integration/wiki/User-Stories)
 * [Technical Tasks](https://github.com/miguel-antoons/projet-integration/wiki/Technical-Tasks)
 
 
-**US Personelle**
+**US Personelles**
 
 * [US Alexis](https://github.com/miguel-antoons/projet-integration/wiki/US-Alexis)
 * [US Eliott](https://github.com/miguel-antoons/projet-integration/wiki/US-Eliott)
@@ -37,14 +37,14 @@
 **Architecture**
 * [Construction](https://github.com/miguel-antoons/projet-integration/wiki/Architecture---Construction)
 * [Bonnes Pratiques](https://github.com/miguel-antoons/projet-integration/wiki/Bonnes-Pratiques)
-* [Back-end]()
-* [Database]()
-* [API]()
+* [Back-end](https://github.com/miguel-antoons/projet-integration/wiki/Architecture---Back-End)
+* [Database](https://github.com/miguel-antoons/projet-integration/wiki/Architecture---Database)
+* [API](https://github.com/miguel-antoons/projet-integration/wiki/Architecture---API)
 
 **Testing**
-* [Unitaires]()
-* [Intégration]()
-* [End 2 end]()
+* [Unitaires](https://github.com/miguel-antoons/projet-integration/wiki/Tests-Unitaires)
+* [Intégration](https://github.com/miguel-antoons/projet-integration/wiki/Tests-Int%C3%A9gration)
+* [End 2 end](https://github.com/miguel-antoons/projet-integration/wiki/Tests---end2end)
 
 **Sécurité**
 * []()
@@ -62,23 +62,23 @@
 * []()
 
 **Installation**
-* [Manuel]()
+* [Manuel](https://github.com/miguel-antoons/projet-integration/wiki/Manuel-Installation)
 
 **Ressources**
-* [Liens]()
+* [Liens](https://github.com/miguel-antoons/projet-integration/wiki/Ressources)
 
 **Résumés personnels**
-* [Alexis]()
-* [Eliott]()
-* [Mathis]()
-* [Maxime]()
-* [Merwane]()
-* [Miguel]()
+* [Alexis](https://github.com/miguel-antoons/projet-integration/wiki/R%C3%A9sum%C3%A9-Personnel---Alexis)
+* [Eliott](https://github.com/miguel-antoons/projet-integration/wiki/R%C3%A9sum%C3%A9-personnel-Eliott)
+* [Mathis](https://github.com/miguel-antoons/projet-integration/wiki/R%C3%A9sum%C3%A9-Personnel-Mathis)
+* [Maxime](https://github.com/miguel-antoons/projet-integration/wiki/R%C3%A9sum%C3%A9-Personnel-Maxime)
+* [Merwane](https://github.com/miguel-antoons/projet-integration/wiki/R%C3%A9sum%C3%A9-Personnel-Merwane)
+* [Miguel](https://github.com/miguel-antoons/projet-integration/wiki/R%C3%A9sum%C3%A9-Personnel-Miguel)
 
 ### Sprints
 
 **Sprint 1 - Eliott Scrum Master - Mathis Product Owner**
 * [Sprint Planning](https://github.com/miguel-antoons/projet-integration/wiki/Sprint-Planning-1)
-* [Daily Scrum]()
-* [Sprint Review]()
-* [Sprint Retrospective]()
+* [Daily Scrum](https://github.com/miguel-antoons/projet-integration/wiki/Sprint-1---Daily-Scrum)
+* [Sprint Review](https://github.com/miguel-antoons/projet-integration/wiki/Sprint-1---Sprint-Review)
+* [Sprint Retrospective](https://github.com/miguel-antoons/projet-integration/wiki/Sprint-1---Sprint-Retrospective)
