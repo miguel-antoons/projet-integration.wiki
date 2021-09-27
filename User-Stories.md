@@ -1,5 +1,5 @@
-# User Stories
-## **US01 : Ajout et suppression d'aliments**
+## User Stories
+### **US01 : Ajout et suppression d'aliments**
   
   **:arrow_down_small:**  **Kano :** `Basique`  
 
@@ -28,7 +28,7 @@ Je veux également avoir la possibilité de le supprimer.
 - Je peux cliquer sur **-** afin de supprimer un élément ou diminuer la quantité de l'aliment.
 - Je peux modifier les données d'un aliment en cliquant sur celui-ci.
 
-## **US02 : Sauvegarde des aliments**
+### **US02 : Sauvegarde des aliments**
 
 **:arrow_down_small:**  **Kano :** `Basique`
 
@@ -52,7 +52,7 @@ En tant qu'utilisateur, je veux pouvoir visualiser la liste des aliments que j'a
   
 - Je peux quitter ma session et revenir dessus et constater que ma liste n'a pas bougée.
 
-## **US03 : Ajout automatique et scan**
+### **US03 : Ajout automatique et scan**
 
 **:arrow_down_small:**  **Kano :** `Performance`
 
@@ -79,7 +79,7 @@ En tant qu'utilisateur, je veux pouvoir scanner le code barre d'un aliment et qu
 - Je peux scanner un produit et celui-ci apparaît dans ma liste
 - Les informations reprisent par le scan sont correctes et sont composées du nom, de la quantité et de la date de péremption du produit, les ingrédients et les valeurs nutritionnelles.
 
-## **US04 : Notifications**
+### **US04 : Notifications**
 
 **:arrow_down_small:**  **Kano :** `Basique`
 
@@ -102,7 +102,7 @@ En tant qu'utilisateur, je veux pouvoir recevoir des notifications lorsqu'un pro
   
 - Je peux recevoir une notification sur mon téléphone lorsque j'ai un produit dans ma liste qui approche de sa date de péremption.
 
-## **US05 : Trier**
+### **US05 : Trier**
 
 **:arrow_down_small:**  **Kano :** `Enthousiaste`
 
@@ -130,7 +130,7 @@ En tant qu'utilisateur, je veux pouvoir trier ma liste d'aliments par catégorie
 - Lorsque j'ajoute manuellement un produit on me demande d'entrer la catégorie du produit.
 - Lorsque je scan automatiquement un produit, il reçoit la catégorie appropriée.
 
-## **US06 : Paramètres**
+### **US06 : Paramètres**
 
 **:arrow_down_small:**  **Kano :** `Enthousiaste`
 
@@ -157,7 +157,7 @@ En tant qu'utilisateur, je veux pouvoir modifier des paramètres de mon app tel 
 - Je peux modifier mes données personnelles.
 - Je peux mettre mon application en anglais ou français.
 
-## **US07 : Jummelage**
+### **US07 : Jummelage**
 
 **:arrow_down_small:**  **Kano :** `Performance`
 
@@ -181,7 +181,7 @@ En tant qu'utilisateur, je veux pouvoir jumeler mon frigo à mon application mob
   
 - To be determined !
 
-## **US08 : Statistiques**
+### **US08 : Statistiques**
 
 **:arrow_down_small:**  **Kano :** `Enthousiaste`
 
@@ -206,7 +206,7 @@ En tant qu'utilisateur, je veux pouvoir visualiser quelques statistiques sur mon
   
 - Je peux visualiser l'humidité en direct de mon frigo ainsi que la température.
 
-## **US09 : AppStore**
+### **US09 : AppStore**
 
 **:arrow_down_small:**  **Kano :** `Performance`
 
@@ -230,7 +230,7 @@ En tant qu'utilisateur, je veux pouvoir télécharger l'application SmartFridge 
   
 - L'application est disponible sur l'AppStore et est fonctionelle.
 
-## **US10 : PlayStore**
+### **US10 : PlayStore**
 
 **:arrow_down_small:**  **Kano :** `Performance`
 
