@@ -8,7 +8,7 @@ Après de nombreuses discussions sur Discord ces derniers jours, nous avons déc
 Ensuite, **Python** sera utilisé pour le Raspberry. Pour ce qui est de la base de données, nous allons utiliser le système de gestion de base de données **MongoDB** (NoSQL). Nous préférons ne pas utiliser Posgres car celui-ci est plutôt dédié à une utilisation WEB. Enfin, **Flask** sera utilisé pour le backend et Kotline pour le frontend.
 
 Pour ce qui est du jumelage entre le Raspberry et l’application mobile, une des opportunités qui s’ouvre à nous est d’utiliser la connexion sans fil, le **Bluetooth**. Cette idée est encore en cours de réflexion par tous les membres du projet.   
-Dans un deuxième temps, nous avons calculé la vélocité de chaque User Story grâce au site web [Scrum Poker Online](https://www.scrumpoker-online.org/en/). La vélocité totale (US et TT) s’élève à **89,5**. L’US01, US02 et US03 ont été déplacées dans le Sprint Backlog. Les rôles ont été assigné pour chacune d’elles.  
+Dans un deuxième temps, nous avons calculé la vélocité de chaque User Story grâce au site web [Scrum Poker Online](https://www.scrumpoker-online.org/en/). La vélocité totale (US et TT) s’élève à **89,5**. De plus, l’US01, US02 et US03 ont été déplacées dans le Sprint Backlog. Les rôles ont été assigné pour chacune d’elles.  
 
 > **Choses importantes :**
 
