@@ -1,4 +1,4 @@
-# Utilisateurs Cibles
+# Utilisateurs cibles
 
 Les utilisateurs cibles pour ce projet sont nombreuses. Allant d'étudiants vivant ensemble dans un kot jusqu'à des personnes agés vivant seuls dans une maison. En effet, à partir du moment où la gestion du frigo est un peu plus difficile, ce projet peut être utile. Grâce à ce projet, des étudiants pourront mieux voir ce qui est à eux dans un frigo, et également eviter que les aliments deviennent mauvais. Pour d'autres personnes vivant seuls, la gestion de la quantité des aliments se veut parfois difficile. Avec ce projet, ces derniers auront un meilleur aperçu des ce qui se trouve dans leur frigo et quand ça périme.  
   
