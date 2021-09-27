@@ -78,7 +78,7 @@
 ### Sprints
 
 **Sprint 1 - Eliott**
-* [Sprint Planning]()
+* [Sprint Planning](https://github.com/miguel-antoons/projet-integration/wiki/Sprint-Planning-1)
 * [Daily Scrum]()
 * [Sprint Review]()
 * [Sprint Retrospective]()
