@@ -16,6 +16,16 @@
 * [User Stories](https://github.com/miguel-antoons/projet-integration/wiki/User-Stories)
 * [Technical Tasks](https://github.com/miguel-antoons/projet-integration/wiki/Technical-Tasks)
 
+
+**US Personelle**
+
+* [US Alexis](https://github.com/miguel-antoons/projet-integration/wiki/US Alexis)
+* [US Eliott](https://github.com/miguel-antoons/projet-integration/wiki/US Eliott)
+* [US Mathis](https://github.com/miguel-antoons/projet-integration/wiki/US Mathis)
+* [US Maxime](https://github.com/miguel-antoons/projet-integration/wiki/US Maxime)
+* [US Merwane](https://github.com/miguel-antoons/projet-integration/wiki/US Merwane)
+* [US Miguel](https://github.com/miguel-antoons/projet-integration/wiki/US Miguel)
+
 **Intégration**
 * [Intégration](https://github.com/miguel-antoons/projet-integration/wiki/Int%C3%A9gration)
 
