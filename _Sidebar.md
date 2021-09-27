@@ -77,7 +77,7 @@
 
 ### Sprints
 
-**Sprint 1 - Eliott**
+**Sprint 1 - Eliott Scrum Master - Mathis Product Owner**
 * [Sprint Planning](https://github.com/miguel-antoons/projet-integration/wiki/Sprint-Planning-1)
 * [Daily Scrum]()
 * [Sprint Review]()
