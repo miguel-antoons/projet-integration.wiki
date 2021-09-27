@@ -67,7 +67,7 @@
 
 ### Sprints
 
-**Sprint 1**
+**Sprint 1 - Eliott**
 * [Sprint Planning]()
 * [Daily Scrum]()
 * [Sprint Review]()
