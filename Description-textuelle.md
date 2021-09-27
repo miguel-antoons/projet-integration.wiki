@@ -1,6 +1,6 @@
-## Sprint Planning 1 : réalisé par Eliott Lepage
+## Sprint Planning 1 :
 
-Ce Sprint Planning s’est déroulé ce lundi 27 septembre à 14h. Celui-ci a duré 2h15.
+Ce Sprint Planning s’est déroulé ce lundi 27 septembre à 14h. Celui-ci a duré 2h15. Les notes ont été prise par Eliott Lepage (Scrum Master).
 
 > **Résumé de la réunion :**  
 
