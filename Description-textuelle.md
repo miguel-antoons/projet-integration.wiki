@@ -1,78 +1,25 @@
-# Description textuelle
+## Sprint Planning 1 : réalisé par Eliott Lepage
 
-Smartfridge est un projet d'étudiants de 3e IT à l'EPHEC de Louvain-La-neuve, ce projet consiste à avoir une vision du contenu de votre frigo et de son état. Vous aurez des informations sur le aliments de votre frigo ainsi que la température, l'humidité ... . Notre projet permettra aussi d'avoir une consommation plus durable auprès de l’utilisateur.
+Ce Sprint Planning s’est déroulé ce lundi 27 septembre à 14h. Celui-ci a duré 2h15.
 
-Voici les différentes fonctionnalités dont sera composé notre projet : 
+> **Résumé de la réunion :**  
 
- * Scan des aliments/du contenu du frigo
- * Récupération des dates de péremption des aliments, des ingrédients, ainsi que les valeurs nutritionnelles
- * Alertes régulières sur l'état des aliments
- * Analyse de la qualité de l'air/température du frigo
- * Mesurer le temps pendant lequel la lumière est allumée (perte d'énergie lorsque le frigo est ouvert)
+Après de nombreuses discussions sur Discord ces derniers jours, nous avons décidé des langages de programmation que nous allons utiliser dans ce projet. Kotline sera utilisé pour l’IOS. Swift est également une opportunité qui s’ouvre à nous mais nous préférons le garder de côté.
+Ensuite, Python sera utilisé pour le Raspberry. Pour ce qui est de la base de données, nous allons utiliser le système de gestion de base de données MongoDB (NoSQL). Nous préférons ne pas utiliser Posgres car celui-ci est plutôt dédié à une utilisation WEB. Enfin, Flask sera utilisé pour le backend et Kotline pour le frontend.
 
-Le projet permettra à l’utilisateur de recevoir des informations sur les éléments de son frigo ainsi que son état, grâce à une application mobile.
+Pour ce qui est du jumelage entre le Raspberry et l’application mobile, une des opportunités qui s’ouvre à nous est d’utiliser la connexion sans fil, le Bluetooth. Cette idée est encore en cours de réflexion par tous les membres du projet. 
+Dans un deuxième temps, nous avons calculé la vélocité de chaque User Story grâce au site web [Scrum Poker Online](https://www.scrumpoker-online.org/en/). La vélocité totale (US et TT) s’élève à 89,5. L’US01, US02 et US03 ont été déplacées dans le Sprint Backlog. Les rôles ont été assigné pour chacune d’elles.  
 
-L'utilisateur pourra avoir une liste d'informations concernant ses aliments comme : 
+> **Choses importantes :**
 
-> * le fabricant de l'aliment
-> * le nom de l'aliment
-> * le poids de l'aliment
-> * la date limite de consommation
+- Le Daily Meeting se déroulera tous les mardi et jeudi de la semaine.
+- Mathis, ayant de bonnes connaissances sur Scrum, nous a fait un rappel des différents rôles Scrum. 
+- Eliott est Scrum Master pour le Sprint 1.
 
-À l'aide d'une machine que nous configurerons, l'utilisateur aura aussi la possibilité de voir l'état de son frigo tel que :
-
-> * l'humidité contenue dans le frigo
-> * la température du frigo
-> * la lumière qui permettrai de mesurer la perte en énergie du frigo lorsque celui-ci est ouvert
-
-La machine sera reliée à l'application qui permettra de recevoir les informations en temps réel.
-
-## Fonctionnement et Installation
-
-### Partie Physique
-
-La pièce mère de notre projet est **un Raspberry pi** que nous utiliserons comme scanner, capteur humidité et lumière et mesure de la température.
-
-![Frigo intélligent](https://cdn.discordapp.com/attachments/888370003504689152/891692169017057381/shema_de_frigo.png)
+> **A ne pas oublier :**
+- Pour jeudi 30 septembre, tout le monde doit avoir analysé en détail une User Story.
 
 
-Dans le frigo vous retrouverez le rasberry pi avec ses composants : 
-
-> * Un scanner : Tous les produits seront scanner pour y récupérer les données
-> * Un capteur de température et humidité : Nous permet de surveiller l'état du frigo
-> * Capteur de lumière : Mesure le temps utilisations du frigo
-
-
-Toutes les données récupérées par le rasberry pi seront envoyées sur notre serveur web et stocké dans une base de données.
-
-### Partie Logiciel
-
-L'utilisateur pourra surveiller toutes les informations envoyées par le rasberry sur son téléphone à l'aide d'une application que nous aurons développée. 
-
-Notre utilisateur pourra retrouver : 
-
-**Aliments :**
-
-* une liste d'information concernant ses aliments
-
-**Température et humidité**
-
-* une zone avec les informations sur la température
-* une zone avec les informations sur l’humidité
-
-**Lumière :**
-
-* les informations sur l'utilisation du frigo
-
-
-## Logo
-
-Nous avons opté pour une représentation d'un frigo connecté (intelligent) qui représente notre projet, le fait de pouvoir accéder n'importe où aux éléments de notre frigo est représenté via une image de WiFi centrale.
-
-![SmartFridge Logo](https://cdn.discordapp.com/attachments/888370003504689152/891639599049351168/logo.png)
-
-
-
-
+Lien vers le trello : [https://trello.com/b/2g6uSs7h/projet-dint%C3%A9gration](https://trello.com/b/2g6uSs7h/projet-dint%C3%A9gration)
 
 
