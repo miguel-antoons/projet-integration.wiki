@@ -9,8 +9,8 @@ Information du produit :
 - La date de péremption (si le client l'a indiqué dans l'application)
 - les ingrédients (récupéré grâce au code barre et une api)
 - les valeurs nutritionnelles (récupéré grâce au code barre et une api)
-    -Énergie
-    -Matières grasses
-    -Glucides
-    -Protéines
-    -Sel
+> -Énergie
+> -Matières grasses
+> -Glucides
+> -Protéines
+> -Sel
