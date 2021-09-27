@@ -1,8 +1,12 @@
 # User Stories
 ## **US01 : Ajout et suppression d'aliments**
   
-  **:arrow_down_small:**  **Kano :** `Basique`
-  
+  **:arrow_down_small:**  **Kano :** `Basique`  
+
+ 🕤 **Story Points :**  
+
+> To be determined !
+
  📌 **Preconditions :**  
 
 - _Technical:_
@@ -28,6 +32,10 @@ Je veux également avoir la possibilité de le supprimer.
 
 **:arrow_down_small:**  **Kano :** `Basique`
 
+ 🕤 **Story Points :**  
+
+> To be determined !
+
  📌 **Preconditions :**  
 
 - _Technical:_
@@ -47,6 +55,10 @@ En tant qu'utilisateur, je veux pouvoir visualiser la liste des aliments que j'a
 ## **US03 : Ajout automatique et scan**
 
 **:arrow_down_small:**  **Kano :** `Performance`
+
+ 🕤 **Story Points :**  
+
+> To be determined !
 
  📌 **Preconditions :**  
 
@@ -71,6 +83,10 @@ En tant qu'utilisateur, je veux pouvoir scanner le code barre d'un aliment et qu
 
 **:arrow_down_small:**  **Kano :** `Basique`
 
+ 🕤 **Story Points :**  
+
+> To be determined !
+
  📌 **Preconditions :**  
 
 - _Technical:_
@@ -89,6 +105,10 @@ En tant qu'utilisateur, je veux pouvoir recevoir des notifications lorsqu'un pro
 ## **US05 : Trier**
 
 **:arrow_down_small:**  **Kano :** `Enthousiaste`
+
+ 🕤 **Story Points :**  
+
+> To be determined !
 
  📌 **Preconditions :**  
 
@@ -114,6 +134,10 @@ En tant qu'utilisateur, je veux pouvoir trier ma liste d'aliments par catégorie
 
 **:arrow_down_small:**  **Kano :** `Enthousiaste`
 
+ 🕤 **Story Points :**  
+
+> To be determined !
+
  📌 **Preconditions :**  
 
 - _Technical:_
@@ -137,6 +161,10 @@ En tant qu'utilisateur, je veux pouvoir modifier des paramètres de mon app tel 
 
 **:arrow_down_small:**  **Kano :** `Performance`
 
+ 🕤 **Story Points :**  
+
+> To be determined !
+
  📌 **Preconditions :**  
 
 - _Technical:_
@@ -156,6 +184,10 @@ En tant qu'utilisateur, je veux pouvoir jumeler mon frigo à mon application mob
 ## **US08 : Statistiques**
 
 **:arrow_down_small:**  **Kano :** `Enthousiaste`
+
+ 🕤 **Story Points :**  
+
+> To be determined !
 
  📌 **Preconditions :**  
 
@@ -178,6 +210,10 @@ En tant qu'utilisateur, je veux pouvoir visualiser quelques statistiques sur mon
 
 **:arrow_down_small:**  **Kano :** `Performance`
 
+ 🕤 **Story Points :**  
+
+> To be determined !
+
  📌 **Preconditions :**  
 
 - _Technical:_
@@ -194,9 +230,13 @@ En tant qu'utilisateur, je veux pouvoir télécharger l'application SmartFridge 
   
 - L'application est disponible sur l'AppStore et est fonctionelle.
 
-## **US10 : AppStore**
+## **US10 : PlayStore**
 
 **:arrow_down_small:**  **Kano :** `Performance`
+
+ 🕤 **Story Points :**  
+
+> To be determined !
 
  📌 **Preconditions :**  
 
