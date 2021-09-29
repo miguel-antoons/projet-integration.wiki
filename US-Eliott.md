@@ -20,15 +20,19 @@ Grâce au logiciel / site web Scrum Poker Online : _[https://www.scrumpoker-onli
 En tant qu'utilisateur, je veux pouvoir trier ma liste d'aliments par catégorie ( produit laitier, viande, fruits, légumes, ...), par ordre alphabétique ou par date de péremption.
 
 >Les aliments scannés ou manuellement introduit dans l'application se retrouveront sur une page à cet effet. Une large section / bouton sera situé en haut de la page juste au dessus de la liste des aliments. L'état par défaut du bouton sera 'default'. Lorsque l'utilisateur clique sur ce bouton plusieurs catégories de filtre lui seront proposés. Voici les filtres :
+>- Date de péremption
 >- Fruits
 >- Légumes
 >- Viandes
 >- Produits laitiers 
 >- Sauces
 >- Boissons
->- ... (à discuter)
+>- ... 
+>
 >
 > Lorsque le choix a été effectué par l'utilisateur, un tri sera fait en fonction de ce même choix.
+>
+> **Important** : Lorsque l'utilisateur introduit un produit manuellement, il devra encoder la catégorie associée au produit. 
 
  🔍 **Critère de validation :**
   
@@ -38,11 +42,11 @@ En tant qu'utilisateur, je veux pouvoir trier ma liste d'aliments par catégorie
 - Lorsque j'ajoute manuellement un produit on me demande d'entrer la catégorie du produit.
 - Lorsque je scan automatiquement un produit, il reçoit la catégorie appropriée.
 
-👷 Maquette :
+👷 **Maquette :**
 
 En cours de réalisation !
 
-#### API
+#### **API**
  
 | Description | Chemin | Méthode | Input | Output |
 | --------- | ------------- | ------------- | ------------- | ------------- | 
