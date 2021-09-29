@@ -2,18 +2,18 @@
 
 ## Description du client
 
-Ce projet est conçu pour
-
-De ce fait, notre client nous a contacté pour concevoir un moyen d'autogestion de son frigo. 
+Ce projet est conçu pour un jeune travailleur qui gère sa boite de consultance en informatique depuis la Roumanie. Avec la charge de travail qu'il a, il n'a pas tout le temps le réflexe de manger ce qui se trouve dans son frigo et préfère se faire être commandé à domicile. Le problème est que la plupart du temps, ses aliments dans son frigo finissent par pourrir.  
 
 ## Description des utilisateurs cibles
 
-Ce projet est conçu pour toute personne n'ayant pas le temps de vérifiée les aliments de son frigo ainsi que son état et qui désirerait avoir un moyen de contrôler tout cela via une application. De ce faite nous utiliseront rasberry  configurer pour retrouver tous les éléments nécessaires relier à une application.
+Ce projet est conçu pour les personnes ayant tendance à oublier des aliments dans leur frigo. Les personnes désirant renduire le gaspillage alimentaire et mieux connaître les conditions de leur frigo sont également une de nos cibles.
 
 ## Liste des réunions avec le client
 
+- Mercredi 6/10/21 sprint review n°1
 
-## Notes prises durant les réunions pour connaitre les envies et avis du client
+
+## Notes prises durant les réunions pour connaître les envies et avis du client
 
 
 
