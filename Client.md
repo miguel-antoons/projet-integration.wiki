@@ -2,7 +2,7 @@
 
 ## Description du client
 
-Ce projet est conçu pour un étudiant wallon de 23 ans  qui kot à Stockel. En plus de ses études, il est aussi membre de la plus grande association du campus : ICHEC Junior Consult . Par soucis d'organisation, il fait ses courses en début de semaine, mais n'ayant pas la possibilité de passer beaucoup de temps chez lui, il arrive qu'il oublie de consommer ses aliments avant la date conseillée. 
+Ce projet est conçu pour
 
 De ce fait, notre client nous a contacté pour concevoir un moyen d'autogestion de son frigo. 
 
