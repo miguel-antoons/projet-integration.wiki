@@ -13,7 +13,7 @@ Dans un deuxième temps, nous avons calculé la vélocité de chaque User Story 
 > **Choses importantes :**
 
 - Le Daily Meeting se déroulera tous les **mardi** et **jeudi** de la semaine !
-- Mathis, ayant de bonnes connaissances sur Scrum, nous a fait un rappel des différents rôles Scrum. 
+- Mathis, ayant de bonnes connaissances sur Scrum, nous a fait un rappel des différents rôles. 
 - Eliott est **Scrum Master** pour le Sprint 1.
 - Mathis est **Product Owner** pour le Sprint 1.
 
