@@ -22,9 +22,18 @@ Enfin, l'utilisateur doit pouvoir entrer la date de péremption du produit scann
 
 ## 🔍 Critères de validation
 
-* Je peux scanner un produit et celui-ci apparait dans ma liste, sur l'application,
-* Les informations reprisent par le scan sont correctes et sont composées du nom, de la quantité, les ingrédients et les valeurs nutritionnelles,
-* Les champs nom, quantité et date de péremption restent modifiables sur l'application mobile.
+* Je peux scanner un produit à l'aide du Raspberry et celui-ci apparait dans ma liste, sur l'application,
+* Lorsque un prduit a été scanné par le Raspberry le nom, les ingrédients et la valeur nutritionelle est ajouté à la lsite des produits dans l'application, 
+* Lorsque un produit est ajouté à la liste de produits dans l'application, les champs nom, quantité et date de péremption restent modifiables,
+* Lorsque un produit n'est pas ajouté dans la liste, l'application notifie l'utilisateur de cert événement,
 
 ## 👷 Maquette
 
+
+## ✅ Tâches Techniques
+
+* Connecter le lecteur de code barre au Raspberry,
+* Configurer le lecteur de code barre pour que le Raspberry peut l'interpreter,
+* Coder l'API qui envoi la quantité et le code barre au serveur web,
+* Écrire le code utilisant l'api qui récupère les informations du produit à l'aide du code barre,
+* Écrire le code qui ajoute les données à la base de données.
