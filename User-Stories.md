@@ -181,7 +181,7 @@ En tant qu'utilisateur, je veux pouvoir jumeler mon frigo à mon application mob
   
 - To be determined !
 
-## **US08 : Statistiques**
+## **US08 : Etat du frigo**
 
 **:arrow_down_small:**  **Kano :** `Enthousiaste`
 
