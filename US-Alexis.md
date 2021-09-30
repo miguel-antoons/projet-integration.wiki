@@ -28,3 +28,11 @@ Que ce soit moi qui les ai scanné ou que le scan ce soit fait automatiquement, 
 ==============
 
 coming soon          
+
+
+>#### **API :**
+> 
+>| Description | Chemin | Méthode | Input | Output |
+>| --------- | ------------- | ------------- | ------------- | ------------- | 
+>| A définir |A définir | A définir |A définir| A définir |
+>| A définir |A définir| A définir | A définir | A définir |
