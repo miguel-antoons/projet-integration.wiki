@@ -51,5 +51,4 @@ En cours de réalisation !
 > 
 >| Description | Chemin | Méthode | Input | Output |
 >| --------- | ------------- | ------------- | ------------- | ------------- | 
->| A définir |A définir | A définir |A définir| A définir |
->| A définir |A définir| A définir | A définir | A définir |
+>| Affichage des aliments en fonction d'un filtre | aliments| GET | Filtrer[aliments] | Liste[aliments] filtrée |
