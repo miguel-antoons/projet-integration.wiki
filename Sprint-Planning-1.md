@@ -15,6 +15,7 @@ Dans un deuxième temps, nous avons calculé la vélocité de chaque User Story 
 - Le Daily Meeting se déroulera tous les **mardi** et **jeudi** de la semaine !
 - Mathis, ayant de bonnes connaissances sur Scrum, nous a fait un rappel des différents rôles Scrum. 
 - Eliott est **Scrum Master** pour le Sprint 1.
+- Mathis est **Product Owner** pour le Sprint 1.
 
 > **A ne pas oublier :**
 - Pour jeudi 30 septembre, tout le monde doit avoir analysé en détail une User Story.
