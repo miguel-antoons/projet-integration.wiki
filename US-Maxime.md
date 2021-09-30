@@ -41,9 +41,9 @@ Information du produit :
 - Lorsque j'ajoute manuellement un produit on me demande d'entrer la catégorie du produit.
 - Lorsque je scan automatiquement un produit, il reçoit la catégorie appropriée.
 
-**Tâches technique :**
+**Tâches technique :**   
 Communication entre l'application et la base de données 
-
+   
 👷 **Maquette :**
 
 En cours de réalisation !
