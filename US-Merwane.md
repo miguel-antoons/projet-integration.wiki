@@ -24,7 +24,7 @@ Grâce au logiciel / site web Scrum Poker Online : https://www.scrumpoker-online
 
 En tant qu'utilisateur, j'aimerais pouvoir avoir une zone dans l'application me permettant la visualisation de quelques statistiques de mon frigo tel que la température , l'humidité et l'utilisation de frigo en lui-même. Pour chaque aliment avoir la température et le degré humidité qui y était à l'instant du scan de l'aliment et de son ajout.
 
-**Important : **à chaque ajout d'aliment la température et humidité devras être mis avec.
+**Important :** à chaque ajout d'aliment la température et humidité devras être mis avec.
 
 🔍 Critère de validation :
 
