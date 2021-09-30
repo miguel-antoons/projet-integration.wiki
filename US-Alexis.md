@@ -6,6 +6,7 @@
 ================
 * Technique :
      + Le "squelette" de l'application doit être créé
+     + La base de donnée doit être crée et opérationnelle
 
 * US :
      + US 02: Ajout d'aliments
