@@ -1,6 +1,6 @@
 # US Personnelle de Merwane
 
-US08 : État du Frigo
+US08 : Statistique de l'état et l'utilisation du Frigo
 
 :arrow_down_small: Kano : Enthousiaste
 
