@@ -2,7 +2,9 @@
 
 ## 30/09/2021 - 9h30
 
+
 Nous avons brièvement discuté lors de ce premier Daily Scrum de ce que chacun a déjà réalisé et ce qu’il compte réaliser.
+> Tout le monde était présents !
 
 **Merwane** a principalement travaillé sur le wiki (US personnelle, …) et il a également regardé plusieurs vidéo concernant le langage Kotline.
 Pour dans une semaine, Merwane compte commencer à programmer en Kotline afin d’obtenir une première version de l’application mobile.
