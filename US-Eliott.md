@@ -20,7 +20,8 @@ Grâce au logiciel / site web Scrum Poker Online : _[https://www.scrumpoker-onli
 En tant qu'utilisateur, je veux pouvoir trier ma liste d'aliments par catégorie ( produits laitiers, viandes, fruits, légumes, ...), par ordre alphabétique ou par date de péremption.
 
 >Les aliments scannés ou manuellement introduits dans l'application se retrouveront sur une page à cet effet. Une large section / bouton sera situé en haut de la page juste au dessus de la liste des aliments. L'état par défaut du bouton sera 'default'. Lorsque l'utilisateur clique sur ce bouton, plusieurs catégories de filtre lui seront proposées. Voici les différentes catégories :
->- Date de péremption
+>- Date de péremption ascendant et descendant
+>- Ordre alphabétique ascendant et descendant
 >- Fruits
 >- Légumes
 >- Viandes
