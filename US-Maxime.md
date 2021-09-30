@@ -1,5 +1,5 @@
 # US 02 : Ajouts et suppressions d'aliments
-**:arrow_down_small:**  **Kano :** `Enthousiaste`
+**:arrow_down_small:**  **Kano :** `Basic`
 
  🕤 **Story Points :**  
 
