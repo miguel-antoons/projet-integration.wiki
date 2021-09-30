@@ -8,7 +8,6 @@
      + Le "squelette" de l'application doit être créé
 
 * US :
-     + US 01 : Menu d'accueil
      + US 02: Ajout d'aliments
      + US XX: Tri
 
