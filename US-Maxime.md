@@ -18,6 +18,8 @@ En tant qu'utilisateur, je veux pouvoir ajouter manuellement un aliment à la li
 
 Lors de l'ajout du produit, plusieurs informations sur celui-ci seront également rajouté à la base de données. Si le produit ne possède pas de code barre, le client pourra rajouter manuellement les différentes informations  du produit (nom, quantité, catégorie, ingrédients, ...). Le nom et la catégorie sera obligatoire.
 
+Un bouton + se trouvera à côté du frigo où l'on veut enregistrer le produit.
+
 Information du produit :
 - La quantité  
 - la catégorie  
