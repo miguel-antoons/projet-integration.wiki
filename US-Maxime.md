@@ -14,7 +14,7 @@ Grâce au logiciel / site web Scrum Poker Online : _[https://www.scrumpoker-onli
   
  📋 **Detail :**  
 
-En tant qu'utilisateur, je veux pouvoir ajouter manuellement un aliment à la liste de mon application (en entrant le code barre). Je veux également avoir la possibilité de le supprimer.
+En tant qu'utilisateur, je veux pouvoir ajouter manuellement un aliment à la liste de mon application (en entrant le code barre) afin de l'enregistrer dans le système. Je veux également avoir la possibilité de le supprimer. 
 
 Lors de l'ajout du produit, plusieurs informations sur celui-ci seront également rajouté à la base de données. Si le produit ne possède pas de code barre, le client pourra rajouter manuellement les différentes informations  du produit (nom, quantité, catégorie, ingrédients, ...). Le nom et la catégorie sera obligatoire.
 
