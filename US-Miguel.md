@@ -29,6 +29,7 @@ Enfin, l'utilisateur doit pouvoir entrer la date de péremption du produit scann
 
 ## 👷 Maquette
 
+[[img/UML-Project.png]]
 
 ## ✅ Tâches Techniques
 
