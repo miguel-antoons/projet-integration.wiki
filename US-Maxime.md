@@ -47,10 +47,3 @@ Communication entre l'application et la base de données
 👷 **Maquette :**
 
 En cours de réalisation !
-
->#### **API :**
-> 
->| Description | Chemin | Méthode | Input | Output |
->| --------- | ------------- | ------------- | ------------- | ------------- | 
->| A définir |A définir | A définir |A définir| A définir |
->| A définir |A définir| A définir | A définir | A définir |
