@@ -21,8 +21,9 @@ En plus des avantages sités plus haut, Kotlin offre d'autres éléments intére
 > * La possibilité d'utiliser Kotlin sur des platformes différents
 > * Une bonne sécurité
 
+## IOS
 
-
+Pour le langage IOS, nous avons également choisi d'utiliser le langage Kotlin. Ce langage sera ensuite transformé vers le langage Swift pour pouvoir déployer l'application sur IOS.
 
 ## Sources
 * https://www.geeksforgeeks.org/top-programming-languages-for-android-app-development/
