@@ -35,6 +35,7 @@
 * [Backend](https://github.com/miguel-antoons/projet-integration/wiki/Technologie-Backend)
 * [Frontend](https://github.com/miguel-antoons/projet-integration/wiki/Frontend)
 * [Hardware](https://github.com/miguel-antoons/projet-integration/wiki/Hardware)
+* [Database](https://github.com/miguel-antoons/projet-integration/wiki/Technologies---Database)
 
 **Architecture**
 * [Construction](https://github.com/miguel-antoons/projet-integration/wiki/Architecture---Construction)
