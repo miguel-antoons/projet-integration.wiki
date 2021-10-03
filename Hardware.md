@@ -7,6 +7,9 @@ Nous avons choisi le Raspberry pour traiter tous les informations provenant des 
 
 ## Programmation
 
+Pour la programmation sur le Raspberry, nous utiliserons le Python. Ceci apporte beaucoup d'avantages. Un premier point positif est que tous les composants (ainsi que le Raspberry) supportent le Python. De plus, le langage Python dispose d'une grande communauté permettant de nous aider en cas de problème. Enfin, le Pÿthon dispose de milliers de librairies permettant d'améliorer et de faciliter le codage.
+
 ## Sources
+
 * https://makezine.com/2015/12/04/admittedly-simplistic-guide-raspberry-pi-vs-arduino/
 * https://m.all3dp.com/2/arduino-vs-raspberry-pi/
