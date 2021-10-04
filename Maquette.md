@@ -46,14 +46,14 @@ La deuxième page affiche tous les aliments qui ont soit été introduits manuel
 ---
 
 La première page permet à l'utilisateur d'encoder un aliment / produit manuellement. On peut y voir plusieurs champs :
->- **Un nom** : le nom du produit
-> - Ce champ doit contenir au maximum 30 caractères !
-> - Uniquement des lettres 
->- **La quantité** : en grammes
->- **La date de péremption**
-> - `Type date`
->- Catégorie
-> - Liste déroulante
+> - **Un nom** : le nom du produit  
+>   - Ce champ doit contenir au maximum 30 caractères ! 
+>   - Uniquement des lettres   
+> - **La quantité** : en grammes  
+> - **La date de péremption**  
+>   - `Type date` 
+> - Catégorie  
+>   - Liste déroulante 
 
 ![page_ajout_produit](https://github.com/miguel-antoons/projet-integration/blob/master/maquette/page_ajout_produit.png)
 ![page_paramètres](https://github.com/miguel-antoons/projet-integration/blob/master/maquette/page_param%C3%A8tres.png)
