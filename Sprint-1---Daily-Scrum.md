@@ -20,3 +20,60 @@ La semaine qui suit, Miguel va commencer/terminer l’US02 : ‘Ajouts et suppre
 **Mathis** a travaillé sur une multitude de chose : wiki, maquettes, US personnelle, backlog sur Trello, workflow. Il s’est également chargé de prendre contact avec le client. Enfin, il s’est renseigné sur Kotline et MongoDB. Il compte terminer les maquettes et commencer l’US01 : _‘Menu d’accueil’_.
 
 Enfin, **Eliott** a qu’en a lui travaillé sur le wiki (US personnelle, User Stories, …), sur les maquettes et il s’est également renseigné sur Kotline ainsi que MongoDB. Il compte terminer les maquettes et commencer l’US01 : _‘Menu d’accueil’_.
+
+## 05/10/2021 - 16h10
+
+Nous avons brièvement discuté de ce que chacun a déjà réalisé et ce qu’il compte réaliser.
+> Tout le monde était présents !
+
+Ce que **Mathis** a réalisé depuis le dernier Daily Scrum : 
+>- Mise en place de la _`TT06 : préparation du Frontend`_.
+>- Il a terminé les maquettes de l'application SmartFridge avec Eliott.
+>- Il a également continué à se former sur les langages de programmation Kotine et Swift.
+
+Ce que **Mathis** compte réaliser avant la fin de ce premier sprint : 
+>- Terminer la _`US01 : Menu d'accueil`_.
+>- Mettre à jour le backlog.
+
+---
+
+Ce que **Merwanne** a réalisé depuis le dernier Daily Scrum : 
+>- Il a terminé la US02 : _`ajouts et suppressions d'aliments`_.
+>- Il a également continué à se former sur Kotline.
+
+Ce que **Merwanne** compte réaliser avant la fin de ce premier sprint : 
+>- Retravailler son US personnelle
+
+---
+
+Ce que **Miguel** a réalisé depuis le dernier Daily Scrum : 
+>- Il a compléter le wiki dans son ensemble.
+>- Il a également continué à se former grâce à des tutoriels et des vidéos Youtube.
+>- Il a fait des recherches concernant les composants du Raspberry.
+
+Ce que **Miguel** compte réaliser avant la fin de ce premier sprint : 
+>- Il compte terminer de se former au langage de programmation Kotline.
+>- Enfin, il compte terminer l'US02 : _`ajouts et suppressions d'aliments`_ avec Merwanne.
+
+Ce que **Maxime** a réalisé depuis le dernier Daily Scrum : 
+>- Il a réalisé _`l'US03 : Menu de navigation`_, uniquement le design.
+>- Il a également continué à se former grâce à des tutoriels et des vidéos Youtube.
+
+Ce que **Maxime** compte réaliser avant la fin de ce premier sprint : 
+>- Il compte terminé _`l'US03 : Menu de navigation`.
+
+Ce que **Alexis** a réalisé depuis le dernier Daily Scrum : 
+>- Il a réalisé _`l'US03 : Menu de navigation`_, uniquement le design.
+>- Il a également continué à se former grâce à des tutoriels et des vidéos Youtube.
+>- Il a avancé sur MongoDB mais n'a pas terminé de l'implémenter.
+
+Ce que **Alexis** compte réaliser avant la fin de ce premier sprint : 
+>- Terminer l'implémentation de la base de données.
+
+Ce que **Eliott** a réalisé depuis le dernier Daily Scrum : 
+>- Il a terminé les maquettes.
+>- Il a également continué à se former sur les langages de programmation Kotine
+
+Ce que **Eliott** compte réaliser avant la fin de ce premier sprint :
+>- Terminer la _`US01 : Menu d'accueil`_.
+>- Terminer sa US personnelle. 
