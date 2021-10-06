@@ -2,7 +2,7 @@
 
 ## US08 : État du lieu de conservation des aliments
 
-_**US** : En tant qu'utilisateur, , j'aimerais pouvoir dans mon application avoir une zone me permettant la visualisation de la température et le taux d'humidité du lieu où sont conservé mes aliments._
+_**US** : En tant qu'utilisateur , j'aimerais pouvoir dans mon application avoir une zone me permettant la visualisation de la température et le taux d'humidité du lieu où sont conservé mes aliments._
 
 ### 📋 Description Technique
 
