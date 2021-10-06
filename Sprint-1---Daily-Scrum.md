@@ -4,7 +4,7 @@
 
 
 Nous avons brièvement discuté lors de ce premier Daily Scrum de ce que chacun a déjà réalisé et ce qu’il compte réaliser.
-> Tout le monde était présents !
+> Tout le monde était présent !
 
 **Merwane** a principalement travaillé sur le wiki (US personnelle, …) et il a également regardé plusieurs vidéo concernant le langage Kotline.
 Pour dans une semaine, Merwane compte commencer à programmer en Kotline afin d’obtenir une première version de l’application mobile.
@@ -24,7 +24,7 @@ Enfin, **Eliott** a qu’en a lui travaillé sur le wiki (US personnelle, User S
 ## 05/10/2021 - 16h10
 
 Nous avons brièvement discuté de ce que chacun a déjà réalisé et ce qu’il compte réaliser.
-> Tout le monde était présents !
+> Tout le monde était présent !
 
 Ce que **Mathis** a réalisé depuis le dernier Daily Scrum : 
 >- Mise en place de la _`TT06 : préparation du Frontend`_.
