@@ -55,12 +55,16 @@ Ce que **Miguel** compte réaliser avant la fin de ce premier sprint :
 >- Il compte terminer de se former au langage de programmation Kotline.
 >- Enfin, il compte terminer l'US02 : _`ajouts et suppressions d'aliments`_ avec Merwanne.
 
+---
+
 Ce que **Maxime** a réalisé depuis le dernier Daily Scrum : 
 >- Il a réalisé _`l'US03 : Menu de navigation`_, uniquement le design.
 >- Il a également continué à se former grâce à des tutoriels et des vidéos Youtube.
 
 Ce que **Maxime** compte réaliser avant la fin de ce premier sprint : 
 >- Il compte terminé _`l'US03 : Menu de navigation`.
+
+---
 
 Ce que **Alexis** a réalisé depuis le dernier Daily Scrum : 
 >- Il a réalisé _`l'US03 : Menu de navigation`_, uniquement le design.
@@ -69,6 +73,8 @@ Ce que **Alexis** a réalisé depuis le dernier Daily Scrum :
 
 Ce que **Alexis** compte réaliser avant la fin de ce premier sprint : 
 >- Terminer l'implémentation de la base de données.
+
+---
 
 Ce que **Eliott** a réalisé depuis le dernier Daily Scrum : 
 >- Il a terminé les maquettes.
