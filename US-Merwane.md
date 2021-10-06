@@ -1,46 +1,44 @@
 # US Personnelle de Merwane
 
-US08 : État du lieu de conservation des aliments
+## US08 : État du lieu de conservation des aliments
 
-:arrow_down_small: Kano : Enthousiaste
+_**US** : En tant qu'utilisateur, , j'aimerais pouvoir dans mon application avoir une zone me permettant la visualisation de la température et le taux d'humidité du lieu où sont conservé mes aliments._
 
-🕤 Story Points :
+### 📋 Description Technique
 
-Grâce au logiciel / site web Scrum Poker Online : https://www.scrumpoker-online.org/en/ nous avons déterminé la vélocité liée à cette User Story, elle est indéterminée (cette donnée a été calculée lors du Sprint 1).
+Pour ce faire , il faut que mon Raspberry soit dans le même lieu (frigo,armoire) que les aliments. Le rasberry devra être équipé d'un capteur pour l'humidité et la température , dans notre cas nous utiliserons le **[DHT22 temperature-humidity sensor + extras](https://www.adafruit.com/product/385)** celui-ci nous permet de jouer les deux fonctions. Une fois que le Raspberry pie effectue la capture d'humidité et de température , les informations seront envoyer du Raspberry vers une base de données.
 
-📋 Description : 
+Enfin l'utilisateur doit voir dans l'application une zone où il verra la température et l'hygrométrie 
 
+### 📌 Pré-requis
 
-📋 Détail :
+* Le Raspberry est installé et fonctionnel.
+* le capteur d'humidité et de température doit être connectée au Raspberry et faire son travail.
+* les données doivent être envoyées du Raspberry vers une base de données
+* Une base de données doit être préparée pour réceptionner les données
 
+* Le squelette de l'application est créée et fonctionnelle
+* L'application dois être connectée à la base de données 
+* Une page de l'application pour visionner La température et taux humidité
 
-En tant qu'utilisateur, j'aimerais pouvoir avoir une zone dans l'application me permettant la visualisation de quelques statistiques de mon frigo tel que la température , l'humidité et l'utilisation de frigo en lui-même. Pour chaque aliment avoir la température et le degré humidité qui y était à l'instant du scan de l'aliment et de son ajout.
+### 🔍 Critères de validation
 
-**Important :** à chaque ajout d'aliment la température et humidité devras être mis avec.
+* Je peux capter la température et humidité à l'aide du Raspberry et ceux-ci apparaissent sur l'application.
 
-🔍 Critère de validation :
+### ✅ Tâches Techniques
 
-        
-* Une zone pour chaque aliment me permettant la visualisation de température et le degré humidité au moment de l'ajout.
-* Je peux visualiser l'humidité et la température de manière directe sur mon frigo pour avoir les informations à jours, cliquer sur un bouton et recevoir les informations.
-* Une partie de l'application pour voir mon temps utilisations du frigo.
+* Connecter le capteur au Raspberry.
+* Configurer le Raspberry pour utiliser le capteur.
+* Connecter le Raspberry à une base de données
 
-📌 Préconditions :
-
-    Technical:
-
-        Le **squelette** de l'application doit être créé.
-        Le raspberry doit être connecté à l'application mobile.
-        La user stroy US07 : jummelage doit être terminée.
-        La user story US01 : ajouts et suppressions d'aliments doit être terminée.
-        La user story US03 : ajout automatique et scan doit être terminée.
-
-
-
-
-👷 Maquette :
+### 👷 Maquette
 
 ![Etat du Lieu de conservation d'aliments](https://raw.githubusercontent.com/miguel-antoons/projet-integration/master/maquette/home.png)
+
+👩🏽 Vérificateur : 
+
+Nom : X
+Groupe : X
 
 
 
