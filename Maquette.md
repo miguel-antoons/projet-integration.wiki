@@ -13,13 +13,13 @@ La première page correspond à la page de chargement, celle-ci est vue par l'ut
 >- **Statistiques** est un bouton qui redirige l'utilisateur vers une page qui montre la température et l'hygrométrie d'un frigo. 
 
 ![page_chargement](https://github.com/miguel-antoons/projet-integration/blob/master/maquette/page_chargement.png)
-![page_accueil](https://github.com/miguel-antoons/projet-integration/blob/master/maquette/Accueil sans connection.png)
+![page_accueil](https://github.com/miguel-antoons/projet-integration/blob/master/maquette/home.png)
 
  
 ---
 
-La première page correspond à la page qui répertorie les différents frigos / armoires qui ont déjà subi une connection. Certaines statistiques comme la température et l'hygrométrie y figurent également.
-La deuxième page affiche tous les aliments qui ont soit été introduits manuellement ou soit tout simplement scanné.
+
+Cette page affiche tous les aliments qui ont soit été introduits manuellement ou soit tout simplement scanné.
 >- Le nom du produit se trouve à gauche de chaque section (blanc ou vert)
 >- La date de péremption est également présente au milieu de chaque section
 >- Plusieurs gommettes de couleur (vert, orange, rouge et noir)
@@ -30,8 +30,7 @@ La deuxième page affiche tous les aliments qui ont soit été introduits manuel
 >   - `Noir` : Votre produit est périmé !
 
 
-![page_mes_SmartFridges](https://github.com/miguel-antoons/projet-integration/blob/master/maquette/page_mes_SmartFridges.png)
-![page_liste_produits](https://github.com/miguel-antoons/projet-integration/blob/master/maquette/page_liste_produits.png)
+![page_liste_produits](https://github.com/miguel-antoons/projet-integration/blob/master/maquette/liste_produits.png)
 
 ---
 
@@ -41,7 +40,7 @@ La deuxième page affiche tous les aliments qui ont soit été introduits manuel
 ---
 
 ![page_détails_produit_02](https://github.com/miguel-antoons/projet-integration/blob/master/maquette/page_d%C3%A9tails_produit_02.png)
-![page_connection_SmartFridge](https://github.com/miguel-antoons/projet-integration/blob/master/maquette/page_connection_SmartFridge.png)
+![page_connection_SmartFridge](https://github.com/miguel-antoons/projet-integration/blob/master/maquette/connecter.png)
 
 ---
 
@@ -55,7 +54,7 @@ La première page permet à l'utilisateur d'encoder un aliment / produit manuell
 > - Catégorie  
 >   - Liste déroulante 
 
-![page_ajout_produit](https://github.com/miguel-antoons/projet-integration/blob/master/maquette/page_ajout_produit.png)
+![page_ajout_produit](https://github.com/miguel-antoons/projet-integration/blob/master/maquette/ajout.png)
 ![page_paramètres](https://github.com/miguel-antoons/projet-integration/blob/master/maquette/page_param%C3%A8tres.png)
 
 
