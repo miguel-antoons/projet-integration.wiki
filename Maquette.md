@@ -13,7 +13,7 @@ La première page correspond à la page de chargement, celle-ci est vue par l'ut
 >- **Statistiques** est un bouton qui redirige l'utilisateur vers une page qui montre la température et l'hygrométrie d'un frigo. 
 
 ![page_chargement](https://github.com/miguel-antoons/projet-integration/blob/master/maquette/page_chargement.png)
-![page_accueil](https://github.com/miguel-antoons/projet-integration/blob/master/maquette/page_accueil.png)
+![page_accueil](https://github.com/miguel-antoons/projet-integration/blob/master/maquette/Accueil sans connection.png)
 
  
 ---
