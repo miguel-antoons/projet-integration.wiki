@@ -26,10 +26,10 @@ Il faut également que l'utilisateur puisse désactiver les notifications pour l
 * Je peux recevoir une notification sur mon téléphone (écran verrouillé et écran d'accueil) lorsque j'ai un produit dans ma liste qui approche de sa date de péremption (3 jours) respectant le format suivant : "Le produit X approche de sa date de péremption, pensez à le manger !"
 * Je peux recevoir une notification sur mon téléphone (écran verrouillé et écran d'accueil) lorsque j'ai un produit dans ma liste qui périme le jour même respectant le format suivant : "Le produit X doit être mangé aujourd'hui !".
 * Je peux désactiver les notifs pour un produit et les réactiver si nécessaire.
-* Dans ma liste de produits, je peux voir les produits presque périmés (3 jours) à l'aide d'un point d'exclamation rouge à droite de sa ligne et 3 points d'exclamation rouges pour ceux qui pédiments le jour même.
+* Dans ma liste de produits, je peux voir les produits presque périmés (3 jours) à l'aide d'une bulle de couleur à droite de sa ligne. La boule a une couleur différente en fonction de l'état du produit.
 * Je reçois mes notifs chaque jour à midi sauf si il est 12:00 passé et que je rajoute un produit qui périme le jour même, dans ce cas-ci, je recois la notif dès que je scan l'article / ajoute l'article.
 
 🪖 Maquette
 ==============
-
-to be determined
+![liste](https://trello.com/1/cards/614dc897ff7463339709a105/attachments/615e012ce9110c0c2407db51/download/liste_produits.png)
+![legende](https://trello.com/1/cards/614dc897ff7463339709a105/attachments/615e014ccf2f260aa6805a09/download/legende_produits.png)
