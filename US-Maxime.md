@@ -46,4 +46,4 @@ Communication entre l'application et la base de données
    
 👷 **Maquette :**
 
-![maquette](https://github.com/miguel-antoons/projet-integration/raw/master/maquette/ajout.png){:height="36px" width="36px"}
+![maquette](https://github.com/miguel-antoons/projet-integration/raw/master/maquette/ajout.png){:width="36px"}
