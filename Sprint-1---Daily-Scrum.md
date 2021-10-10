@@ -37,11 +37,11 @@ Ce que **Mathis** compte réaliser avant la fin de ce premier sprint :
 
 ---
 
-Ce que **Merwanne** a réalisé depuis le dernier Daily Scrum : 
+Ce que **Merwane** a réalisé depuis le dernier Daily Scrum : 
 >- Il a terminé la US02 : _`ajouts et suppressions d'aliments`_.
 >- Il a également continué à se former sur Kotline.
 
-Ce que **Merwanne** compte réaliser avant la fin de ce premier sprint : 
+Ce que **Merwane** compte réaliser avant la fin de ce premier sprint : 
 >- Retravailler son US personnelle
 
 ---
@@ -83,3 +83,51 @@ Ce que **Eliott** a réalisé depuis le dernier Daily Scrum :
 Ce que **Eliott** compte réaliser avant la fin de ce premier sprint :
 >- Terminer la _`US01 : Menu d'accueil`_.
 >- Terminer sa US personnelle. 
+
+## 07/10/2021 - 12h05
+
+Nous avons brièvement discuté de ce que chacun a déjà réalisé et ce qu’il compte réaliser.
+> Tout le monde était présent !
+
+Ce que **Mathis** a réalisé depuis le dernier Daily Scrum :
+>- Barre supérieure de l'application mobile SmartFridge, uniquement du frontend.
+>- Vidéo du Youtubeur Graven sur l'application mobile.
+>- Modification de la maquette sur Canva.
+
+Ce que **Mathis** compte réaliser avant la fin de ce premier sprint :
+>- Refactoring du code de l'_`US01 : Menu d'accueil`_.
+
+--- 
+
+Ce que **Miguel** a réalisé depuis le dernier Daily Scrum :
+>- Il a regardé des formations concernant l'application mobile.
+>- Il a également commandé les composants du Raspberry, ils devraient arriver dans une semaine.
+
+---
+
+Ce que **Merwane** compte réaliser avant la fin de ce premier sprint :
+>- Il compte terminer l'implémentation de l'US02 : _`ajouts et suppressions d'aliments`_.
+>- De plus, il compte terminer sa US personnelle.
+
+---
+
+Ce que **Maxime** a réalisé depuis le dernier Daily Scrum :
+>- Création de la base de données, ajout de données dans celle-ci ainsi que certains utilisateurs.
+
+Ce que **Maxime** compte réaliser avant la fin de ce premier sprint :
+>- Effectuer le lien entre l'application et la base de données.
+
+---
+
+**Alexis** a réalisé la même chose que **Maxime** !
+
+---
+
+Ce que **Eliott** a réalisé depuis le dernier Daily Scrum :
+>- Bouton principale 'Ajouter un SmartFridge' sur la page principale, uniquement du frontend.
+>- Vidéo du Youtubeur Graven sur l'application mobile.
+>- Modification de la maquette sur Canva.
+
+Ce que **Eliott** compte réaliser avant la fin de ce premier sprint :
+>- Refactoring du code de l'_`US01 : Menu d'accueil`_.
+
