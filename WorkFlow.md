@@ -6,7 +6,7 @@ Ce workflow utilise deux branches au lieu d'une seule branche principale,  _main
 
 ## Initialisation du workflow:
 
-Nous devons d'abord créer la branche _develop_ à l'aide des commandes suivantes :
+Nous devons d'abord créer la branche _develop_ et _review_ à l'aide des commandes suivantes :
 `git branch develop`
 `git push -u origin develop`
 
@@ -18,13 +18,22 @@ Pour créer une branche de feature il suffit de taper les commandes suivantes :
 `git checkout develop`
 `git checkout -b feature_branch`
 
-Une fois la feature terminée, il suffit de la merge avec les commandes suivantes :
-`git checkout develop`
-`git merge feature_branch`
+Une fois la feature terminée, il suffit de faire une _pull request_ avec les commandes suivantes :
+`git checkout develop` suivi de `git add -A` afin d'ajouter nos nouveaux fichiers et modifications ( `peut être vérifié avec git status` ). On tape ensuite `git commit` afin que le terminal nous ouvre un editeur de texte pour remplir notre message de commit.
+Le format suivant est à respecter:
 
-En temps normal, nous devrons également travailler avec une branche release, mais nous n'allons pas le faire, car notre projet n'est pas assez conséquent pour qu'une telle utilisation ait du sens. Nous allons donc nous limiter aux branches _Hotfix_ qui permettent une correction de bugs rapide.
+**TAG: TITLE**
+**BLANK LINE**
+**WHY**
 
-Pour utiliser les branches _Hotfix_, il suffit de taper :
+Le _TAG_ correspond à la modification ( ADD, REMOVE, EDIT), ensuite on tape un titre puis une laisse une ligne blanche.
+Le _WHY_ correspond à pourquoi faisons nous ce changement ( un lien vers la US est utile ).
+
+Une fois cela fait il suffit de faire _esc_ puis _:x_ ce qui conclu notre commit. Une fois cela fait, un lien vers github va apparaitre, il suffit de cliquer dessus.
+
+Il s'agit en fait de la pull request, nous devons donc la completer puis notifier nos collaborateurs afin qu'ils valident le commit.
+
+Les branches _Hotfix_ permettent de gérer facilement les bugs découvert. Pour utiliser les branches _Hotfix_, il suffit de taper :
 `git checkout main`
 `git checkout -b hotfix_branch`
 
