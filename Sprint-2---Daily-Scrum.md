@@ -1,0 +1,20 @@
+# Sprint 2 - Daily Scrum
+
+## 12/10/2021 - 16h08 à 16h25
+
+Nous avons brièvement discuté lors de ce Daily Scrum de ce que chacun a déjà réalisé et ce qu’il compte réaliser.
+
+> Tout le monde était présent !
+
+**Eliot :** a principalement travailler sur la page Home du projet qui arrive à sa fin. Il a aussi travaillé sur la page de l'état du lieu ou il a un souci avec le composant CardView de Kotlin mais commence à résoudre son problème . 
+
+**Mathis :** à travailler sur le bouton de connexion entre la page home et la page explication , la mise en forme de la page home à aussi été refaite. Maintenant il compte faire le corp de la page connecte qui permettra a l'utilisateur de savoir comment se connecter à  son rasberry pie.
+
+**Miguel :** à continuer les formations Kotlin qui lui permettrons d'avancer sur ces US, Il va commencer la page permettant de recevoir les aliments de la base de données. Il a reçu les composants cette semaine permettant à rasberry de jouer ses fonctions de capteurs .
+
+**Maxime :** a mis en place la base de donnée avec MongoDB et a mis en place un backend lui permettant de faire des tests , il à aussi terminer la barre de navigation
+
+**Alexis :** a mis en place la base de donnée avec MongoDB et a mis en place un backend lui permettant de faire des tests , il à aussi terminer la barre de navigation
+
+**Merwane :** à travailler sur le formulaire qui permet l'ajout des aliments dans une base de données qui est bientôt finis , il à aussi mis un backend et une base de données de tests pour s'entrainer.
+
