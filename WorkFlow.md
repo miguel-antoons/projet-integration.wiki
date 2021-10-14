@@ -22,27 +22,31 @@ Une fois la feature terminée, il suffit de faire une _pull request_ avec les co
 `git checkout develop` suivi de `git add -A` afin d'ajouter nos nouveaux fichiers et modifications ( `peut être vérifié avec git status` ). On tape ensuite `git commit` afin que le terminal nous ouvre un editeur de texte pour remplir notre message de commit.
 Le format suivant est à respecter:
 
-**TAG: TITLE**
-**BLANK LINE**
-**WHY**
+* **TAG: TITLE**
+* **BLANK LINE**
+* **WHY**
 
 Le _TAG_ correspond à la modification ( ADD, REMOVE, EDIT), ensuite on tape un titre puis une laisse une ligne blanche.
 Le _WHY_ correspond à pourquoi faisons nous ce changement ( un lien vers la US est utile ).
 
-Une fois cela fait il suffit de faire _esc_ puis _:x_ ce qui conclu notre commit. Une fois cela fait, un lien vers github va apparaitre, il suffit de cliquer dessus.
+Une fois cela fait il suffit de faire _esc_ puis _:x_ ce qui conclu notre commit. Une fois cela fait, il nous reste à taper la commande `git push origin feature_branch`. un lien vers github va apparaitre, il suffit de cliquer dessus.
 
 Il s'agit en fait de la pull request, nous devons donc la completer puis notifier nos collaborateurs afin qu'ils valident le commit.
 
 Les branches _Hotfix_ permettent de gérer facilement les bugs découvert. Pour utiliser les branches _Hotfix_, il suffit de taper :
-`git checkout main`
+`git checkout develop`
 `git checkout -b hotfix_branch`
 
 Une fois la hotfix terminée :
-`git checkout main`
-`git merge hotfix_branch`
 `git checkout develop`
 `git merge hotfix_branch`
 `git branch -D hotfix_branch`
+
+Le soir avant la fin d'un sprint, nous allons merge notre branche _develop_ sur notre branche _master_ ce qui permettra de facilement suivre l'évolution du projet à travers les différents sprints.
+
+### Se mettre à jour
+
+Pour cela, il nous suffit de taper _git checkout develop_ suivi de _git pull origin develop --ff-only_.
 
 ## Schéma GitFlow
 
