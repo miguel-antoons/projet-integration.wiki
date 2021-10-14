@@ -32,7 +32,7 @@
 * [Intégration](https://github.com/miguel-antoons/projet-integration/wiki/Int%C3%A9gration)
 
 **Technologies**
-* [Backend](https://github.com/miguel-antoons/projet-integration/wiki/Technologie-Backend)
+* [Backend](https://github.com/miguel-antoons/projet-integration/wiki/Backend)
 * [Frontend](https://github.com/miguel-antoons/projet-integration/wiki/Frontend)
 * [Hardware](https://github.com/miguel-antoons/projet-integration/wiki/Hardware)
 * [Database](https://github.com/miguel-antoons/projet-integration/wiki/Technologies---Database)
