@@ -24,7 +24,7 @@ Nous avons brièvement discuté lors de ce Daily Scrum de ce que chacun a déjà
 
 > Tout le monde était présent !
 
-**Eliott :** Finalisation de la page home , résolution de problème sur Github
+**Eliott :** Finalisation de la page home , résolution de problème sur Github (Pull )
 
 **Mathis :** Restructuration du Gitflows avec Mr Julien Castiaux et comtpe mettre en place un backend Test local.
 
