@@ -24,10 +24,10 @@ Flask est un micro framework open-source de développement web en Python. Il est
 
 En plus des avantages cités ci-dessus , voici ce pourquoi nous utiliserons flask : 
 
-* flask est un framework pour de petite application comme notre cas.
-* Il est flexible – De nombreux composants de Flask peuvent être modifiés en toute sécurité en fonction des besoins. C’est parce qu’il est assez simple et facile à configurer. 
-* La richesse des modules Python nous offres beaucoup de chemins.
-* Flask est un langage qui nous est familier , nous l'avons déjà utilisée pour tous les membres de l'équipe et en gardons un bon souvenir. 
+> * flask est un framework pour de petite application comme notre cas.
+> * Il est flexible – De nombreux composants de Flask peuvent être modifiés en toute sécurité en fonction des besoins. C’est parce qu’il est assez simple et facile à configurer. 
+> * La richesse des modules Python nous offres beaucoup de chemins.
+> * Flask est un langage qui nous est familier , nous l'avons déjà utilisée pour tous les membres de l'équipe et en gardons un bon souvenir. 
 
 
 
