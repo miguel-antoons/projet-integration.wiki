@@ -32,6 +32,8 @@ En plus des avantages cités ci-dessus , voici ce pourquoi nous utiliserons flas
 
 # Base de donnée
 
+Lien vers l'explication de la[Base de Donnée](https://github.com/miguel-antoons/projet-integration/wiki/Technologies---Database)
+
 
 
 
@@ -42,11 +44,15 @@ En plus des avantages cités ci-dessus , voici ce pourquoi nous utiliserons flas
 
 ## Source : 
 
+> Backend
+
 * https://www.monocubed.com/best-backend-frameworks/
 * https://blog.back4app.com/fr/frameworks-backend/#6_Flask
 * https://fr.wikipedia.org/wiki/Flask_(framework)
 * https://scoutapm.com/blog/php-vs-python
 * https://arduino103.blogspot.com/2015/06/python-flask-pythonanywhere-partie-2.html
+
+> Base de donnée
 
 
 
