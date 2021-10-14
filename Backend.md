@@ -30,6 +30,9 @@ En plus des avantages cités ci-dessus , voici ce pourquoi nous utiliserons flas
 > * Flask est un langage qui nous est familier , nous l'avons déjà utilisée pour tous les membres de l'équipe et en gardons un bon souvenir. 
 
 
+# Base de donnée
+
+
 
 
 
