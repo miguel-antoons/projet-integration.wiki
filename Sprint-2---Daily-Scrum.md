@@ -6,9 +6,9 @@ Nous avons brièvement discuté lors de ce Daily Scrum de ce que chacun a déjà
 
 > Tout le monde était présent !
 
-**Eliott :** a principalement travailler sur la page Home du projet qui arrive à sa fin. Il a aussi travaillé sur la page de l'état du lieu ou il a un souci avec le composant CardView de Kotlin mais commence à résoudre son problème . 
+**Eliott :** a principalement travailler sur la page Home du projet qui arrive à sa fin. Il a aussi travaillé sur la page de l'état du lieu ou il a un souci avec le composant CardView de Kotlin mais commence à résoudre son problème 
 
-**Mathis :** à travailler sur le bouton de connexion entre la page home et la page explication , la mise en forme de la page home à aussi été refaite. Maintenant il compte faire le corp de la page connecte qui permettra a l'utilisateur de savoir comment se connecter à  son rasberry pie.
+**Mathis :** à travailler sur le bouton de connexion entre la page home et la page explication , la mise en forme de la page home à aussi été refaite. Maintenant il compte faire le corp de la page connecte qui permettra a l'utilisateur de savoir comment se connecter à  son rasberry pie
 
 **Miguel :** à continuer les formations Kotlin qui lui permettrons d'avancer sur ces US, Il va commencer la page permettant de recevoir les aliments de la base de données. Il a reçu les composants cette semaine permettant à rasberry de jouer ses fonctions de capteurs .
 
@@ -25,8 +25,13 @@ Nous avons brièvement discuté lors de ce Daily Scrum de ce que chacun a déjà
 > Tout le monde était présent !
 
 **Eliott :** Finalisation de la page home , résolution de problème sur Github
+
 **Mathis :** Restructuration du Gitflows avec Mr Julien Castiaux et comtpe mettre en place un backend Test local.
+
 **Miguel :** Travaille sur la page product en frontend , continer sur la Page Product et mise en place du BackendTest local.
+
 **Maxime :** Schéma UML de la base de données MongoDB , et compte faire des tests unitaires et vérification du bon résultat de ces API.
+
 **Alexis :** Formation de tests unitaires , MongoDB  et vérification du bon résultat de ces API.
+
 **Merwane :** Formulaire pour l'ajout de données bientôt terminer (Passage d'un PopUp à une activity) , et compte terminer sa mise en forme.
