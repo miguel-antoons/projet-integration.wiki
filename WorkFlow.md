@@ -33,6 +33,8 @@ Une fois cela fait il suffit de faire _esc_ puis _:x_ ce qui conclu notre commit
 
 Il s'agit en fait de la pull request, nous devons donc la completer puis notifier nos collaborateurs afin qu'ils valident le commit.
 
+**ATTENTION** dans la pull request en haut à gauche, sélectionner la base _develop_ et pas _master_.
+
 Les branches _Hotfix_ permettent de gérer facilement les bugs découvert. Pour utiliser les branches _Hotfix_, il suffit de taper :
 `git checkout develop`
 `git checkout -b hotfix_branch`
