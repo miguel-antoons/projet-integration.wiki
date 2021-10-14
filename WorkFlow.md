@@ -46,7 +46,7 @@ Le soir avant la fin d'un sprint, nous allons merge notre branche _develop_ sur 
 
 ### Se mettre à jour
 
-Pour cela, il nous suffit de taper _git checkout develop_ suivi de _git pull origin develop --ff-only_.
+Pour cela, il nous suffit de taper `git checkout develop` suivi de `git pull origin develop --ff-only`.
 
 ## Schéma GitFlow
 
