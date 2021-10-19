@@ -35,3 +35,22 @@ Nous avons brièvement discuté lors de ce Daily Scrum de ce que chacun a déjà
 **Alexis :** Formation de tests unitaires , MongoDB  et vérification du bon résultat de ces API.
 
 **Merwane :** Formulaire pour l'ajout de données bientôt terminer (Passage d'un PopUp à une activity) , et compte terminer sa mise en forme.
+
+## 19/10/2021 - 17h05
+
+> Tout le monde était présent !
+
+Nous avons brièvement discuté lors de ce Daily Scrum de ce que chacun a déjà réalisé et ce qu’il compte réaliser.
+
+**Eliott :** US home terminer , il se renseigne sur des tests et va commencer les tests et faire du wiki. 
+
+**Mathis :** Mis en place la librairie tests backend, problème avec des commits + Mise en place Base de données Local + un fichier des tests TDD et terminer US ajout d'aliment dans la Base de données
+
+**Miguel :** Design de la page product + blueprint dans flask et résolution de commit pour semaine prochaine finie US
+
+**Maxime :** Renseignement sur les tests frontend
+
+**Alexis :** Renseignement sur les tests frontend
+
+**Merwane :** En phase finale du formulaire d'ajout produit
+
