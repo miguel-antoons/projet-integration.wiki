@@ -18,7 +18,7 @@ Dans ce Sprint Rétrospective toute l'équipe s'est réunie pour discuter de l'a
 
 * Une communications plus précise de ce que chacun compte faire 
 
-Mathis : on avace bien , retard par rapport au US on a beaucoup pas faire pas intégration continue , configurer le serveurs , négligence de tous pas de communication de tous ,  et pour améliorer ping sur le trello , problème résolutions erreurs .
+Mathis : 
 
 - L'avancement du projet est correct
 
@@ -26,7 +26,7 @@ Mathis : on avace bien , retard par rapport au US on a beaucoup pas faire pas in
 
 - Une communication plus précise de ce que chacun compte faire, une meilleure utilisation de Trello.
  
-Maxime : perdu ne sai plus quoi faire , les sprint sont court 
+Maxime : 
 
 - L'avancement du projet est correct
 
@@ -34,7 +34,7 @@ Maxime : perdu ne sai plus quoi faire , les sprint sont court
 
 - Une communication plus précise de ce que chacun compte faire , une meilleure utilisation de Trello
 
-Eliott : comme mathis , le contenue est présente app avance mais pas a jours , base de données pas a jours , on a bien avancer on niveau contenue front-end , on dois terminner liaison de produits en base de donnée . se préparer avant de passer devant le cients et les proffesseurs .preparation de backedn on a bien avancé en kotlin , toujour faire mieux et Trello a ne pas oublier.
+Eliott : 
 
 - Le contenue de l'application à bien avancer
 
@@ -42,7 +42,7 @@ Eliott : comme mathis , le contenue est présente app avance mais pas a jours , 
 
 - Une description des installations (Flask/Mongo Db) à faire sur le wiki + Une communication plus précise de ce que chacun compte faire , une meilleure utilisation de Trello
 
-Miguel : bien avancée , avancement on traine backend ,
+Miguel : 
 
 - Le projet avance bien
 
@@ -50,7 +50,7 @@ Miguel : bien avancée , avancement on traine backend ,
 
 - une meilleure utilisation de Trello
  
-Alexis : bien sans plus se sent qu'il pouvait faire plus utiliser plus le trello.
+Alexis : 
 
 - Le projet avance bien
 
