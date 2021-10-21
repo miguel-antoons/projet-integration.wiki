@@ -66,10 +66,10 @@ Nous avons brièvement discuté lors de ce Daily Scrum de ce que chacun a déjà
 
 **Mathis :** réparation erreur IDE , sauvegarde aliments DB
 
-**Miguel :** hotfix , liste a 
+**Miguel :** hotfix , liste a produit recoit les produits , résolution erreur bouton retour page product , et compte terminer sa page produits et mise en place du rasberry
 
-**Maxime :** 
+**Maxime :** renseignent tests , 
 
-**Alexis :** 
+**Alexis :** Essaie tests frontend
 
-**Merwane :** 
+**Merwane :** formulaire ajout produit en finalisation et compte faire des tests et rasberry configuration
