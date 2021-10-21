@@ -54,3 +54,22 @@ Nous avons brièvement discuté lors de ce Daily Scrum de ce que chacun a déjà
 
 **Merwane :** En phase finale du formulaire d'ajout produit
 
+## 21/10/2021 - 10h30
+
+> Tout le monde était présent !
+
+Nous avons brièvement discuté lors de ce Daily Scrum de ce que chacun a déjà réalisé et ce qu’il compte réaliser.
+
+
+**Eliott :**  programmation rien , petit renseignement de tests et sprint rétrospréctive , et se renseigne tests front-end backdend sauvegarde aliments DB
+
+
+**Mathis :** réparation erreur IDE , sauvegarde aliments DB
+
+**Miguel :** hotfix , liste a 
+
+**Maxime :** 
+
+**Alexis :** 
+
+**Merwane :** 
