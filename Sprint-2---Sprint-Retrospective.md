@@ -54,7 +54,7 @@ Alexis :
 
 - Le projet avance bien
 
-- Nous pouvions faire mieux 
+- Nous pouvions faire mieux , il trouve qu'il n'a pas assez travailler
 
 - une meilleure utilisation de Trello
 
