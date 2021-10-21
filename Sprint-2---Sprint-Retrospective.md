@@ -1,5 +1,7 @@
 # Sprint 2   Sprint Retrospective
 
+ le jeudi de 21/10/2021 a 10h48 a 11h15
+
 ## Avis : 
 
 
