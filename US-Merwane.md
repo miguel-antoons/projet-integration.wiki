@@ -6,7 +6,7 @@ _**US** : En tant qu'utilisateur , j'aimerais pouvoir dans mon application avoir
 
 ### 📋 Description Technique
 
-Pour ce faire , il faut que mon Raspberry soit dans le même lieu (frigo,armoire) que les aliments. Le rasberry devra être équipé d'un capteur pour l'humidité et la température , dans notre cas nous utiliserons le **[DHT22 temperature-humidity sensor + extras](https://www.adafruit.com/product/385)** celui-ci nous permet de jouer les deux fonctions. Une fois que le Raspberry pie effectue la capture d'humidité et de température , les informations seront envoyer du Raspberry vers une base de données.
+Pour ce faire , il faut que mon Raspberry soit dans le même lieu (frigo, armoire) que les aliments. Le rasberry devra être équipé d'un capteur pour l'humidité et la température , dans notre cas nous utiliserons le **[DHT22 temperature-humidity sensor + extras](https://www.adafruit.com/product/385)** celui-ci nous permet de jouer les deux fonctions. Une fois que le Raspberry pie effectue la capture d'humidité et de température , les informations seront envoyer du Raspberry vers une base de données.
 
 Enfin l'utilisateur doit voir dans l'application une zone où il verra la température et l'hygrométrie 
 
@@ -17,7 +17,7 @@ Enfin l'utilisateur doit voir dans l'application une zone où il verra la tempé
 * les données doivent être envoyées du Raspberry vers une base de données
 * Une base de données doit être préparée pour réceptionner les données
 
-* Le squelette de l'application est créée et fonctionnelle
+* Le squelette de l'application est créée et fonctionnelle pour recevoir les informations
 * L'application dois être connectée à la base de données 
 * Une page de l'application pour visionner La température et taux humidité
 
