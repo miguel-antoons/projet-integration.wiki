@@ -7,7 +7,7 @@ Notre client nous a faits par de sa satisfaction par rapport à notre travail, i
 Voici certain point à changer : 
 
 * La page setting doit être plus remplis
-* il aimerait l'ajout de produit local
+* il aimerait l'ajout de produit local , pouvoir via le formulaire d'ajout produit le rajouter sur la page liste aliment
 
 Ensuite, le client nous a briefé sur les choses prioritaires à effectuer pour le sprint 3 :
 
