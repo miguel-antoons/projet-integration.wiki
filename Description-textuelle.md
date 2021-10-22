@@ -20,7 +20,9 @@ La machine sera reliée à l'application qui permettra de recevoir les informati
 ## Fonctionnement et Installation
 ### Partie Physique
 La pièce mère de notre projet est **un Raspberry pie **que nous utiliserons comme scanner, capteur humidité et lumière et mesure de températures.
+
 ![Frigo intélligent](https://cdn.discordapp.com/attachments/888370003504689152/891692169017057381/shema_de_frigo.png)
+
 Dans le frigo vous retrouverez le rasberry pie avec ses composants : 
 > * Un scanner : Tous les produits seront scanner pour y récupérer les données
 > * Un capteur de température et humidité : Nous permet de surveiller l'état du Frigo
