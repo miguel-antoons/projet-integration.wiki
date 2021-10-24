@@ -1,75 +1,374 @@
 # Sprint 2 - Daily Scrum
 
+Le responsable de tous ces Daily Scrum est **Ben-Tahri Merwane** (Scrum Master).
+
+Les daily Scrum metting se déroulait tous les mardis et jeudi de la semaine.
+
+
+## Daily Scrum 1 du Sprint 2
+
+* 12/10/2021 - 16h08 à 16h25
+* Discord , chacun à tour de rôle
+* > Tout le monde était présent !
+* En dehors nous communiquons sur un salon discord dédié à ce projet
+
 ## 12/10/2021 - 16h08 à 16h25
 
 Nous avons brièvement discuté lors de ce Daily Scrum de ce que chacun a déjà réalisé et ce qu’il compte réaliser.
 
 > Tout le monde était présent !
 
-**Eliott :** a principalement travailler sur la page Home du projet qui arrive à sa fin. Il a aussi travaillé sur la page de l'état du lieu ou il a un souci avec le composant CardView de Kotlin mais commence à résoudre son problème 
+**Eliott :**
 
-**Mathis :** à travailler sur le bouton de connexion entre la page home et la page explication , la mise en forme de la page home à aussi été refaite. Maintenant il compte faire le corp de la page connecte qui permettra a l'utilisateur de savoir comment se connecter à  son rasberry pie
+Ce qu’Eliott a réalisé depuis le dernier Daily Scrum :
 
-**Miguel :** à continuer les formations Kotlin qui lui permettrons d'avancer sur ces US, Il va commencer la page permettant de recevoir les aliments de la base de données. Il a reçu les composants cette semaine permettant à rasberry de jouer ses fonctions de capteurs .
+> * Finalisation de la page Home
+> * Début de la mise en forme de l'état du lieu de stockage
 
-**Maxime :** a mis en place la base de donnée avec MongoDB et a mis en place un backend lui permettant de faire des tests , il à aussi terminer la barre de navigation
+`Problème : Eliot à un problème d'affichage avec l'élément CardView de Kotlin`
 
-**Alexis :** a mis en place la base de donnée avec MongoDB et a mis en place un backend lui permettant de faire des tests , il à aussi terminer la barre de navigation
+Ce qu'Eliott compte réaliser avant la fin de ce premier sprint :
 
-**Merwane :** à travailler sur le formulaire qui permet l'ajout des aliments dans une base de données qui est bientôt finis , il à aussi mis un backend et une base de données de tests pour s'entrainer.
+> * Terminer la Page Home
+> * Résoudre son problème de CarView
 
-## 12/10/2021 - 10h00 à 10h15
+
+***
+
+
+**Mathis :**
+
+Ce que Mathis a réalisé depuis le dernier Daily Scrum :
+
+> * Mise en place du bouton de connexion entre la page Home et la page d'explication de connexion
+> * Mise en forme de la page home
+
+
+Ce que Mathis compte réaliser avant la fin de ce sprint :
+
+> * Création de la page connexion pour que l'utilisateur sache comment se connecter
+
+***
+
+**Miguel :**
+
+Ce que Miguel a réalisé depuis le dernier Daily Scrum :
+
+> * Formation Kotlin
+
+Ce que Miguel compte réaliser avant la fin de ce sprint :
+
+> * Création de la page permettant l'affichage des éléments (Basée sur son US)
+
+`info : Miguel à reçu les composants pour le rasberry `
+
+***
+
+**Maxime :** 
+
+Ce que Maxime a réalisé depuis le dernier Daily Scrum :
+
+> * Mise en place de la base de données MongoDB local
+> * Barre de navigation terminée et fonctionnel
+
+Ce que Maxime compte réaliser avant la fin de ce  sprint :
+
+> * Ne sait pas encore
+
+
+***
+
+**Alexis :** 
+
+Ce qu’Alexis a réalisé depuis le dernier Daily Scrum :
+
+> * Mise en place de la base de données MongoDB local
+> * Barre de navigation terminée et fonctionnel
+
+Ce qu’Alexis compte réaliser avant la fin de ce  sprint :
+
+> * Ne sait pas encore
+
+
+***
+
+**Merwane :**
+
+Ce que Merwane a réalisé depuis le dernier Daily Scrum :
+
+> * Travail sur le formulaire d'ajout aliments (US)
+> * Mise en place un backend local + base de donnée pour des tests personnels
+
+Ce que Merwane compte réaliser avant la fin de ce  sprint :
+
+> * Terminer son formulaire ajout aliments
+
+
+## Daily Scrum 2 du Sprint 2
+
+* 14/10/2021 - 10h00 à 10h15
+* A l'Ephec (dans les logettes électronique) pendant le cours intégration ,chacun à tour de rôle
+* > Tout le monde était présent !
+* En dehors nous communiquons sur un salon discord dédié à ce projet
+
+
+## 14/10/2021 - 10h00 à 10h15
 
 Nous avons brièvement discuté lors de ce Daily Scrum de ce que chacun a déjà réalisé et ce qu’il compte réaliser.
 
 > Tout le monde était présent !
 
-**Eliott :** Finalisation de la page home , résolution de problème sur Github (Pull )
+**Eliott :**
 
-**Mathis :** Restructuration du Gitflows avec Mr Julien Castiaux et comtpe mettre en place un backend Test local.
 
-**Miguel :** Travaille sur la page product en frontend , continer sur la Page Product et mise en place du BackendTest local.
+Ce qu'Eliott a réalisé depuis le dernier Daily Scrum :
 
-**Maxime :** Schéma UML de la base de données MongoDB , et compte faire des tests unitaires et vérification du bon résultat de ces API.
+> * Finalisation de la page home
 
-**Alexis :** Formation de tests unitaires , MongoDB  et vérification du bon résultat de ces API.
+`Problème : Eliott à des problèmes avec des Pulls sur Github`
 
-**Merwane :** Formulaire pour l'ajout de données bientôt terminer (Passage d'un PopUp à une activity) , et compte terminer sa mise en forme.
+Ce que compte réaliser avant la fin de ce sprint :
 
-## 19/10/2021 - 17h05
+> * Ne sait pas
+
+***
+
+**Mathis :** 
+
+Ce que Mathis a réalisé depuis le dernier Daily Scrum :
+
+> * Réunion avec Monsieur Julien Castiaux pour la restructuration de notre Gitflow et notre manière de travailler avec Github
+
+Ce que Mathis compte réaliser avant la fin de ce sprint :
+
+> * Mise en place du backend local pour des tests
+
+***
+
+**Miguel :
+
+
+Ce que Miguel a réalisé depuis le dernier Daily Scrum :
+
+> * Travail sur la page product en kotlin
+
+Ce que Miguel compte réaliser avant la fin de ce sprint :
+
+> * Continuer la page product 
+> * Mise en place du backend local pour des tests
+
+
+
+**Maxime :** 
+
+
+Ce que Maxime a réalisé depuis le dernier Daily Scrum :
+
+> * Travail sur MongoDB
+> * Une api Utilisateur (Test) a été crée
+
+Ce que Maxime compte réaliser avant la fin de ce sprint :
+
+> * Tests Unitaires backend
+
+***
+
+**Alexis :**
+
+
+Ce qu’Alexis a réalisé depuis le dernier Daily Scrum :
+
+> * Formation Tests unitaires Frontend
+
+Ce qu’Alexis compte réaliser avant la fin de ce sprint :
+
+> * Tests unitaires Frontend
+
+***
+
+**Merwane :**
+
+
+Ce que Merwane a réalisé depuis le dernier Daily Scrum :
+
+> * Formulaire pour l'ajout de données bientôt terminer (Passage d'un Popup à une activity)
+
+Ce que Merwane compte réaliser avant la fin de ce sprint :
+
+> * Mise en forme du formulaire
+
+## Daily Scrum 3 du Sprint 2
+
+* 19/10/2021 - 17h05 à 17h27
+* Discord ,chacun à tour de rôle
+* > Tout le monde était présent !
+* En dehors nous communiquons sur un salon discord dédié à ce projet
+
+
+## 19/10/2021 - 17h05 à 17h27
 
 > Tout le monde était présent !
 
 Nous avons brièvement discuté lors de ce Daily Scrum de ce que chacun a déjà réalisé et ce qu’il compte réaliser.
 
-**Eliott :** US home terminer , il se renseigne sur des tests et va commencer les tests et faire du wiki. 
+**Eliott :** 
 
-**Mathis :** Mis en place la librairie tests backend, problème avec des commits + Mise en place Base de données Local + un fichier des tests TDD et terminer US ajout d'aliment dans la Base de données
 
-**Miguel :** Design de la page product + blueprint dans flask et résolution de commit pour semaine prochaine finie US
+Ce qu’Eliott a réalisé depuis le dernier Daily Scrum:
 
-**Maxime :** Renseignement sur les tests frontend
+> * US home terminer
 
-**Alexis :** Renseignement sur les tests frontend
+Ce qu’Eliott compte réaliser avant la fin de ce sprint :
 
-**Merwane :** En phase finale du formulaire d'ajout produit
+> * Vérifier le wiki et voir sur quoi il pourrait travailler
+> * Renseigner sur des tests
 
-## 21/10/2021 - 10h30
+***
+ 
+**Mathis :**
+
+
+Ce que Mathis a réalisé depuis le dernier Daily Scrum :
+
+> * Mise en place des tests backend (librairie python unittest)
+
+Ce que Mathis compte réaliser avant la fin de ce sprint :
+
+> * Mise en place Base de données Local + un fichier des tests TDD 
+> * terminer US ajout d'aliment dans la Base de données
+
+***
+
+**Miguel :**
+
+
+Ce que Miguel  a réalisé depuis le dernier Daily Scrum :
+
+> * Design de la page product
+> * blueprint dans flask
+
+Ce que Miguel  compte réaliser avant la fin de ce sprint :
+
+> * Ne sait pas encore
+
+***
+
+**Maxime :**
+
+Ce que Maxime  a réalisé depuis le dernier Daily Scrum :
+
+> * Renseignement sur les tests frontend
+
+Ce que Maxime  compte réaliser avant la fin de ce sprint :
+
+> * Mettre en place les tests frontend
+
+***
+
+**Alexis :** 
+
+Ce qu’Alexis a réalisé depuis le dernier Daily Scrum :
+
+> * Renseignement sur les tests frontend
+
+Ce qu’Alexis  compte réaliser avant la fin de ce sprint :
+
+> * Mettre en place les tests frontend
+
+***
+
+**Merwane :**
+
+Ce que Merwane a réalisé depuis le dernier Daily Scrum :
+
+> * Mise en forme du formulaire d'ajout produit
+
+Ce que Merwane compte réaliser avant la fin de ce sprint :
+
+> * Terminer Mise en forme du formulaire d'ajout produit
+
+## Daily Scrum 4 du Sprint 2
+
+* 21/10/2021 - 10h30 à 10h45
+* Après le cours intégration Ephec ,chacun à tour de rôle
+* > Tout le monde était présent !
+* En dehors nous communiquons sur un salon discord dédié à ce projet
+
+## 21/10/2021 - 10h30 à 10h45
 
 > Tout le monde était présent !
 
 Nous avons brièvement discuté lors de ce Daily Scrum de ce que chacun a déjà réalisé et ce qu’il compte réaliser.
 
 
-**Eliott :**  programmation rien , petit renseignement de tests et sprint rétrospréctive , et se renseigne tests front-end backdend sauvegarde aliments DB
+**Eliott :**
 
+Ce qu’Eliott a réalisé depuis le dernier Daily Scrum :
 
-**Mathis :** réparation erreur IDE , sauvegarde aliments DB
+> * Vérifie son planning sur wiki comme le sprint rétrospectif
 
-**Miguel :** hotfix , liste a produit recoit les produits , résolution erreur bouton retour page product , et compte terminer sa page produits et mise en place du rasberry
+Ce qu’Eliott compte réaliser avant la fin de ce sprint :
 
-**Maxime :** renseignent tests , 
+> * Se renseigner sur des tests front-end et backdend
+> * aider mathis pour la sauvegarde des aliments dans la base de donnée 
+
+***
+
+**Mathis :** 
+
+Ce que Mathis a réalisé depuis le dernier Daily Scrum : 
+
+> * Réparation erreur IDE
+
+Ce que Mathis compte réaliser avant la fin de ce sprint :
+
+> * la sauvegarde des aliments dans la base de donnée 
+
+***
+
+**Miguel :**
+
+Ce que Miguel a réalisé depuis le dernier Daily Scrum :
+
+> * La page product recoit les données du formulaire (local)
+> * Résolution d'un problème du formulaire de merwane
+
+Ce que Miguel compte réaliser avant la fin de ce sprint :
+
+> * Terminer la page product (ouverture de PopUp + séléction d'item)
+> * mise en place du rasberry
+
+***
+
+**Maxime :**
+
+Ce que Maxime a réalisé depuis le dernier Daily Scrum :
+
+> * Renseignement tests frontend
+
+Ce que Maxime compte réaliser avant la fin de ce sprint :
+
+> * Ne sait pas
 
 **Alexis :** Essaie tests frontend
 
-**Merwane :** formulaire ajout produit en finalisation et compte faire des tests et rasberry configuration
+Ce qu’Alexis  a réalisé depuis le dernier Daily Scrum :
+
+> * Essaie de tests Frontend
+
+Ce qu’Alexis compte réaliser avant la fin de ce sprint :
+
+> * tests Frontend
+
+***
+
+**Merwane :** 
+
+Ce que Merwane a réalisé depuis le dernier Daily Scrum :
+
+> * Formulaire ajout produit en finalisation
+
+Ce que Merwane compte réaliser avant la fin de ce sprint :
+
+> * Mise en place du rasberry pie 
+
