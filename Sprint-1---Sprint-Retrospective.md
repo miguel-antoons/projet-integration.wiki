@@ -1,4 +1,4 @@
-## Sprint 1 - Sprint Rétrospective : 7/10 à 14h10
+## Sprint 1 - Sprint Rétrospective : 7/10 à 14h10 - Eliott Lepage
 > Tout le monde est présent
 
 Le sprint rétrospective, dans le langage agile, s’inscrit dans le principe d’amélioration. Le but de cette réunion est que le prochain sprint (sprint 2) soit plus efficace que le précédent. C’est pourquoi nous avons fait un tour de parole où chacun exprime son ressenti par rapport au sprint, que ce soit un aspect plus négatif et/ou positif.
