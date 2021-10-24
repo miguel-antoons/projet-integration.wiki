@@ -23,19 +23,25 @@ Pour effectuer les calcules nous utilisons un planning poker en ligne : https://
 
 Nous en avons conclue que pour le prochain sprint nous devrions : 
 
-* Terminer la familiarisation avec Kotlin (TT04)
-* La page d'accord devras correspondre à la maquette
-* Le menu de Navigation devras correspondre à la maquette (US03)
-* Terminer l'ajout et suppression des aliments manuellement (US02)
+`* Terminer la familiarisation avec Kotlin (TT04)`
+
+`* La page d'accord devras correspondre à la maquette`
+
+`* Le menu de Navigation devras correspondre à la maquette (US03)`
+
+`* Terminer l'ajout et suppression des aliments manuellement (US02)`
 
 Ce sont les éléments que nous n'avons pas terminés pour le dernier sprint, mais qui arrive a leur fin.
 
 Voici les nouveaux éléments que nous devons faire : 
 
-* Préparation du Backend : mise en place d'un environnement Flask comme backend avec certains API (TT07)
-* Préparation de le BDD : mise en place de la base de données en MongoDB (TT05)
-* Préparation Tests unitaires : des tests unitaires au niveau du backend (TT08 et 09)
-* Sauvegarde de mes listes : la liaison entre la page ajout aliment et une base de donnée (US04)
+`* Préparation du Backend : mise en place d'un environnement Flask comme backend avec certains API (TT07)`
+
+`* Préparation de le BDD : mise en place de la base de données en MongoDB (TT05)`
+
+`* Préparation Tests unitaires : des tests unitaires au niveau du backend (TT08 et 09)`
+
+`* Sauvegarde de mes listes : la liaison entre la page ajout aliment et une base de donnée (US04)`
 
 Dans un deuxième temps, nous avons refait les calcules de la vélocité des US précédente ainsi que des taches techniques.
 Lors que nous avons refait les story point pour une même US ou TT , nous le précisons sur les cartes trello.
