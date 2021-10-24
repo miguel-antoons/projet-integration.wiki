@@ -1,6 +1,7 @@
 ## Sprint 1 - Sprint Review - Eliott Lepage
 
-> 6 octobre à 12h05
+**6 octobre à 12h05**
+
 > Tout le monde est présent
 
 Notre client a commencé par nous faire quelques remarques concernant le design de notre application SmartFridge sur base des maquettes. Les voici : 
