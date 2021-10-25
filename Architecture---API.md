@@ -22,7 +22,7 @@
 <td rowspan="2" >/client/username/password</td>
 <td>GET</td>
 <td>JSON</td>
-<td>Obtenez toutes les données des factures enregistrées</td>
+<td>Vérifier si le client dans la base de données, ainsi que son mot de passe</td>
 </tr>
 
 </body>
