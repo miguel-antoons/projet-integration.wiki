@@ -26,7 +26,7 @@
 <td rowspan="2" >/client/username/password</td>
 <td>GET</td>
 <td>JSON</td>
-<td rowspan="2" >http://localhost:5000/client/<username>/<password></td>
+<td rowspan="2" >http://localhost:5000/client/username/password</td>
 <td>200 OK</td>
 <td>Obtenez toutes les données des factures enregistrées</td>
 </tr>
