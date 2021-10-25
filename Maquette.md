@@ -12,8 +12,8 @@ La première page correspond à la page de chargement, celle-ci est vue par l'ut
 >- **Ajout d'un aliment** est un bouton qui va renvoyer l'utilisateur vers un formulaire d'encodage d'un aliment bien spécifique.
 >- **Statistiques** est un bouton qui redirige l'utilisateur vers une page qui montre la température et l'hygrométrie d'un frigo. 
 
-![page_chargement](https://github.com/miguel-antoons/projet-integration/blob/master/maquette/page_chargement.png)
-![page_accueil](https://github.com/miguel-antoons/projet-integration/blob/master/maquette/home.png)
+![page_de_chargement](https://github.com/miguel-antoons/projet-integration/blob/master/maquette/page_de_chargement.png)
+![page_home](https://github.com/miguel-antoons/projet-integration/blob/master/maquette/page_home.png)
 
  
 ---
@@ -30,17 +30,17 @@ Cette page affiche tous les aliments qui ont soit été introduits manuellement 
 >   - `Noir` : Votre produit est périmé !
 
 
-![page_liste_produits](https://github.com/miguel-antoons/projet-integration/blob/master/maquette/liste_produits.png)
-
----
-
+![page_liste_produits](https://github.com/miguel-antoons/projet-integration/blob/master/maquette/page_liste_produits.png)
 ![page_légende](https://github.com/miguel-antoons/projet-integration/blob/master/maquette/page_l%C3%A9gende.png)
-![page_détails_produit_01](https://github.com/miguel-antoons/projet-integration/blob/master/maquette/page_d%C3%A9tails_produit_01.png)
 
 ---
 
+![page_détails_produit_01](https://github.com/miguel-antoons/projet-integration/blob/master/maquette/page_d%C3%A9tails_produit_01.png)
 ![page_détails_produit_02](https://github.com/miguel-antoons/projet-integration/blob/master/maquette/page_d%C3%A9tails_produit_02.png)
-![page_connection_SmartFridge](https://github.com/miguel-antoons/projet-integration/blob/master/maquette/connecter.png)
+
+---
+
+![page_connection_SmartFridge](https://github.com/miguel-antoons/projet-integration/blob/master/maquette/page_connecter_smartfridge.png)
 
 ---
 
@@ -54,7 +54,7 @@ La première page permet à l'utilisateur d'encoder un aliment / produit manuell
 > - Catégorie  
 >   - Liste déroulante 
 
-![page_ajout_produit](https://github.com/miguel-antoons/projet-integration/blob/master/maquette/ajout.png)
+![page_ajout_produit](https://github.com/miguel-antoons/projet-integration/blob/master/maquette/page_formulaire_ajout_aliment.png)
 ![page_paramètres](https://github.com/miguel-antoons/projet-integration/blob/master/maquette/page_param%C3%A8tres.png)
 
 
