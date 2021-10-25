@@ -49,7 +49,7 @@ Lors que nous avons refait les story point pour une même US ou TT , nous le pr�
 ### lister les aspects intéressant du déroulement
 
 Le fait de pouvoir donner une note / Temps pour des US ou TT et de voir le note des autre permet d'éclaircir la chose .
-Si ma note est basse et celle d'un autre est plus élevée chacun peut donner son avis ou même expliquer de pourquoi sa note est ainsi, et de nous créons des discussions pour se mettre d'accord avec tous les points de vue.
+Si ma note est basse et celle d'un autre est plus élevée chacun peut donner son avis ou même expliquer de pourquoi sa note est ainsi, et de la nous créons des discussions/débats pour se mettre d'accord avec tous les points de vue.
 
 > Choses importantes :
 
