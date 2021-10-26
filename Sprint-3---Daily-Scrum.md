@@ -27,7 +27,7 @@ Terminer ses US, liste produit + commencer a configurer le Raspberry.
 
 
 ### Maxime :  
-avant : 
-Commencer la US connexion du client .
-après : 
-Terminer la US connexion du client.
+avant :   
+Commencer la US connexion du client .   
+après :    
+Terminer la US connexion du client.    
