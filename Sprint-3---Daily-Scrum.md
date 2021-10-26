@@ -1,5 +1,5 @@
 # Responsable daily scrum est Maxime Danlee.
-## 26-10-2021
+## 26-10-2021  
 ### Eliott :  
 
 
@@ -7,23 +7,23 @@
 
 
 ### Alexis :  
-avant : 
-Testing 
-après : 
-Reset password avec Merwane
-
-
+avant :   
+Testing   
+après :   
+Reset password avec Merwane  
+  
+  
 ### Merwane :  
-avant :
-Il a refait le wiki et la page reset password
-Après : 
-Continuer la US reset le password
+avant :   
+Il a refait le wiki et la page reset password  
+Après :   
+Continuer la US reset le password  
 
 ### Miguel : 
-avant :
-Pop up pour la liste des produits + réfactorer son code et il a changé la liste produit.
-Après : 
-Terminer ses US, liste produit + commencer a configurer le Raspberry.
+avant :  
+Pop up pour la liste des produits + réfactorer son code et il a changé la liste produit.   
+Après :   
+Terminer ses US, liste produit + commencer a configurer le Raspberry.  
 
 
 ### Maxime :  
