@@ -60,7 +60,7 @@ Notre application est conçu pour la sauvegarde :
 
 <tr>
 <td>3.</td>
-<td>users/<email></td>
+<td>users/{email}</td>
 <td>GET</td>
 <td>JSON</td>
 <td>http://localhost:5000/api/users/<email></td>
@@ -70,7 +70,7 @@ Notre application est conçu pour la sauvegarde :
 
 <tr>
 <td>4.</td>
-<td>api/users/modifier/{id}</td>
+<td>api/users/modifier/{username}</td>
 <td>PUT</td>
 <td>JSON</td>
 <td>http://localhost:5000/api/users/edit/{username}</td>
@@ -80,7 +80,7 @@ Notre application est conçu pour la sauvegarde :
 
 <tr>
 <td>5.</td>
-<td>api/users/supprimer/{id}</td>
+<td>api/users/supprimer/{username}</td>
 <td>DELETE</td>
 <td>JSON</td>
 <td>http://localhost:5000/api/users/delete/{username}</td>
