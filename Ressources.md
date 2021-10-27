@@ -3,6 +3,32 @@
 
 ## FrontEnd
 
+**Formation**
+
+> * https://kotlinlang.org/
+> * https://youtu.be/IvVhGmWxXvg
+> * https://youtu.be/xzLxUu2xO7s
+> * https://youtu.be/OP1kzA2QklM
+
+**Chapitre précis**
+
+RecycleView
+
+* https://youtu.be/9rcrYFO1ogc?list=PLdHg5T0SNpN1OXi3WeKn4QcFwS7wXbUfq
+* https://www.youtube.com/watch?v=UCddGYMQJCo
+
+EditText et Input
+
+* https://www.youtube.com/watch?v=FE6Jr4fz13E
+* https://www.geeksforgeeks.org/android-edittext-in-kotlin/
+
+Event
+
+* https://www.tutorialkart.com/kotlin-android/set-onclicklistener-button-kotlin-android/
+* https://www.youtube.com/watch?v=QmEjLiR2rGU
+
+
+
 
 ## Backend
 
