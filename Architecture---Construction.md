@@ -21,15 +21,15 @@ Nous utilisons des outils communs durant notre projet :
 
 Nous avons commencé par la mise en place du frontend car nous n'avions pas encore tous les composants du rasberrry pie.
 
-Les maquettes de notre application ont été faite en premier lieu , cela a permis à l'équipe de prendre une maquette ou certaine partie et de travailler dessus en groupe ou individuellement.
-
 Le langage **Kotlin** a été choisis pour mettre en place notre application , nous utilisons tous l'IDE Android studio avec son linter par défaut du nom **Android Lint ou lint**.
+
+Les maquettes de notre application ont été faite en premier lieu , cela a permis à l'équipe de prendre une maquette ou certaine partie et de travailler dessus en groupe ou individuellement.
 
 Nous mettons en place d'abord la mise en formes de maquettes avec des fichiers XLM et ensuite les classes/fonctions qui suivent derrière dans un fichier Kotlin.
 
 ### 2. Backend
 
-Comme serveur backend nous utiliserons un serveur web composée du Framework Python **Flask** et d'une base de données **MongoDB**
+
 
 
 
