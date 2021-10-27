@@ -70,7 +70,7 @@ Notre application est conçu pour la sauvegarde :
 
 <tr>
 <td>4.</td>
-<td>/facture/modifier/{id}</td>
+<td>api/users/modifier/{id}</td>
 <td>PUT</td>
 <td>JSON</td>
 <td>http://localhost:5000/api/users/edit/{username}</td>
@@ -80,12 +80,12 @@ Notre application est conçu pour la sauvegarde :
 
 <tr>
 <td>5.</td>
-<td>/facture/supprimer/{id}</td>
+<td>api/users/supprimer/{id}</td>
 <td>DELETE</td>
 <td>JSON</td>
 <td>http://localhost:5000/api/users/delete/{username}</td>
 <td>200 OK</td>
-<td>Supprimer une facture via son pseudo</td>
+<td>Supprimer un utilisateur via son pseudo</td>
 </tr>
 
 </body>
