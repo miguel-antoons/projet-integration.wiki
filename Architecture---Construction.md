@@ -27,8 +27,11 @@ Les maquettes de notre application ont été faite en premier lieu , cela a perm
 
 Nous mettons en place d'abord la mise en formes de maquettes avec des fichiers XLM et ensuite les classes/fonctions qui suivent derrière dans un fichier Kotlin.
 
-### 2. Backend
+### [2. Backend](https://github.com/miguel-antoons/projet-integration/wiki/Architecture---Back-End)
 
+### [2.1 API](https://github.com/miguel-antoons/projet-integration/wiki/Architecture---API)
+
+### [3. DataBase](https://github.com/miguel-antoons/projet-integration/wiki/Architecture---Database)
 
 
 
