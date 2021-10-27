@@ -19,7 +19,7 @@ Nous utilisons des outils communs durant notre projet :
 
 ## Étape de construction
 
-### [1.  Fronend](https://github.com/miguel-antoons/projet-integration/wiki/Architecture---Front-end)
+### [1.  Frontend](https://github.com/miguel-antoons/projet-integration/wiki/Architecture---Front-end)
 
 ### [2. Backend](https://github.com/miguel-antoons/projet-integration/wiki/Architecture---Back-End)
 
