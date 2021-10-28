@@ -8,24 +8,13 @@ Voici schéma représentant le fonctionnement de notre application.
 
 # Construction
 
-Au niveau de la construction nous nous sommes mis d'accord sur des étapes : 
+## [1.  Frontend](https://github.com/miguel-antoons/projet-integration/wiki/Architecture---Front-end)
 
-Nous utilisons des outils communs durant notre projet :
-
-* Communication -> Discord
-* Gestion de projet -> Trello
-* Suivi du temps -> Clokify
-* Mise en commun de code -> Github
-
-## Étape de construction
-
-### [1.  Frontend](https://github.com/miguel-antoons/projet-integration/wiki/Architecture---Front-end)
-
-### [2. Backend](https://github.com/miguel-antoons/projet-integration/wiki/Architecture---Back-End)
+## [2. Backend](https://github.com/miguel-antoons/projet-integration/wiki/Architecture---Back-End)
 
 ### [2.1 API](https://github.com/miguel-antoons/projet-integration/wiki/Architecture---API)
 
-### [3. DataBase](https://github.com/miguel-antoons/projet-integration/wiki/Architecture---Database)
+## [3. DataBase](https://github.com/miguel-antoons/projet-integration/wiki/Architecture---Database)
 
 
 
