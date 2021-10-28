@@ -2,8 +2,8 @@
 
 Pour le moment nous utilisons chacun une base de données locale. Avec deux collections, une "Users" et une "Aliments".
 
-"Aliments" exemple :   
-´´´json
+"Aliments" exemple :  
+```
 {  
    "_id":{     
       "$oid":"616ddebf0bd63bb3367d13fa"   
@@ -21,8 +21,11 @@ Pour le moment nous utilisons chacun une base de données locale. Avec deux coll
    "proteins:"29",  
    "minerals":"2"
 }
-´´´
-"Users" exemple :   
+```
+  
+
+"Users" exemple :  
+``` 
 {
    "_id":{
       "$oid":"61646ccb5f9c22609116bef3"
@@ -33,7 +36,7 @@ Pour le moment nous utilisons chacun une base de données locale. Avec deux coll
    "pseudo":"Miki",
    "password":"Miki1234"
 }
-
+```
 Implémentation de la base de données en local :  
 1) télécharger Mondodb et Mongodb Compass [Download](https://www.mongodb.com/try/download/community)
 2) lancer MongoDB Compass et cliquer sur connect
