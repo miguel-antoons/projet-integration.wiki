@@ -8,7 +8,7 @@ Les maquettes de notre application ont été faite en premier lieu , cela a perm
 
 Nous mettons en place d'abord la mise en formes de maquettes avec des fichiers XLM et ensuite les classes/fonctions qui suivent derrière dans un fichier Kotlin.
 
-**Ressources :**
+### Ressources
 
 **Formation**
 
