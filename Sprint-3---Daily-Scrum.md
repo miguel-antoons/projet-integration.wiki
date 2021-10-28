@@ -2,8 +2,11 @@
 ## 26-10-2021, 20h à 20h20
 Nous étions tous présent
 ### Eliott :  
-
-
+avant :   
+Terminer US trier, terminer les maquettes + formation backend pour l'inscription     
+après :    
+Terminer US inscription + faire du testing  
+  
 ### Mathis :  
 
 
