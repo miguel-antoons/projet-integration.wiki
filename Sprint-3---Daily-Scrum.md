@@ -2,39 +2,39 @@
 ## 26-10-2021, 20h à 20h20
 Nous étions tous présent
 ### Eliott :  
-avant :   
+**avant :**   
 Terminer US trier, terminer les maquettes + formation backend pour l'inscription     
-après :    
+**après :**    
 Terminer US inscription + faire du testing  
   
 ### Mathis :  
-avant :   
+**avant :**   
 formation API rest en Kotlin   
-Après :   
+**Après :**   
 Terminer US sauvegarde des aliments dans la DB + chercher DOC sur javalin pour les APIs   
    
 ### Alexis :  
-avant :   
+**avant :**   
 Testing   
-après :   
+**après :**   
 Reset password avec Merwane  
   
   
 ### Merwane :  
-avant :   
+**avant :**   
 Il a refait le wiki et la page reset password  
-Après :   
+**Après :**   
 Continuer la US reset le password  
 
 ### Miguel : 
-avant :  
+**avant :**  
 Pop up pour la liste des produits + réfactorer son code et il a changé la liste produit.   
-Après :   
+**Après :**   
 Terminer ses US, liste produit + commencer a configurer le Raspberry.  
 
 
 ### Maxime :  
-avant :   
+**avant :**   
 Commencer la US connexion du client .   
-après :    
+**après :**    
 Terminer la US connexion du client.    
