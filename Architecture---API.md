@@ -4,7 +4,6 @@ Pour notre projet, nous utiliserons des API pour assurer l'échange de données 
 * échange de données sur le produits,
 * échange de données utlisateurs,
 * échange de données provenant du frigo (humidité, température, luminosité),
-* 
 
 ### API
 
