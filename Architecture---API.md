@@ -14,119 +14,65 @@ Notre application est conçu pour la sauvegarde :
 
 ***
 
-### Utilisateur API
+### API
 
 <table border="1" >
 <thead>
-<tr>
-
-<th>#</th>
 
 <th>Route</th>
-
 <th>Méthode</th>
-
 <th>Type</th>
-
-<th>  Route complète </th>
-
-<td>Code retour</th>
-
 <th>Description</th>
 
-</tr>
 </thead>
+
 <body>
 
 <tr>
-<td>1.</td>
-<td rowspan="2" >/users</td>
-<td>GET</td>
+<td>/api/users/id</td>
+<td>GET, POST, PUT, DELETE</td>
 <td>JSON</td>
-<td rowspan="2" >http://localhost:5000/api/users</td>
-<td>200 OK</td>
-<td>Obtenez toutes les données des utilisateurs enregistrées</td>
+<td>Obtenez des inforamtions sur un utilisateur</td>
 </tr>
 
 <tr>
-<td>2.</td>
-<td>POST</td>
+<td>/api/login/</td>
+<td>POST, GET</td>
 <td>JSON</td>
-
-<td>201 CREATED</td>
-<td>Ajoutez un utilisateur dans la base de données</td>
-
+<td>Peremttre un login dans le programme</td>
 </tr>
 
 <tr>
-<td>3.</td>
-<td>users/{email}</td>
-<td>GET</td>
+<td>/api/signIn/</td>
+<td>POST, GET</td>
 <td>JSON</td>
-<td>http://localhost:5000/api/users/<email></td>
-<td>200 OK</td>
-<td>Obtenez les données d'un utilisateur enregistré via son email</td>
+<td>Enregistrer un utilisateur dans la base de données à l'aide d'un formulaire d'inscription</td>
 </tr>
 
 <tr>
-<td>4.</td>
-<td>api/users/modifier/{username}</td>
-<td>PUT</td>
+<td>/api/food/fridge_id</td>
+<td>POST, GET, PUT, DELETE</td>
 <td>JSON</td>
-<td>http://localhost:5000/api/users/edit/{username}</td>
-<td>200 OK</td>
-<td>Modifier (mettre à jour) un utilisateur via son pseudo</td>
+<td>Enregistrer, modifier, supprimer ou mettre à jour des produits dans le programme pour un frigo spécifique</td>
 </tr>
 
 <tr>
-<td>5.</td>
-<td>api/users/supprimer/{username}</td>
-<td>DELETE</td>
+<td>/api/temerature/fridge_id</td>
+<td>POST, GET</td>
 <td>JSON</td>
-<td>http://localhost:5000/api/users/delete/{username}</td>
-<td>200 OK</td>
-<td>Supprimer un utilisateur via son pseudo</td>
+<td>Enregistrer, récupérer les informations sur la température d'un frigo spécifique</td>
+</tr>
+
+<tr>
+<td>/api/light/fridge_id</td>
+<td>POST, GET</td>
+<td>JSON</td>
+<td>Enregistrer, récupérer les informations sur la luminosité d'un frigo spécifique</td>
 </tr>
 
 </body>
 </table>
 
-
-
-
-
-
-
-<table border="1" >
-<thead>
-<tr>
-
-<th>#</th>
-
-<th>Route</th>
-
-<th>Méthode</th>
-
-<th>Type</th>
-
-<th>Description</th>
-
-</tr>
-</thead>
-<body>
-
-<tr>
-<td>1.</td>
-<td rowspan="2" >/api/login/username/password</td>
-<td>GET</td>
-<td>JSON</td>
-<td>Vérifier si le client se trouve dans la base de données, ainsi que son mot de passe.  
-Si oui alors il retourne les données du client, si non alors il retourne un tableau vide.
-</td>
-</tr>
-
-</body>
-</table>
 
 
 
