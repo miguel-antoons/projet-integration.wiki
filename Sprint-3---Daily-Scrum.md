@@ -8,8 +8,11 @@ après :
 Terminer US inscription + faire du testing  
   
 ### Mathis :  
-
-
+avant :   
+formation API rest en Kotlin   
+Après :   
+Terminer US sauvegarde des aliments dans la DB + chercher DOC sur javalin pour les APIs   
+   
 ### Alexis :  
 avant :   
 Testing   
