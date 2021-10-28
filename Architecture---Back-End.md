@@ -1,19 +1,11 @@
 # Back-end
 
-Nous utilisons un **Backend orienté serveur** basé sur FLASK qui fourniras les demandes frontend. Comme serveur backend nous utiliserons un serveur web composée du Framework Python **Flask** et d'une base de données **MongoDB**
+Pour le back-end, nous avons opté pour Flask. Flask servira comme lien entre la base de données et le front-end. Ceci est fait à l'aide de différents API. Notre back-end est strucuturé comme suit :
 
+* Le fichier principal est l'**app.py**. c'est là que l'insftance Flask sera créé et que notre back-end sera parametré. C'est le point de démarrage du back-end.
+* Les API sont divisés dans plusieurs fichiers. Chaque route est donc isolé dans un fichier. Ces fichiers se trouvent dans le dossier **api** se trouvant dans le même dossier que l'**app.py**. Cette structure est possible à l'aide de blueprints qui permet de passer l'instance flask à des sous dossiers.
+* Pour chaque méthode d'API (i.e. GET, POST, PUT, ...) une (ou plusieurs) fonction(s) est créé. Ceci implique que depuis la fonction principale contenant la route de l'api, une fontion est appelé pour chaque API.
 
-L’architecture de notre backend orientée serveur se compose des trois couches suivantes, présentées ci-dessous : 
+Pour le développement, nous utilisons le se rveur de développement par défaut proposé par Flask. Pour le déploiement, nous utiliserons Gunicorn en tant que serveur Flask.
 
-Application : Flask est notre framework qui soumet diverses requêtes à la base de données. 
-
-API : Nos API ne sont pas toute définis mais vous pouvez déjà apercevoir un prototype des normes que nous utiliserons.
-
-La base de données : MongoDB est la base de données qui est utilisée par les API.
-
-
-
-Pour l'instant notre Backend est local , mais une fois toutes les taches faites et fonctionnelles nous migrerons sur un serveur en ligne.
-
-
-
+Le front-end fera donc des demandes (à l'aide d'API) à Flask, ce-dernier va faire des requêtes à la base de données si nécessaire. Enfin, Flask renvoi des infos à Flask sous format JSON si nécessaire.
