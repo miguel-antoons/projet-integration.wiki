@@ -27,9 +27,20 @@ Le format suivant est à respecter:
 * **WHY**
 
 Le _TAG_ correspond à la modification ( ADD, REMOVE, EDIT), ensuite on tape un titre puis une laisse une ligne blanche.
-Le _WHY_ correspond à pourquoi faisons nous ce changement ( un lien vers la US est utile ).
+Le _WHY_ correspond à pourquoi faisons nous ce changement ( un lien vers la US est utile ). Une fois cela fait il suffit de faire _esc_ puis _:x_ ce qui conclu notre commit. 
+ 
+Ensuite, afin d'éviter les conflits lors du merge de la pull request, il faut mettre à jour la branche develop et rebase la feature_branch par dessus ces mises à jours. Pour ce faire, il suffit d'entrer les commandes suivantes : 
+`git checkout develop`
+`git pull`
+`git ceckout feature_branch`
+`git rebase develop`
 
-Une fois cela fait il suffit de faire _esc_ puis _:x_ ce qui conclu notre commit. Une fois cela fait, il nous reste à taper la commande `git push origin feature_branch`. un lien vers github va apparaitre, il suffit de cliquer dessus.
+Il se peut que le rebase se fasse sans problème. Dans le cas contraire, la commande demande de résoudre les conflits avant de continuer. Il faut donc retrouver ces conflits (les fichiers ayant des conflits sont cités lors de l'output de la commande `git rebase develop`) et les résoudre. Une fois les conflits résolus, exécutez la commande suivante : 
+`git add <fichier avec conflits résolus>`
+`git rebase --continue` 
+Ceci devrait cloturer le rebase et résoudre les éventuels conflits avec la branche develop.
+
+Une fois cela fait, il nous reste à taper la commande `git push origin feature_branch`. un lien vers github va apparaitre, il suffit de cliquer dessus.
 
 Il s'agit en fait de la pull request, nous devons donc la completer puis notifier nos collaborateurs afin qu'ils valident le commit.
 
