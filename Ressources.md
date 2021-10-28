@@ -1,6 +1,5 @@
 # Ressources & Liens
 
-
 ## FrontEnd
 
 Cette liste n'est pas précise puisque nous cherchons toujours dans le tas du travail , lorsque nous nous posons des questions nous effectuons des recherches internet ou des vidéos.
@@ -29,12 +28,12 @@ Event
 * https://www.tutorialkart.com/kotlin-android/set-onclicklistener-button-kotlin-android/
 * https://www.youtube.com/watch?v=QmEjLiR2rGU
 
-API REST
-
-* https://javalin.io/documentation#getting-started
-
-
 ## Backend
+
+Installation 
+
+* https://flask.palletsprojects.com/en/1.1.x/installation/
+* https://github.com/miguel-antoons/projet-integration/wiki/Manuel-Installation
 
 
 ## MongoDB
