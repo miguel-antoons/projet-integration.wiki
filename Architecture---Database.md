@@ -1,6 +1,6 @@
 # Database
 
-Pour le moment nous utilisons chacun une base de données locale. Avec deux collections, une Users et une Products.
+Pour le moment nous utilisons chacun une base de données locale. Avec deux collections, une "Users" et une "Aliments".
 
 
 Implémentation de la base de données en local :  
