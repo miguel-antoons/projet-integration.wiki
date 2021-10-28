@@ -28,6 +28,11 @@ Event
 * https://www.tutorialkart.com/kotlin-android/set-onclicklistener-button-kotlin-android/
 * https://www.youtube.com/watch?v=QmEjLiR2rGU
 
+API 
+
+* https://medium.com/innovation-development/une-api-rest-kotlin-développée-en-5-minutes-63a189b80809
+* https://javalin.io/documentation#getting-started
+
 ## Backend
 
 Installation 
