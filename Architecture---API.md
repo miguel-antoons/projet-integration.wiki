@@ -1,18 +1,10 @@
 # API
 
-Sur cette page vous retrouvez la description de nos API (ressources, endpoints, paramètres, réponses, exemples, idéalement réalisée avec un outil adapté ...).
-
-## Ressources
-
-Notre application est conçu pour la sauvegarde : 
-
-* Utilisateur
-* Aliment
-* Température
-* Humidité
-* Lumière
-
-***
+Pour notre projet, nous utiliserons des API pour assurer l'échange de données entre le font-end et la base de données. On retrouve nottement des API pour les fonction suivantes : 
+* échange de données sur le produits,
+* échange de données utlisateurs,
+* échange de données provenant du frigo (humidité, température, luminosité),
+* 
 
 ### API
 
