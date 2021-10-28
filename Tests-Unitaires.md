@@ -60,3 +60,23 @@ L'écriture de classes de tests avec JUnit 5 est similaire à celle avec JUnit 4
 | @Tag               |   Définir une balise sur une classe ou une méthode qui permettra de filtrer les tests exécutés. Cette annotation est équivalente aux Categories de JUnit 4 ou aux groups de TestNG   |
 | @Disabled          |  Désactiver les tests de la classe ou la méthode annotée.  Cette annotation est similaire à @Ignore de JUnit 4    |
 | @ExtendWith        |  Enregistrer une extension    |
+
+Basiquement, il faut écrire une classe contenant des méthodes annotées pour implémenter les cas de tests ou le cycle de vie des tests. Les méthodes qui implémentent des cas de tests utilisent des assertions pour faire les vérifications requises.
+
+### Les assertions
+
+Les assertions ont pour rôle de faire des vérifications pour le test en cours. Si ces vérifications échouent, alors l'assertion lève une exception qui fait échouer le test.
+
+Les assertions classiques permettent de faire des vérifications sur une instance ou une valeur ou effectuer des comparaisons. Ces assertions permettent de comparer les données obtenues avec celles attendues dans un cas de test.
+
+| Egalite           | Nullite         | Exceptions     |
+|-------------------|-----------------|----------------|
+| assertEquals()    | assertNull()    | assertThrows() |
+| assertNotEquals() | assertNotNull() |                |
+| assertTrue()      |                 |                |
+| assertFalse()     |                 |                |
+| assertSame()      |                 |                |
+| assertNotSame()   |                 |                |
+
+
+## Back End
