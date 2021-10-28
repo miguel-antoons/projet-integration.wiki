@@ -37,7 +37,8 @@ Ensuite, afin d'éviter les conflits lors du merge de la pull request, il faut m
 
 Il se peut que le rebase se fasse sans problème. Dans le cas contraire, la commande demande de résoudre les conflits avant de continuer. Il faut donc retrouver ces conflits (les fichiers ayant des conflits sont cités lors de l'output de la commande `git rebase develop`) et les résoudre. Une fois les conflits résolus, exécutez la commande suivante : 
 `git add <fichier avec conflits résolus>`
-`git rebase --continue` 
+`git rebase --continue`  
+
 Ceci devrait cloturer le rebase et résoudre les éventuels conflits avec la branche develop.
 
 Une fois cela fait, il nous reste à taper la commande `git push origin feature_branch`. un lien vers github va apparaitre, il suffit de cliquer dessus.
