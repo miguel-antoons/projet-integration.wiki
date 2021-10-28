@@ -8,4 +8,4 @@ Pour le back-end, nous avons opté pour Flask. Flask servira comme lien entre la
 
 Pour le développement, nous utilisons le se rveur de développement par défaut proposé par Flask. Pour le déploiement, nous utiliserons Gunicorn en tant que serveur Flask.
 
-Le front-end fera donc des demandes (à l'aide d'API) à Flask, ce-dernier va faire des requêtes à la base de données si nécessaire. Enfin, Flask renvoi des infos à Flask sous format JSON si nécessaire.
+Le front-end va donc effectuer des requêtes un VPS. Sur ce vps, l'instance Flask que nous avons conçu va traiter ces demandes. Dans le cas où le front-end demande d'enregistrer des données, Flask va ajouter ce données dans la base de données. Si par contre le front-end fair une requête pour obtenir des données, Flask se chargera d'aller chercher ses données dans la base de données et de les envoyer au front-end.
