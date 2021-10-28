@@ -78,5 +78,80 @@ Les assertions classiques permettent de faire des vérifications sur une instanc
 | assertSame()      |                 |                |
 | assertNotSame()   |                 |                |
 
+***
 
 ## Back End
+
+### Description du Framework de tests unitaires - unittest
+
+Le cadre applicatif de tests unitaires unittest était au départ inspiré par JUnit et ressemble aux principaux frameworks de tests unitaires des autres langages. Il gère l'automatisation des tests, le partage de code pour la mise en place et la finalisation des tests, l'agrégation de tests en collections, et l'indépendance des tests par rapport au framework utilisé.
+
+**Catégorie** : 
+
+On distingue différentes catégories de tests :
+
+* Tests unitaires : testent une partie (une unité) d’un système afin de s’assurer qu’il fonctionne correctement (build the system right)
+
+* Tests d’acceptation : testent le système afin de s’assurer qu’il est conforme aux besoins (build the right system)
+
+* Tests d’intégration : testent le système sur une plate-forme proche de la plate-forme cible
+
+* Tests de sécurité : testent que l’application ne contient pas de failles de sécurité connues (injection de code, attaque XSS, …)
+
+*Tests de robustesse : testent le comportement de l’application au limite des ressources disponibles (mémoire, CPU, …) sur la plate-forme
+
+
+> Un test automatisé est un programme qui se découpe en trois étapes dites AAA pour Arrange, Act, Assert.
+
+> Arrange
+
+>     La mise en place de l’environnement : création et initialisation des objets nécessaires à l’exécution du test.
+> Act
+
+>     Le test proprement dit.
+> Assert
+
+>     La vérification des résultats obtenus par le test.
+
+
+### Structure d’une classe de test
+
+
+Les tests sont regroupés dans des classes de test. Généralement, on groupe dans une classe les tests ayant la même classe ou le même module comme point d’entrée. La classe de test doit impérativement héritée de unittest.TestCase. Les tests sont représentés par des méthodes dont le nom commence par test.
+
+Par exemple , pour une famille d' API nous mettrons en place une clasee de tests Unitest.
+
+**Exemple basique**
+
+Le module unittest fournit un riche ensemble d'outils pour construire et lancer des tests. Cette section montre qu'une petite partie des outils suffit pour satisfaire les besoins de la plupart des utilisateurs.
+
+Voici un test d'api : [ici](https://github.com/miguel-antoons/projet-integration/blob/develop/flask/tests.py)
+
+Pour exécuter une classe de test, il faut utiliser la fonction unittest.main(). Pour permettre de rendre le module de test exécutable, on ajoute donc dans le fichier :
+
+if __name__ == '__main__':
+    unittest_main()
+
+Il est possible d’exécuter des instructions avant et après chaque test pour allouer et désallouer des ressources nécessaires à l’exécution des tests. On redéfinit pour cela les méthodes setUp() et tearDown().
+
+| Méthode      |       vérifie      |   
+|---------------------------|----------------------|
+| assertEqual(a, b)         | a == b               |   |
+| assertNotEqual(a, b)      | a != b               |  
+| assertTrue(x)             | bool(x) is True      |   
+| assertFalse(x)            | bool(x) is False     |   
+| assertIs(a, b)            | a is b               |   
+| assertIsNot(a, b)         | a is not b           |   
+| assertIsNone(x)           | x is None            |  
+| assertIsNotNone(x)        | x is not None        |   
+| assertIn(a, b)            | a in b               |  
+| assertNotIn(a, b)         | a not in b           |   
+| assertIsInstance(a, b)    | isinstance(a, b)     |  
+| assertNotIsInstance(a, b) | not isinstance(a, b) |  
+
+
+
+
+
+
+
