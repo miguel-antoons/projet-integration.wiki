@@ -6,6 +6,8 @@ Les maquettes de notre application ont été faite en premier lieu , cela a perm
 
 Nous mettons en place d'abord la mise en formes de maquettes avec des fichiers XLM , des drawables et des valeurs et ensuite les classes/fonctions qui suivent derrière dans un fichier Kotlin.
 
+Notre projet est composée de différents fichiers et dossiers mais nous utilisons principalement ceux cité ci-dessous.
+
 Notre Front-End est structuré comme ceci : 
 
 * AndroidManifest.xml : 
@@ -17,11 +19,11 @@ Notre Front-End est structuré comme ceci :
 >     Le nom de l’application,
 >     Les composants(Activité,service,BroadcastReceiver,ContenProvider) de votre application
 
-*java : 
+* java : 
 
 > Le répertoire Java:Ce répertoire contient tous les fichiers de code source de votre application , activité et fragment y sont liée
 
-*Res : 
+* Res : 
 
 > ce répertoire contient toutes les ressources de votre application tel que:
 
@@ -30,7 +32,7 @@ Notre Front-End est structuré comme ceci :
 >     Un ou plusieurs fichiers layout,
 >     les couleurs etc.
 
-*Gradle Scripts : contient des fichiers telle les dépendances , implémentations ...
+* Gradle Scripts : contient des fichiers telle les dépendances , implémentations ...
 
 
 
