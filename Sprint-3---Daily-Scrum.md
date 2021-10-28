@@ -39,7 +39,7 @@ Commencer la US connexion du client .
 **après :**    
 Terminer la US connexion du client. 
 
-## 28-10-2021, 10h40 à 20h20
+## 28-10-2021, 10h40 à 10h50
 Nous étions tous présent
 ### Eliott :  
 **avant :**   
