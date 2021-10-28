@@ -1,3 +1,3 @@
 Sprint  3   Sprint Retrospective
 
-Commentaire des professeurs :   
+Commentaires des professeurs :   
