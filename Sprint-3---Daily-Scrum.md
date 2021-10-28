@@ -37,4 +37,44 @@ Terminer ses US, liste produit + commencer a configurer le Raspberry.
 **avant :**   
 Commencer la US connexion du client .   
 **après :**    
-Terminer la US connexion du client.    
+Terminer la US connexion du client. 
+
+## 28-10-2021, 10h40 à 20h20
+Nous étions tous présent
+### Eliott :  
+**avant :**   
+Frontend US inscription + terminer wiki git et devops  
+**après :**    
+Terminer US inscription backend  
+  
+### Mathis :  
+**avant :**   
+formation API rest en Kotlin + chercher DOC sur javalin pour les APIs   
+**Après :**   
+Terminer US sauvegarde des aliments dans la DB 
+   
+### Alexis :  
+**avant :**   
+Testing + wiki test unitaire
+**après :**   
+Terminer US personnel wiki et faire avec Merwane US reset password
+  
+  
+### Merwane :  
+**avant :**   
+Mise en forme page reset password  + architecture wiki + test
+**Après :**   
+Continuer la page reset password
+
+### Miguel : 
+**avant :**  
+Commencer modification du produit    
+**Après :**   
+Commencer implémentation du Raspberry. 
+
+
+### Maxime :  
+**avant :**   
+Faire US connexion du client
+**après :**    
+Faire design connexion client  
