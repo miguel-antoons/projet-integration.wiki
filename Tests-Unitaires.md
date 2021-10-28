@@ -134,6 +134,8 @@ if __name__ == '__main__':
 
 Il est possible d’exécuter des instructions avant et après chaque test pour allouer et désallouer des ressources nécessaires à l’exécution des tests. On redéfinit pour cela les méthodes setUp() et tearDown().
 
+Pour réaliser les assertions, une classe de test hérite de unittest.TestCase des méthodes d’assertion.
+
 | Méthode      |       vérifie      |   
 |---------------------------|----------------------|
 | assertEqual(a, b)         | a == b               |   |
@@ -149,6 +151,11 @@ Il est possible d’exécuter des instructions avant et après chaque test pour 
 | assertIsInstance(a, b)    | isinstance(a, b)     |  
 | assertNotIsInstance(a, b) | not isinstance(a, b) |  
 
+Toutes ces méthodes acceptent le paramètre optionnel msg pour passer un message d’erreur à afficher si l’assertion échoue.
+
+### Exécution des tests
+
+commande de tests : python3 -m unittest fichier_test.py
 
 
 
