@@ -3,7 +3,8 @@
 Pour le moment nous utilisons chacun une base de données locale. Avec deux collections, une "Users" et une "Aliments".
 
 "Aliments" exemple :   
-´´´ {  
+´´´json
+{  
    "_id":{     
       "$oid":"616ddebf0bd63bb3367d13fa"   
    },   
