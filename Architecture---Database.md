@@ -3,24 +3,24 @@
 Pour le moment nous utilisons chacun une base de données locale. Avec deux collections, une "Users" et une "Aliments".
 
 "Aliments" exemple :   
-{
-   "_id":{
-      "$oid":"616ddebf0bd63bb3367d13fa"
-   },
-   "name":"POMME",
-   "quantity":"500",
-   "date":"18/10/2021",
-   "category":"Fruits",
-   "place":"Frigo",
-   "ingrédient": [],
-   "weigth":"300",
-   "energy":"250",
-   "fat":"35",
-   "carbohydrates":"10",
-   "proteins:"29",
+´´´ {  
+   "_id":{     
+      "$oid":"616ddebf0bd63bb3367d13fa"   
+   },   
+   "name":"POMME",  
+   "quantity":"500",  
+   "date":"18/10/2021",   
+   "category":"Fruits",  
+   "place":"Frigo",  
+   "ingrédient": [],   
+   "weigth":"300",  
+   "energy":"250",  
+   "fat":"35",  
+   "carbohydrates":"10",  
+   "proteins:"29",  
    "minerals":"2"
 }
-
+´´´
 "Users" exemple :   
 {
    "_id":{
