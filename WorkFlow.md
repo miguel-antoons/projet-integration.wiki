@@ -32,7 +32,7 @@ Le _WHY_ correspond à pourquoi faisons nous ce changement ( un lien vers la US 
 Ensuite, afin d'éviter les conflits lors du merge de la pull request, il faut mettre à jour la branche develop et rebase la feature_branch par dessus ces mises à jours. Pour ce faire, il suffit d'entrer les commandes suivantes : 
 `git checkout develop`
 `git pull`
-`git ceckout feature_branch`
+`git checkout feature_branch`
 `git rebase develop`
 
 Il se peut que le rebase se fasse sans problème. Dans le cas contraire, la commande demande de résoudre les conflits avant de continuer. Il faut donc retrouver ces conflits (les fichiers ayant des conflits sont cités lors de l'output de la commande `git rebase develop`) et les résoudre. Une fois les conflits résolus, exécutez la commande suivante : 
