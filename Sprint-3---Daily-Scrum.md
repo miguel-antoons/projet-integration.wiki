@@ -85,18 +85,21 @@ Nous étions tous présent
 ### Eliott :  
 **avant :**   
 Frontend de la page inscription terminée et début du backend
+
 **après :**    
 Terminé le backend et demandé l'aide de quelqu'un + faire les tests
   
 ### Mathis :  
 **avant :**   
 L'API POST est terminée pour la sauvegarde des aliments
+
 **Après :**   
 Relié l'API à la base de données et faire un GET de rafraichissement au niveau de la liste
    
 ### Alexis :  
 **avant :**   
 Page reset password + testing kotlin
+
 **après :**   
 Terminer la page reset password et valider des tests Kotlin
   
@@ -104,12 +107,14 @@ Terminer la page reset password et valider des tests Kotlin
 ### Merwane :  
 **avant :**   
 Page mettre a jour le mot passe lors d'un reset
+
 **Après :**   
 Terminer la fonctionnalité de confirmation du reset password et faire des tests API en Python
 
 ### Miguel : 
 **avant :**  
 Modification du produit est terminé et début de la configuration du Raspberry
+
 **Après :**   
 Continuer la configuration du Raspberry 
 
@@ -117,5 +122,6 @@ Continuer la configuration du Raspberry
 ### Maxime :  
 **avant :**   
 Page login terminée
+
 **après :**    
 Testing sur la page login
