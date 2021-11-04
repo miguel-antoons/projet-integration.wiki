@@ -1,4 +1,4 @@
-# Responsable daily scrum est Maxime Danlee.
+# Les responsables daily scrum sont Maxime Danlee et Mathis Dory.
 ## 26-10-2021, 20h à 20h20
 Nous étions tous présent
 ### Eliott :  
