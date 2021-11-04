@@ -127,7 +127,7 @@ Page login terminée
 Testing sur la page login
 
 ## 04-11-2021, 14h00 à 14h15
-Merwane était absent
+Merwane était absent (Rendez-vous pour son stage)
 ### Eliott :  
 **avant :**   
 Pas de nouveautés depuis le dernier daily scrum
@@ -153,8 +153,12 @@ Terminer la page reset password et valider des tests Kotlin
 ### Merwane :  
 **avant :**   
 
+La page recevoir code est terminé
+
 
 **Après :**   
+
+Mise en place du Backend pour générée un code et recevoir un email
 
 
 ### Miguel : 
