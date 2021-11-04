@@ -125,3 +125,48 @@ Page login terminée
 
 **après :**    
 Testing sur la page login
+
+## 04-11-2021, 14h00 à 14h15
+Merwane était absent
+### Eliott :  
+**avant :**   
+Pas de nouveautés depuis le dernier daily scrum
+
+**après :**    
+Terminé le backend et demandé l'aide de quelqu'un + faire les tests
+  
+### Mathis :  
+**avant :**   
+Réussi à faire une requête POST complète mettant à jour la db lors d'un ajout de produits et backend afin de récupérer les produits lors d'un GET
+
+**Après :**   
+Tests sur la requête POST et faire le frontend de la requête GET pour le rafraichissement de la liste des produits
+   
+### Alexis :  
+**avant :**   
+Pas de nouveautés depuis le dernier daily scrum
+
+**après :**   
+Terminer la page reset password et valider des tests Kotlin
+  
+  
+### Merwane :  
+**avant :**   
+
+
+**Après :**   
+
+
+### Miguel : 
+**avant :**  
+A réussi à envoyer des données allant du lecteur de code bar au raspberry
+
+**Après :**   
+Réussir à envoyer des données de code bar grâce à une api
+
+### Maxime :  
+**avant :**   
+Tests backend sur l'API de la page login et début de tests Kotlin
+
+**après :**    
+Terminer les tests Kotlin
