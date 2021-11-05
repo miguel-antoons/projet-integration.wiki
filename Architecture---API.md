@@ -61,6 +61,14 @@ Pour notre projet, nous utiliserons des API pour assurer l'échange de données 
 <td>Enregistrer, récupérer les informations sur la luminosité d'un frigo spécifique</td>
 </tr>
 
+<tr>
+<td>/api/addFood</td>
+<td>POST</td>
+<td>JSON</td>
+<td>Ajouter un aliment à la liste d'un utilisateur</td>
+</tr>
+
+
 </body>
 </table>
 
