@@ -93,7 +93,7 @@
 * [Sprint Review](https://github.com/miguel-antoons/projet-integration/wiki/Sprint-2---Sprint-Review)
 * [Sprint Retrospective](https://github.com/miguel-antoons/projet-integration/wiki/Sprint-2---Sprint-Retrospective)
 
-**Sprint 3 - Maxime Danlee Scrum Master (28/10), Mathis Scrum Master (4/11) - Mathis Product Owner**
+**Sprint 3 - Maxime Danlee Scrum Master (21/10 - 28/10), Mathis Scrum Master (28/10 - 11/11) - Mathis Product Owner**
 * [Sprint Planning](https://github.com/miguel-antoons/projet-integration/wiki/Sprint-Planning-3)
 * [Daily Scrum](https://github.com/miguel-antoons/projet-integration/wiki/Sprint-3---Daily-Scrum)
 * [Sprint Review](https://github.com/miguel-antoons/projet-integration/wiki/Sprint-3---Sprint-Review)
