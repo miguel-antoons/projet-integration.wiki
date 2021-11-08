@@ -30,8 +30,8 @@ Event
 
 API 
 
-* https://medium.com/innovation-development/une-api-rest-kotlin-développée-en-5-minutes-63a189b80809
-* https://javalin.io/documentation#getting-started
+* 
+* 
 
 ## Backend
 
