@@ -17,8 +17,8 @@ RecycleView
 
 EditText et Input
 
-* https://www.youtube.com/watch?v=FE6Jr4fz13E
-* https://www.geeksforgeeks.org/android-edittext-in-kotlin/
+> * Code Step By Step, (19 août 2018), Android kotlin tutorial #3 get and set Text in Inputs, Consulté le 2 octobre 2021, à l'adresse https://www.youtube.com/watch?v=FE6Jr4fz13E
+> * aman neekhara, (18 Feb, 2021), Android EditText in Kotlin, Consulté le 2 octobre 2021, à l'adresse https://www.geeksforgeeks.org/android-edittext-in-kotlin/
 
 Event
 
