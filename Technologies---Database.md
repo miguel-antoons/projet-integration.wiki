@@ -6,13 +6,25 @@ MongoDB est aussi réputé pour sa fiabilité. En effet, la fiabilité et la dis
 
 ## Justification de MongoDb pour notre application : 
 
-### Le choix du no-SQL
+### MongoDb 
 
 * Les bases de données NoSQL sont conçues pour gérer les besoins dynamiques des applications mobiles. Les bases de données NoSQL n'utilisent pas de schémas fixes.
-exemple : l'ajout d'utilisateurs personnages ne nécessite pas que les développeurs apportent des modifications drastiques à la base de données. Le développeur ajouterait simplement à la base de données plutôt que de modifier un schéma existant.
-* 
 
-### MongoDb 
+> exemple : l'ajout d'utilisateurs personnages ne nécessite pas que les développeurs apportent des modifications drastiques à la base de données. Le développeur ajouterait simplement à la base de données plutôt que de modifier un schéma existant.
+
+* Une base de données de documents JSON sans schéma, connue pour sa flexibilité et son évolutivité.
+
+Pourquoi MongoDB pour notre application ?
+
+Nous n'avons pas besoins de relationnelle puisque 
+
+* Les module python pour MongoDB ont été facile à intégrer avec Flask
+* Les API pour des requêtes GET sont plus facile à écrire.
+* Le fait que notre code définit les schémas , cela permet à notre application de pouvoir traiter des données sans ce soucier de ce qu'il y à derrière (l'évolutivité ).
+* L'envie d'apprendre le langage NoSql MongoDB
+
+
+
 
 
 
@@ -21,3 +33,4 @@ exemple : l'ajout d'utilisateurs personnages ne nécessite pas que les développ
 * https://www.mongodb.com/compare/mongodb-mysql
 * https://www.knowi.com/blog/mongodb-vs-sql/
 * https://www.mongodb.com/advantages-of-mongodb
+* https://www.it-swarm-fr.com/fr/python/comment-puis-je-utiliser-mongodb-avec-flask/828779164/
