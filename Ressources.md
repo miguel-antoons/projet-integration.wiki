@@ -22,24 +22,21 @@ EditText et Input
 
 Event
 
-* https://www.tutorialkart.com/kotlin-android/set-onclicklistener-button-kotlin-android/
-* https://www.youtube.com/watch?v=QmEjLiR2rGU
+> * TutorialKart, (2021), Kotlin Android – Set OnClickListener for Button, Consulté le 25 octobre 2021, à l'adresse https://www.tutorialkart.com/kotlin-android/set-onclicklistener-button-kotlin-android/
+> * Atif Pervaiz, (19 août 2018), Android kotlin tutorial #3 get and set Text in Inputs, Consulté le 12 octobre 2021, à l'adresse https://www.youtube.com/watch?v=QmEjLiR2rGU
 
 API 
 
-* https://www.youtube.com/watch?v=pfqc7ajaLNE&ab_channel=Coder
-* 
+> * Coder, (29 juin 2021), How to make API calls using Android Volley Library | Android Studio | Kotlin |, Consulté le 1 novembre 2021, à l'adresse https://www.youtube.com/watch?v=pfqc7ajaLNE&ab_channel=Coder
 
 ## Backend
 
 Installation 
 
-* https://flask.palletsprojects.com/en/1.1.x/installation/
-* https://github.com/miguel-antoons/projet-integration/wiki/Manuel-Installation
-
+> * Pallets, Installation, Consulté le 25 Octobre 2021, à l'adresse https://flask.palletsprojects.com/en/1.1.x/installation/
 
 ## MongoDB
 
 Installation
 
-* https://docs.mongodb.com/manual/tutorial/install-mongodb-on-windows/
+> * MongoDB, Consulté le 10 Octobre 2021, à l'adresse https://docs.mongodb.com/manual/tutorial/install-mongodb-on-windows/
