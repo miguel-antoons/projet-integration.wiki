@@ -7,6 +7,7 @@ Cette liste n'est pas précise puisque nous cherchons toujours dans le tas du tr
 **Formation**
 
 > * https://kotlinlang.org/
+> * [CREER UNE APPLICATION ANDROID #2 ? VOTRE PREMIERE APPLICATION](https://youtu.be/WlDzTh4WXek)
 > * https://youtu.be/IvVhGmWxXvg
 > * https://youtu.be/xzLxUu2xO7s
 > * https://youtu.be/OP1kzA2QklM
