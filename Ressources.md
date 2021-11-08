@@ -13,7 +13,7 @@
 RecycleView
 
 * yoursTRULY, (18 août 2019), Recycler View with complete explanation | Android, Consulté le 14 octobre 2021, à l'adresse https://youtu.be/9rcrYFO1ogc?list=PLdHg5T0SNpN1OXi3WeKn4QcFwS7wXbUfq
-* https://www.youtube.com/watch?v=UCddGYMQJCo
+* CodeWithMazn, (10 sept. 2020), RecyclerView in Android Studio [Kotlin 2020], Consulté le 15 octobre 2021, à l'adresse https://www.youtube.com/watch?v=UCddGYMQJCo
 
 EditText et Input
 
