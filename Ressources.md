@@ -2,8 +2,6 @@
 
 ## FrontEnd
 
-Cette liste n'est pas précise puisque nous cherchons toujours dans le tas du travail , lorsque nous nous posons des questions nous effectuons des recherches internet ou des vidéos.
-
 **Formation**
 
 > * https://kotlinlang.org/
