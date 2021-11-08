@@ -2,6 +2,9 @@
 
 * [Liens](https://github.com/miguel-antoons/projet-integration/wiki/Liens)
 
+**Ressources**
+* [Liens](https://github.com/miguel-antoons/projet-integration/wiki/Ressources)
+
 **Projet**
 * [Description](https://github.com/miguel-antoons/projet-integration/wiki/Description-textuelle)
 * [Maquettes](https://github.com/miguel-antoons/projet-integration/wiki/Maquette)
@@ -68,8 +71,7 @@
 **Installation**
 * [Manuel](https://github.com/miguel-antoons/projet-integration/wiki/Manuel-Installation)
 
-**Ressources**
-* [Liens](https://github.com/miguel-antoons/projet-integration/wiki/Ressources)
+
 
 **Résumés personnels**
 * [Alexis](https://github.com/miguel-antoons/projet-integration/wiki/R%C3%A9sum%C3%A9-Personnel---Alexis)
