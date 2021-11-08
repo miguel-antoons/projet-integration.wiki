@@ -4,8 +4,8 @@
 
 **Formation**
 
-> * https://kotlinlang.org/
-> * [CREER UNE APPLICATION ANDROID #2 ? VOTRE PREMIERE APPLICATION](https://youtu.be/WlDzTh4WXek)
+> * JetBrains, A modern programming language that makes developers happier. Consulté le 30 septembre 2021, à l'adresse https://kotlinlang.org/
+> * https://youtu.be/WlDzTh4WXek
 > * https://youtu.be/IvVhGmWxXvg
 > * https://youtu.be/xzLxUu2xO7s
 > * https://youtu.be/OP1kzA2QklM
