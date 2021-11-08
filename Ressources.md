@@ -5,7 +5,7 @@
 **Formation**
 
 > * JetBrains, A modern programming language that makes developers happier. Consulté le 30 septembre 2021, à l'adresse https://kotlinlang.org/
-> * https://youtu.be/WlDzTh4WXek
+> * Graven, (23 janv. 2021), Créer une application mobile sur Android (Formation débutant), Consulté le 2 octobre 2021, à l'adresse https://youtu.be/WlDzTh4WXek
 > * https://youtu.be/IvVhGmWxXvg
 > * https://youtu.be/xzLxUu2xO7s
 > * https://youtu.be/OP1kzA2QklM
