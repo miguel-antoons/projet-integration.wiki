@@ -174,3 +174,37 @@ Tests backend sur l'API de la page login et début de tests Kotlin
 
 **après :**    
 Terminer les tests Kotlin
+
+
+## Mardi 09-11-2021, 16h35 à 16h50 - Scrum Master : Alexis
+Tout les membres sont présent.
+
+### Eliott :  
+**avant :**  continuer us inscription backend car front end fini, api.  
+     
+**après :**  correction d'erreur 404, problème de post (donc finir l'us)        
+  
+### Mathis :  
+**avant :**  terminer son post et son get / données se transfèrent bien depuis la bdd 
+
+**après :**  manipuler ces datas pour quelles soient utilisables, régler le problème de format et qu'elles s'affichent sur l'appli.
+   
+### Alexis :  
+**avant :**  suite page mdp et galère test
+
+**après :**  finir page mdp et faire fonctionner les tests
+  
+### Merwane :  
+**avant :**  finir la mise en page du back end pour recevoir un mail et générer un code est fonctionnel
+
+**après :**  vérification du code et lié les deux partie et modifier Trello pour les TT de l'us ( + test api si le temps)
+
+### Miguel : 
+**avant :**  récupération des infos depuis le code barre et l'afficher a l'aide du Raspberry
+
+**après :**  test kotlin
+
+### Maxime :  
+**avant :**  test kotlin qui galère à être lancer
+
+**après :**  continuer test et les faire fonctionner
