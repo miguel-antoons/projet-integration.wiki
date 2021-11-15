@@ -15,13 +15,17 @@ Pour effectuer les calcules nous utilisons un planning poker en ligne : https://
 
 Nous en avons conclue que pour le prochain sprint nous devrions : 
 
-`* Terminer la familiarisation avec Kotlin (TT04)`
+`* US 08: Jumelage entre le Raspberry et l'application`
 
-`* La page d'accord devras correspondre à la maquette`
+`* US 09: Scan automatique des aliments`
 
-`* Le menu de Navigation devras correspondre à la maquette (US03)`
+`* TT 10: Préparation serveur`
 
-`* Terminer l'ajout et suppression des aliments manuellement (US02)`
+`* US 10: RGPD`
+
+`* TT 11 : Communication entre le capteur de température et le Raspberry`
+
+
 
 Ce sont les éléments que nous n'avons pas terminés pour le dernier sprint, mais qui arrive a leur fin.
 
