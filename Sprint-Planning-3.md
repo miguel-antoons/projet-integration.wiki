@@ -39,6 +39,11 @@ Voici les nouveaux éléments que nous devons faire :
 
 `* Sauvegarde de mes listes : la liaison entre la page ajout aliment et une base de donnée (US04)`
 
+`* US 11: Page Connecter un SmartFridge`
+
+
+
+
 Dans un deuxième temps, nous avons refait les calcules de la vélocité des US précédente ainsi que des taches techniques.
 Lors que nous avons refait les story point pour une même US ou TT , nous le précisons sur les cartes trello.
 
