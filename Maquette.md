@@ -62,6 +62,47 @@ La première page permet à l'utilisateur d'encoder un aliment / produit manuell
 
 
 
+Cette page permet à un utilisateur de l'application de pouvoir se créer un compte, pour pouvoir s'inscrire l'utilisateur devra nous fournir 3 informations .
+
+> - **Pseudo** : Un pseudony unique pour un utilisateur
+> - **Mot de passe** : Un mot de passe fort , avec une confirmation de mot de passe.
+> - **L'addresse émail** : l'adresse émail unique de 'utilisateurs
+
+![Page de création de compte](https://cdn.discordapp.com/attachments/692057429143453706/909927373812662272/creation_compte.png)
+
+
+---
+
+
+Cette page est la page de connexion, elle permet à l'utilisateur d'accéder ces données tel que ses aliments. Il y a des fonctionnalités supplémentaires comme un accès vers le système permettant de changer de mot de passe ou se diriger vers le système d'inscription.
+
+> - **Adresse Email** : L'utilisateur devra y insérer son adresse email pour se connecter.
+> - **Mot de passe** : L'utilisateur devra y insérer son mot de passe pour se connecter.
+
+[Page de connexion](https://cdn.discordapp.com/attachments/692057429143453706/909928654027493426/connexion.png)
+
+
+---
+
+
+Voici les pages permettant à l'utilisateur de l'application SmartFridge de pouvoir changer son mot de passe en cas d'oubli. Ce système est composé
+ de 3 étapes : 
+
+> 1. Indication d'adresse émail : L'utilisateur devra y insérer son adresse email (existante) , pour recevoir un mot de passe par mail.
+> 2. Saissisez le code : L'utilisateur devra y insérer le code par mail pour pouvoir accéder à la page de changement de mot de passe.
+> 3. Mettre a jour le mot de passe : L'utilisateur devra y insérer ces nouveau mot de passe.
+
+[Envoyer un mail](https://media.discordapp.net/attachments/692057429143453706/909930198034677831/Maquette-envoyer-email.png)
+[Recevoir le code](https://media.discordapp.net/attachments/692057429143453706/909930200492552242/Maquette-recevoir-code.png)
+[Nouveau mot de passe](https://media.discordapp.net/attachments/692057429143453706/909930199112613929/Maquette-nouveau-mdp.png)
+
+
+
+
+
+
+
+
 
 
 
