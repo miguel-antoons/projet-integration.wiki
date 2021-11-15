@@ -58,3 +58,12 @@ La première page permet à l'utilisateur d'encoder un aliment / produit manuell
 ![page_paramètres](https://github.com/miguel-antoons/projet-integration/blob/master/maquette/page_param%C3%A8tres.png)
 
 
+---
+
+
+
+
+
+
+
+
