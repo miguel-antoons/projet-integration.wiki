@@ -79,7 +79,7 @@ Cette page est la page de connexion, elle permet à l'utilisateur d'accéder ces
 > - **Adresse Email** : L'utilisateur devra y insérer son adresse email pour se connecter.
 > - **Mot de passe** : L'utilisateur devra y insérer son mot de passe pour se connecter.
 
-[Page de connexion](https://cdn.discordapp.com/attachments/692057429143453706/909928654027493426/connexion.png)
+![Page de connexion](https://cdn.discordapp.com/attachments/692057429143453706/909928654027493426/connexion.png)
 
 
 ---
@@ -92,9 +92,9 @@ Voici les pages permettant à l'utilisateur de l'application SmartFridge de pouv
 > 2. Saissisez le code : L'utilisateur devra y insérer le code par mail pour pouvoir accéder à la page de changement de mot de passe.
 > 3. Mettre a jour le mot de passe : L'utilisateur devra y insérer ces nouveau mot de passe.
 
-[Envoyer un mail](https://media.discordapp.net/attachments/692057429143453706/909930198034677831/Maquette-envoyer-email.png)
-[Recevoir le code](https://media.discordapp.net/attachments/692057429143453706/909930200492552242/Maquette-recevoir-code.png)
-[Nouveau mot de passe](https://media.discordapp.net/attachments/692057429143453706/909930199112613929/Maquette-nouveau-mdp.png)
+![Envoyer un mail](https://media.discordapp.net/attachments/692057429143453706/909930198034677831/Maquette-envoyer-email.png)
+![Recevoir le code](https://media.discordapp.net/attachments/692057429143453706/909930200492552242/Maquette-recevoir-code.png)
+![Nouveau mot de passe](https://media.discordapp.net/attachments/692057429143453706/909930199112613929/Maquette-nouveau-mdp.png)
 
 
 
