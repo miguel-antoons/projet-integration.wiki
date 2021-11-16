@@ -2,31 +2,31 @@
 Tout les membres sont présent.
 
 ### Eliott :  
-**avant :**
+**avant :** terminer hashing password, pas encore tester mais normalement ok - qr code ok 
      
-**après :**   
+**après :** terminer inscription sur tout les point (sécurité,...) et lié avec l'us de connexion
   
 ### Mathis :  
-**avant :**
+**avant :** les données peuvent être GET, les aliments s'affichent directement dans la liste mais problèmes de compatibilité à résoudre
 
-**après :**
+**après :** gérer les update de bdd
    
 ### Alexis :  
-**avant :**
+**avant :** le front end reset password et modifier les ids - wiki
 
-**après :**
+**après :** aider pour la fin de l'us reset password si besoin, wiki rgpd et us perso
   
 ### Merwane :  
-**avant :**
+**avant :** terminer test api en python, ajouter les maquettes de connexion et les détaillés + trello (étape de la TT10)
 
-**après :**
+**après :** terminer l'us reset password
 
 ### Miguel : 
-**avant :**
+**avant :** test kotlin (presque tout fonctionne) 
 
-**après :**
+**après :** continuer test kotlin 
 
 ### Maxime :  
-**avant :**
+**avant :** lié les differentes pages a la page de connexion et les faire pop au lancement de l'appli
 
-**après :**
+**après :** fonction qui vérifie si le login existe déjà et récupérer le mot de passe hashé 
