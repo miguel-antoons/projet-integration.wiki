@@ -13,7 +13,7 @@ Hash du password : `$2a$10$N9qo8uLOickgx2ZMRZoMyeIjZAgcfl7p92ldGxad68LJZdL17lh`
 - `N9qo8uLOickgx2ZMRZoMye`: le salt, **22** caractères.
 - `IjZAgcfl7p92ldGxad68LJZdL17lh` : les données cryptées, **31** caractères.
 
-Le **salt** est une méthode permettant de renforcer la sécurité des informations qui sont destinées à être hachées en y ajoutant une donnée supplémentaire afin d’empêcher que deux informations identiques conduisent à la même empreinte. Le salt sera toujours différent lors d'un hashing de mot de passe ! Deux mots de passe auront donc deux hash différents.
+Le **salt** est une méthode permettant de renforcer la sécurité des informations qui sont destinées à être hachées en y ajoutant une donnée supplémentaire afin d’empêcher que deux informations identiques conduisent à la même empreinte. Le salt sera toujours différent lors d'un hashing de mot de passe ! Un mot de passe aura donc deux hash différents.
 
 Avantages :
 - Bcrypt protège contre les `Rainbow table attacks` (génération de plusieurs hash en fonction d'un même mot de passe).
