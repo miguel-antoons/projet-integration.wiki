@@ -22,7 +22,7 @@
 * [Technical Tasks](https://github.com/miguel-antoons/projet-integration/wiki/Technical-Tasks)
 
 
-**US Personelles**
+**US Personnelles**
 
 * [US Alexis](https://github.com/miguel-antoons/projet-integration/wiki/US-Alexis)
 * [US Eliott](https://github.com/miguel-antoons/projet-integration/wiki/US-Eliott)
@@ -63,7 +63,7 @@
 * [Points généraux](https://github.com/miguel-antoons/projet-integration/wiki/RGPD)
 * [Spécificités liées à notre projet](https://github.com/miguel-antoons/projet-integration/wiki/Sp%C3%A9cificit%C3%A9-%C3%A0-notre-projet)
 * [Implémentation technique](https://github.com/miguel-antoons/projet-integration/wiki/Impl%C3%A9mentations-techniques-RGPD)
-*[Registre des traitements](https://github.com/miguel-antoons/projet-integration/wiki/Registre-des-traitements)
+* [Registre des traitements](https://github.com/miguel-antoons/projet-integration/wiki/Registre-des-traitements)
 
 **RSE**
 * []()
