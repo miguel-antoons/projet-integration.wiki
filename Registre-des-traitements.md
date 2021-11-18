@@ -1,4 +1,4 @@
-### 1) Type de données traitées (Seulement données soumises au rgpd) :    
+### 1) Type de données traitées (Seulement données soumises au RGPD) :    
 _Pour un client_
 * Le nom
 * Le prénom
