@@ -60,7 +60,7 @@
 * [WorkFlow](https://github.com/miguel-antoons/projet-integration/wiki/WorkFlow)
 
 **GDPR**
-* []()
+* [Points généraux](https://github.com/miguel-antoons/projet-integration/wiki/RGPD)
 
 **RSE**
 * []()
