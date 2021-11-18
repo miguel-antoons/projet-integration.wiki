@@ -2,13 +2,9 @@
 _Pour un client_
 * Le nom
 * Le prénom
-* La société
 * L'adresse
-* Le numéro de TVA
 * Le numéro de Téléphone
 * L'Email
-* Le sexe
-* La langue parlée
 
 ### 2) La finalité déterminée et légitime : 
 
