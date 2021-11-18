@@ -61,6 +61,8 @@
 
 **GDPR**
 * [Points généraux](https://github.com/miguel-antoons/projet-integration/wiki/RGPD)
+* [Spécificités liées à notre projet](https://github.com/miguel-antoons/projet-integration/wiki/Sp%C3%A9cificit%C3%A9-%C3%A0-notre-projet)
+* [Implémentation technique]()
 
 **RSE**
 * []()
