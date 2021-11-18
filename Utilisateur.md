@@ -1,6 +1,6 @@
 ### Hashing du mot de passe utilisateur
 
-**Bcrypt** est une fonction de hachage. Son objectif est de convertir lentement (contrairement au SHA-256) une donnée d'entrée en une sortie de taille fixe et imprévisible. 
+**Bcrypt** est une fonction de hachage. Son objectif principal est de convertir lentement (contrairement au SHA-256) une donnée d'entrée en une sortie de taille fixe et imprévisible (le hash).
 
 **Exemple :**  
 
