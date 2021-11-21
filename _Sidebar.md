@@ -48,6 +48,7 @@
 
 ## **Architecture**
 
+* [Schéma](https://github.com/miguel-antoons/projet-integration/wiki/Architecture---Schéma)
 * [Construction](https://github.com/miguel-antoons/projet-integration/wiki/Architecture---Construction)
 * [Bonnes Pratiques](https://github.com/miguel-antoons/projet-integration/wiki/Bonnes-Pratiques)
 * [Front-end](https://github.com/miguel-antoons/projet-integration/wiki/Architecture---Front-end)
