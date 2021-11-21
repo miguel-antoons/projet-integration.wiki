@@ -1,28 +1,32 @@
-**Liens**
+## **Liens**
 
 * [Liens](https://github.com/miguel-antoons/projet-integration/wiki/Liens)
 
-**Ressources**
+## **Ressources**
+
 * [Liens](https://github.com/miguel-antoons/projet-integration/wiki/Ressources)
 
-**Projet**
+## **Projet**
+
 * [Description](https://github.com/miguel-antoons/projet-integration/wiki/Description-textuelle)
 * [Maquettes](https://github.com/miguel-antoons/projet-integration/wiki/Maquette)
 * [Contraintes](https://github.com/miguel-antoons/projet-integration/wiki/Contraintes)
 
-**Client**
+## **Client**
+
 * [Description](https://github.com/miguel-antoons/projet-integration/wiki/Client)
 * [Utilisateurs Cibles](https://github.com/miguel-antoons/projet-integration/wiki/Utilisateurs-Cibles)
 * [Réunions](https://github.com/miguel-antoons/projet-integration/wiki/R%C3%A9unions-Client)
 * [Notes](https://github.com/miguel-antoons/projet-integration/wiki/Notes-R%C3%A9unions)
 
-**Backlog**
+## **Backlog**
+
 * [Types d'Utilisateurs](https://github.com/miguel-antoons/projet-integration/wiki/Personas)
 * [User Stories](https://github.com/miguel-antoons/projet-integration/wiki/User-Stories)
 * [Technical Tasks](https://github.com/miguel-antoons/projet-integration/wiki/Technical-Tasks)
 
 
-**US Personnelles**
+## **US Personnelles**
 
 * [US Alexis](https://github.com/miguel-antoons/projet-integration/wiki/US-Alexis)
 * [US Eliott](https://github.com/miguel-antoons/projet-integration/wiki/US-Eliott)
@@ -31,16 +35,19 @@
 * [US Merwane](https://github.com/miguel-antoons/projet-integration/wiki/US-Merwane)
 * [US Miguel](https://github.com/miguel-antoons/projet-integration/wiki/US-Miguel)
 
-**Intégration**
+## **Intégration**
+
 * [Intégration](https://github.com/miguel-antoons/projet-integration/wiki/Int%C3%A9gration)
 
-**Technologies**
+## **Technologies**
+
 * [Backend](https://github.com/miguel-antoons/projet-integration/wiki/Backend)
 * [Frontend](https://github.com/miguel-antoons/projet-integration/wiki/Frontend)
 * [Hardware](https://github.com/miguel-antoons/projet-integration/wiki/Hardware)
 * [Database](https://github.com/miguel-antoons/projet-integration/wiki/Technologies---Database)
 
-**Architecture**
+## **Architecture**
+
 * [Construction](https://github.com/miguel-antoons/projet-integration/wiki/Architecture---Construction)
 * [Bonnes Pratiques](https://github.com/miguel-antoons/projet-integration/wiki/Bonnes-Pratiques)
 * [Front-end](https://github.com/miguel-antoons/projet-integration/wiki/Architecture---Front-end)
@@ -48,35 +55,40 @@
 * [Database](https://github.com/miguel-antoons/projet-integration/wiki/Architecture---Database)
 * [API](https://github.com/miguel-antoons/projet-integration/wiki/Architecture---API)
 
-**Testing**
+## **Testing**
+
 * [Unitaires](https://github.com/miguel-antoons/projet-integration/wiki/Tests-Unitaires)
 * [Intégration](https://github.com/miguel-antoons/projet-integration/wiki/Tests-Int%C3%A9gration)
 * [End 2 end](https://github.com/miguel-antoons/projet-integration/wiki/Tests---end2end)
 
-**Sécurité**
+## **Sécurité**
+
 * [Utilisateur](https://github.com/miguel-antoons/projet-integration/wiki/Utilisateur)
 
-**DevOps**
+## **DevOps**
+
 * [WorkFlow](https://github.com/miguel-antoons/projet-integration/wiki/WorkFlow)
 
-**GDPR**
+## **GDPR**
+
 * [Points généraux](https://github.com/miguel-antoons/projet-integration/wiki/RGPD)
 * [Spécificités liées à notre projet](https://github.com/miguel-antoons/projet-integration/wiki/Sp%C3%A9cificit%C3%A9-%C3%A0-notre-projet)
 * [Implémentation technique](https://github.com/miguel-antoons/projet-integration/wiki/Impl%C3%A9mentations-techniques-RGPD)
 * [Registre des traitements](https://github.com/miguel-antoons/projet-integration/wiki/Registre-des-traitements)
 
-**RSE**
+## **RSE**
+
 * []()
 
-**À mettre en avant**
+## **À mettre en avant**
+
 * []()
 
 **Installation**
 * [Manuel](https://github.com/miguel-antoons/projet-integration/wiki/Manuel-Installation)
 
+## **Résumés personnels**
 
-
-**Résumés personnels**
 * [Alexis](https://github.com/miguel-antoons/projet-integration/wiki/R%C3%A9sum%C3%A9-Personnel---Alexis)
 * [Eliott](https://github.com/miguel-antoons/projet-integration/wiki/R%C3%A9sum%C3%A9-personnel-Eliott)
 * [Mathis](https://github.com/miguel-antoons/projet-integration/wiki/R%C3%A9sum%C3%A9-Personnel-Mathis)
