@@ -21,7 +21,7 @@ Voir page du wiki sur le registre des traitements.
 
 Si vous êtes l'utilisateur du logiciel, lors de la visite du client, il faudra lui préciser que ses données personnelles seront stockées dans une base de données et que vous les utiliserai seulement a des fins professionnelles pour votre entreprise et en aucun cas dans un but extérieur. Bien sûr tout cela sera précisé à l'écrit sur la facture.
 
-## Feuille de route rgpd:
+## Feuille de route RGPD:
 
 ### 1. La licéité des traitements actuels
 Listez et vérifiez la légalité des traitements actuels de données personnelles. Attention à “nettoyer les placards” en détruisant les documents qui ne devraient pas être conservés (ex : les certificats médicaux après que la vérification soit faite, les adresses e-mails récoltées sans consentement…).
