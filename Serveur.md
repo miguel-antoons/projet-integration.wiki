@@ -5,7 +5,7 @@ Pour notre projet SmartFridge , nous utilisons un serveur en ligne :
 * L'adresse IPv4 du VPS est : 141.94.206.157
 * Le nom du VPS est : vps-03e0ff19.vps.ovh.net
 
-## identification des risques :
+## Identification des risques :
 
 ### Une attaque DDoS :
 
@@ -31,12 +31,12 @@ _3. Utiliser la plus grande gamme de symboles et de caractères possibles_ <br>
 _4. Éviter l’emploi de mots communs_ <br>
 _5. Limitation temporelle des connexions(Fail2Ban)_ 
 
-### Attaque sur un port non-utiliser :
+### Attaque sur un port non-utilisé :
 
 Durant la configuration de nos VPS nous utilisons différents services qui nécessitent l'utilisation de ports spécifiques pour leurs utilisations.
 Les ports qui n'ont pas utilités devront être fermés afin d'éviter des attaques sur ces ports non-utiliser.
 
-**Solution :**
+**Solutions :**
 
 _1. Vérifier quelle sont les ports ouverts de nos VPS (netstat -taupe |grep LISTEN)_ <br>
 _2. N'utiliser que les ports nécessaires aux services _
@@ -46,7 +46,7 @@ _2. N'utiliser que les ports nécessaires aux services _
 L'usurpation d'identité est un type de cyberattaque qui emploie de diverses manières la falsification d'identité (spoof).
 C'est pour cela que nous utilisons toute connexion à notre VPS en SSH pour notre confidentialité, intégrité et authentification.
 
-**Solution :**
+**Solutions :**
 
 _1. Connexion SSH au VPS (Obligatoire)_ <br>
 _2. Désactiver l’authentification par mot de passe_ <br>
