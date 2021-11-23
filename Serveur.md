@@ -77,10 +77,6 @@ L’une des premières actions à effectuer sur votre serveur est de configurer 
 
 ## 2 . Utilisation de FailBan
 
-
-
-***
-
 * Fail2ban bloque les adresses IP appartenant à des hôtes qui tentent de casser la sécurité du système, pendant une période configurable (mise en quarantaine).
 
 * Il lit les logs de divers services (SSH, Apache, FTP…) à la recherche d'erreurs d'authentification répétées et ajoute une règle iptables pour bannir l'adresse IP de la source.
@@ -88,8 +84,38 @@ L’une des premières actions à effectuer sur votre serveur est de configurer 
 * Il permet de ralentir les attaques par force brute, ainsi que les attaques par déni de service.
 
 Sur notre VPS : 
+## fail2ban
 
-## UFW 
+fail2ban est une application qui analyse les logs de divers services (SSH, Apache, FTP…) en cherchant des correspondances entre des motifs définis dans ses filtres et les entrées des logs. Lorsqu'une correspondance est trouvée une ou plusieurs actions sont exécutées. Typiquement, fail2ban cherche des tentatives répétées de connexions infructueuses dans les fichiers journaux et procède à un bannissement en ajoutant une règle au pare-feu iptables ou nftables pour bannir l'adresse IP de la source. 
+
+### Configuration de Fail2Ban 
+
+Les fichiers de configuration de fail2ban se trouve dans **/etc/fail2ban**, 2 fichiers me seront utiles : 
+
+> * fail2ban.conf : C’est le fichier de configuration principal avec les options par défaut pour le service fail2ban.<br>
+
+> * jail.conf : Dans ce fichier, vous trouverez les choses que vous voulez surveiller (fail2ban appelle cela “jails »). Vous définissez ici la configuration principale pour un futur test, comme le port de service et le fichier log concerné<br>
+
+_Configuration du fichier jail.conf_
+
+Ce fichier est beaucoup plus intéressant, il contient tous les services à monitorer
+
+1. Vérifiez l'adresse d'envoi des mails d'avertissement : 
+
+> [DEFAULT]
+> destemail = he201794@students.ephec.be
+
+2. Pour activer la surveillance d'un service, il suffit de placer la variable « enabled » à « true »
+Par défaut la protection du service SSH est activée, pas les autres : Si votre SSH n'écoute pas sur le port 22, pensez à le changer… (port = N° de port) 
+
+> [ssh]
+> enabled = true
+> port    = ssh
+> filter  = sshd
+> logpath  = /var/log/auth.log
+> maxretry = 6
+
+## 3. UFW 
 
 UFW est un nouvel outil de configuration simplifié en ligne de commande de Netfilter, qui donne une alternative à l'outil iptables. UFW devrait à terme permettre une configuration automatique du pare-feu lors de l'installation de programmes en ayant besoin. 
 
@@ -122,36 +148,13 @@ Activer UFW : ( c’est-à-dire appliquer les règles définies)
 * Une autorisation pour le port SSH
 * Une autorisation pour les ports HTTP et HTTPS
 
-## fail2ban
+## 4. Authentification par clé : 
 
-fail2ban est une application qui analyse les logs de divers services (SSH, Apache, FTP…) en cherchant des correspondances entre des motifs définis dans ses filtres et les entrées des logs. Lorsqu'une correspondance est trouvée une ou plusieurs actions sont exécutées. Typiquement, fail2ban cherche des tentatives répétées de connexions infructueuses dans les fichiers journaux et procède à un bannissement en ajoutant une règle au pare-feu iptables ou nftables pour bannir l'adresse IP de la source. 
+L'équipe SmartFridge doit se connecter sur le VPS avec la passe phrase de leurs clé privée.
 
-### Configuration de Fail2Ban 
 
-Les fichiers de configuration de fail2ban se trouve dans **/etc/fail2ban**, 2 fichiers me seront utiles : 
 
-> * fail2ban.conf : C’est le fichier de configuration principal avec les options par défaut pour le service fail2ban.<br>
 
-> * jail.conf : Dans ce fichier, vous trouverez les choses que vous voulez surveiller (fail2ban appelle cela “jails »). Vous définissez ici la configuration principale pour un futur test, comme le port de service et le fichier log concerné<br>
-
-_Configuration du fichier jail.conf_
-
-Ce fichier est beaucoup plus intéressant, il contient tous les services à monitorer
-
-1. Vérifiez l'adresse d'envoi des mails d'avertissement : 
-
-> [DEFAULT]
-> destemail = he201794@students.ephec.be
-
-2. Pour activer la surveillance d'un service, il suffit de placer la variable « enabled » à « true »
-Par défaut la protection du service SSH est activée, pas les autres : Si votre SSH n'écoute pas sur le port 22, pensez à le changer… (port = N° de port) 
-
-> [ssh]
-> enabled = true
-> port    = ssh
-> filter  = sshd
-> logpath  = /var/log/auth.log
-> maxretry = 6
 
 ##HTTPS à venir
 
