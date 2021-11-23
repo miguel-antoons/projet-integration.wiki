@@ -33,12 +33,12 @@ _5. Limitation temporelle des connexions(Fail2Ban)_
 
 ### Attaque sur un port non-utilisé :
 
-Durant la configuration de nos VPS nous utilisons différents services qui nécessitent l'utilisation de ports spécifiques pour leurs utilisations.
+Durant la configuration du VPS nous utilisons différents services qui nécessitent l'utilisation de ports spécifiques pour leurs utilisations.
 Les ports qui n'ont pas utilités devront être fermés afin d'éviter des attaques sur ces ports non-utiliser.
 
 **Solutions :**
 
-_1. Vérifier quelle sont les ports ouverts de nos VPS (netstat -taupe |grep LISTEN)_ <br>
+_1. Vérifier quelle sont les ports ouverts de notre VPS (netstat -taupe |grep LISTEN)_ <br>
 _2. N'utiliser que les ports nécessaires aux services _
 
 ### Usurpation d'identité  :
@@ -54,4 +54,117 @@ _3. Protéger votre clé privée par une passphrase._
 
 
 
-## Mesure prise pour la sécurisation de notre serveur en ligne :
+## Mise en place de la sécurité sur le VPS :
+
+Avant d'effectuer quoi que ce soit nous effectuons des mises à jour des paquets, très souvent pour des raisons de sécurité. Le maintien à jour de votre distribution est donc un point capital pour sécuriser notre VPS. 
+
+Cette mise à jour passera par deux étapes.
+
+* La mise à jour de la liste des paquets :
+
+> sudo apt-get update
+
+* La mise à jour des paquets eux-mêmes :
+
+> sudo apt-get upgrade
+
+Cette opération est à effectuer régulièrement afin de conserver un système à jour.
+
+
+## 1 . Modifier le port d’écoute par défaut du service SSH
+
+L’une des premières actions à effectuer sur votre serveur est de configurer le service SSH en changeant le port d’écoute. Il est défini sur le port 22 par défaut. Par conséquent, les tentatives de piratage de serveurs par des robots cibleront ce port. La modification de ce paramètre à l’aide d’un autre port est une mesure simple pour renforcer la protection de votre serveur contre les attaques automatisées.
+
+## 2 . Utilisation de FailBan
+
+
+
+***
+
+* Fail2ban bloque les adresses IP appartenant à des hôtes qui tentent de casser la sécurité du système, pendant une période configurable (mise en quarantaine).
+
+* Il lit les logs de divers services (SSH, Apache, FTP…) à la recherche d'erreurs d'authentification répétées et ajoute une règle iptables pour bannir l'adresse IP de la source.
+
+* Il permet de ralentir les attaques par force brute, ainsi que les attaques par déni de service.
+
+Sur notre VPS : 
+
+## UFW 
+
+UFW est un nouvel outil de configuration simplifié en ligne de commande de Netfilter, qui donne une alternative à l'outil iptables. UFW devrait à terme permettre une configuration automatique du pare-feu lors de l'installation de programmes en ayant besoin. 
+
+L'outil UFW n'est pas activé par défaut, il vous faut donc avoir les droits administrateur en ligne de commande. Ou de l'installer  **sudo apt-get install ufw**
+
+1. Vérifier le statut actuel :
+
+> sudo ufw status
+
+2. État : actif ou inactif
+
+Activer UFW : ( c’est-à-dire appliquer les règles définies)
+
+> sudo ufw enable
+
+3. Désactiver UFW : (c’est-à-dire ne plus appliquer les règles définies)
+
+> sudo ufw disable
+
+4. Afficher l'état actuel des règles
+
+> sudo ufw status verbose
+
+5. Activer la journalisation 
+
+>  sudo ufw logging on
+
+### Configuration du Pare-Feu
+
+* Une autorisation pour le port SSH
+* Une autorisation pour les ports HTTP et HTTPS
+
+## fail2ban
+
+fail2ban est une application qui analyse les logs de divers services (SSH, Apache, FTP…) en cherchant des correspondances entre des motifs définis dans ses filtres et les entrées des logs. Lorsqu'une correspondance est trouvée une ou plusieurs actions sont exécutées. Typiquement, fail2ban cherche des tentatives répétées de connexions infructueuses dans les fichiers journaux et procède à un bannissement en ajoutant une règle au pare-feu iptables ou nftables pour bannir l'adresse IP de la source. 
+
+### Configuration de Fail2Ban 
+
+Les fichiers de configuration de fail2ban se trouve dans **/etc/fail2ban**, 2 fichiers me seront utiles : 
+
+> * fail2ban.conf : C’est le fichier de configuration principal avec les options par défaut pour le service fail2ban.<br>
+
+> * jail.conf : Dans ce fichier, vous trouverez les choses que vous voulez surveiller (fail2ban appelle cela “jails »). Vous définissez ici la configuration principale pour un futur test, comme le port de service et le fichier log concerné<br>
+
+_Configuration du fichier jail.conf_
+
+Ce fichier est beaucoup plus intéressant, il contient tous les services à monitorer
+
+1. Vérifiez l'adresse d'envoi des mails d'avertissement : 
+
+> [DEFAULT]
+> destemail = he201794@students.ephec.be
+
+2. Pour activer la surveillance d'un service, il suffit de placer la variable « enabled » à « true »
+Par défaut la protection du service SSH est activée, pas les autres : Si votre SSH n'écoute pas sur le port 22, pensez à le changer… (port = N° de port) 
+
+> [ssh]
+> enabled = true
+> port    = ssh
+> filter  = sshd
+> logpath  = /var/log/auth.log
+> maxretry = 6
+
+##HTTPS à venir
+
+
+
+
+
+
+
+
+
+
+
+
+
+
