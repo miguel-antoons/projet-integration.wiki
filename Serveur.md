@@ -2,8 +2,8 @@
 
 Pour notre projet SmartFridge , nous utilisons un serveur en ligne : 
 
-* L'adresse IPv4 du VPS est : 141.94.206.157
-* Le nom du VPS est : vps-03e0ff19.vps.ovh.net
+* L'adresse IPv4 du VPS est : `141.94.206.157`
+* Le nom du VPS est : `vps-03e0ff19.vps.ovh.net`
 
 ## Identification des risques :
 
