@@ -1,5 +1,3 @@
-_Attention petit rappel, le site/l'application n'a pour but d'être utilisé par seulement quelques personnes et non un grand publique ! Ce point est surtout important pour la navigation web et la récolte d'informations des visiteurs du site._
-
 ##  Droit d'accès aux données et portabilité :
 
 Sur demande du client, la possibilité d'imprimer ses données personnelles est implémentée.
