@@ -2,7 +2,6 @@
 _Pour un client_
 * Le nom
 * Le prénom
-* L'adresse
 * Le numéro de Téléphone
 * L'Email
 
@@ -10,6 +9,7 @@ _Pour un client_
 
 * Permettre une fidélisation du client
 * Faciliter le contact (mail et Gsm)
+* Permettre la création d'un compte utilisateur dédié au propriétaire du frigo
 
 ### 3) Le type de personnes concernées par le traitement
 
