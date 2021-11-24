@@ -17,7 +17,7 @@ Tous les utilisateurs qui emploie l'application SmartFridge.
 
 ### 4) Le lieu de stockage des données
 
-Sur un serveurs privé chez un membre du groupe.
+Sur serveur loué a OVH. Situé à Strasbourg.
 
 ### 5) La durée de conservation de celle-ci
 
@@ -30,4 +30,6 @@ En définitive, seulement l'utilisateur aura accès à ses données.
 (Pour le moment les membres du groupe de développement Antoons Miguel, Ben-Tahri Merwane, Danlee Maxime, Lapraille Alexis, Mathis Dory et Eliott Lepage)
 
 ### 7) Les mesures de protection techniques et organisationnelles
+
+Plusieurs protocoles de sécurité ont été mis en place, que ce soit du hashing de mot de passe, la conservation de données sensibles uniquement sous forme cryptée ou encore des protocoles de protection implémenté sur le vps où sont stockées les données. Vous pouvez d'ailleurs consulter la page "sécurité" de notre wiki pour de plus ample information techniques.
 
