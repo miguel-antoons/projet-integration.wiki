@@ -2,7 +2,7 @@
 
 ## Schéma de l'architecture réseau
 
-![Schéma réseau](https://media.discordapp.net/attachments/692057429143453706/912365900622073866/Schema_dutilisation_de_SmartFridge.png?width=888&height=676)
+![Schéma réseau](https://media.discordapp.net/attachments/692057429143453706/913202043882188841/Schema_dutilisation_de_SmartFridge.png?width=615&height=468)
 
 ## Schéma fonctionnement de l'application
 
