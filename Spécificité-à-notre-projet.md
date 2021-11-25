@@ -17,7 +17,7 @@ Voir page du wiki sur le registre des traitements.
 
 ## Récolte du consentement : 
 
-Si vous êtes l'utilisateur du logiciel, lors de la visite du client, il faudra lui préciser que ses données personnelles seront stockées dans une base de données et que vous les utiliserai seulement a des fins professionnelles pour votre entreprise et en aucun cas dans un but extérieur. Bien sûr tout cela sera précisé à l'écrit sur la facture.
+Si vous êtes l'utilisateur du logiciel, lors de la visite du client, il faudra lui préciser que ses données personnelles seront stockées dans une base de données et que vous les utiliserai seulement a des fins professionnelles pour votre entreprise et en aucun cas dans un but extérieur.
 
 ## Feuille de route RGPD:
 
