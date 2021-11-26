@@ -66,6 +66,9 @@
 
 * [Utilisateur](https://github.com/miguel-antoons/projet-integration/wiki/Utilisateur)
 * [SERVEUR](https://github.com/miguel-antoons/projet-integration/wiki/Serveur)
+* [WEB](https://github.com/miguel-antoons/projet-integration/wiki/Serveur-Web)
+* [Serveur Backend](https://github.com/miguel-antoons/projet-integration/wiki/Serveur-Backend)
+* [Serveur MongoDB](https://github.com/miguel-antoons/projet-integration/wiki/Serveur-MongoDb)
 
 ## **DevOps**
 
@@ -86,8 +89,11 @@
 
 * []()
 
-**Installation**
-* [Manuel](https://github.com/miguel-antoons/projet-integration/wiki/Manuel-Installation)
+### **Installation**
+
+* [Manuel Backend](https://github.com/miguel-antoons/projet-integration/wiki/Manuel-Installation-Backend)
+* [Manuel Android](https://github.com/miguel-antoons/projet-integration/wiki/Manuel-Installation-Android)
+* [Manuel MongoDB](https://github.com/miguel-antoons/projet-integration/wiki/Manuel-Installation-MongoDb)
 
 ## **Résumés personnels**
 
