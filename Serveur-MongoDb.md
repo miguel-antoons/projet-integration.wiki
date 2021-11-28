@@ -41,6 +41,8 @@ Solution :
 
 ## Mise en place de la sécurité sur la base de données MongoDB
 
+Pour l'instant tout cela s'effectue sur ma machines local.
+
 Avant d'effectuer quoi que ce soit nous effectuons des mises à jour des paquets, très souvent pour des raisons de sécurité. Le maintien à jour de votre distribution est donc un point capital pour sécuriser notre base de données.
 
 Cette mise à jour passera par deux étapes.
@@ -55,23 +57,23 @@ La mise à jour des paquets eux-mêmes :
 
 Cette opération est à effectuer régulièrement afin de conserver un système à jour.
 
-1. Appliquer le contrôle d`accès et l`authentification 
+### 1. Appliquer le contrôle d'accès et l'authentification 
 
 Pour chaque base de données ou collections un utilisateur + mot de passe fort définis est placer .
- l`authentification nécessite que tous les utilisateurs fournissent des informations d`identification valides avant de pouvoir se connecter au serveur de base de donénes.
+ l'authentification nécessite que tous les utilisateurs fournissent des informations d'identification valides avant de pouvoir se connecter au serveur de base de données.
 
-2. Configurer le contrôle d`accès basé sur le rôle .
+### 2. Configurer le contrôle d'accès basé sur le rôle .
 
-Plutôt que de fournir un accès complet à un ensemble d`utilisateurs définir l`accès exact à un ensemble de besoins des utilisateurs. Suivez un principe de moindre privilège.
+Plutôt que de fournir un accès complet à un ensemble d'utilisateurs définir l'accès exact à un ensemble de besoins des utilisateurs. Suivez un principe de moindre privilège.
 
 Exemple : 
 Un rôle de lecture pour la collection Nourriture , et une autre pour l'écriture de la collection Température.
 
-3. Crypter la communication 
+### 3. Crypter la communication 
 
 Les données cryptées sont difficiles à interpréter, et peu de hackers sont capables de les déchiffrer avec succès. Configurez MongoDB pour utiliser TLS / SSL pour toutes les connexions entrantes et sortantes. Utilisez TLS / SSL pour chiffrer la communication entre les composants mongod et mongos d`un client MongoDB ainsi qu`entre toutes les applications et MongoDB
 
-4. Limiter l`exposition réseau
+### 4. Limiter l`exposition réseau
 
 Pour limiter l`exposition réseau, assurez-vous que MongoDB fonctionne sur un réseau sécurisé. Les administrateurs doivent autoriser uniquement les clients approuvés à accéder aux interfaces réseau et aux ports sur lesquels des instances MongoDB sont disponibles.
 
