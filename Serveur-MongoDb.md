@@ -20,7 +20,7 @@ Solution :
 1.  Élimination des droits excessifs
 2.  Des meilleures Gestions des droits utilisateurs 
 
-### 2. Exploitation des systèmes non corrigés ou des bases de données mal configurées pour contourner les contrôles d’accès.
+### 2 - Exploitation des systèmes non corrigés ou des bases de données mal configurées pour contourner les contrôles d’accès.
 
 Les bases de données sont souvent vulnérables, non corrigées ou disposent de comptes et d'une configuration 
 toujours définis par défaut. L'auteur d'une attaque qui tente d'exploiter la base de données test généralement les 
@@ -30,7 +30,7 @@ Solution :
 
 1. Analyse la documentation de la base de données pour détecter les configurations par défaut et les modifier.
 
-### Vulnérabilités des protocoles de communication des bases de données 
+### 3 - Vulnérabilités des protocoles de communication des bases de données 
 
 Un nombre croissant de vulnérabilités de sécurité sont identifiées dans les protocoles de communication des bases de 
 données conçues par tous les fournisseurs de bases de données.
@@ -40,8 +40,6 @@ Solution :
 1. utiliser des protocoles de communications sécuriser.
 
 ## Mise en place de la sécurité sur la base de données MongoDB
-
-Pour l'instant tout cela s'effectue sur ma machines local.
 
 Avant d'effectuer quoi que ce soit nous effectuons des mises à jour des paquets, très souvent pour des raisons de sécurité. Le maintien à jour de votre distribution est donc un point capital pour sécuriser notre base de données.
 
@@ -71,15 +69,32 @@ Un rôle de lecture pour la collection Nourriture , et une autre pour l'écritur
 
 ### 3. Crypter la communication 
 
-Les données cryptées sont difficiles à interpréter, et peu de hackers sont capables de les déchiffrer avec succès. Configurez MongoDB pour utiliser TLS / SSL pour toutes les connexions entrantes et sortantes. Utilisez TLS / SSL pour chiffrer la communication entre les composants mongod et mongos d`un client MongoDB ainsi qu`entre toutes les applications et MongoDB
+Les données cryptées sont difficiles à interpréter, et peu de hackers sont capables de les déchiffrer avec succès. Configurez MongoDB pour utiliser TLS / SSL pour toutes les connexions entrantes et sortantes. Utilisez TLS / SSL pour chiffrer la communication entre les composants mongod et mongos d'un client MongoDB ainsi qu'entre toutes les applications et MongoDB
 
-### 4. Limiter l`exposition réseau
+### 4. Limiter l'exposition réseau
 
-Pour limiter l`exposition réseau, assurez-vous que MongoDB fonctionne sur un réseau sécurisé. Les administrateurs doivent autoriser uniquement les clients approuvés à accéder aux interfaces réseau et aux ports sur lesquels des instances MongoDB sont disponibles.
+Pour limiter l'exposition réseau, assurez-vous que MongoDB fonctionne sur un réseau sécurisé. Les administrateurs doivent autoriser uniquement les clients approuvés à accéder aux interfaces réseau et aux ports sur lesquels des instances MongoDB sont disponibles.
 
 Notre base de données ne répond qu'aux requêtes localhost .
 
 Exemple : Autoriser les requêtes venant du serveur Backend uniquement.
+
+
+### 5. Vérification des comptes et bases de données par défaut 
+
+Lorsque vous créez une base de données dans MongoDB dont l'authentification n'est pas activée, l'utilisateur a tous les privilèges et rôles sur cette base de données, vous avez même accès à la base de données à distance si le pare-feu n'a pas le port 27017 bloqué.
+
+MongoDB fournit deux bases de données par défauts (admin,local) : 
+
+admin : cette base de données d'administration est de stocker les collections système et les données d'authentification et d'autorisation des utilisateurs, qui incluent les noms d'utilisateur, mots de passe et rôles de l'administrateur et de l'utilisateur. L'accès est limité uniquement aux administrateurs, qui ont la possibilité de créer, mettre à jour et supprimer des utilisateurs et attribuer des rôles.
+
+local : une base de données réservée utilisée pour stocker les métadonnées du processus de réplication et d'autres données associées.
+
+**De base sur MongoDB , l'authentification n'est pas activer et aucuns utilisateurs n'est crée donc n'importe qui pourrait utiliser les données donc les premières taches est la création de rôles , utilisateurs approprier.**
+
+
+
+
 
 
 
