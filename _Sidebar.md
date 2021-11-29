@@ -126,4 +126,8 @@
 
 **Sprint 4 - Mathis Product Owner**
 * [Daily Scrum](https://github.com/miguel-antoons/projet-integration/wiki/Daily-Scrum)
-* [Sprint Retrospective](https://github.com/miguel-antoons/projet-integration/wiki/Sprint 4 Retrospective)
+
+**Sprint 4 - Mathis Product Owner /Daily 1 : Ben-Tahri Merwane**
+
+[Daily Scrum](https://github.com/miguel-antoons/projet-integration/wiki/Daily-Scrum-5)
+
