@@ -54,11 +54,11 @@ Les deux versions de l'algorithmes détiennent des paramètres communs :
 
 ---
 
-**Conclusion :**
+**Conclusion :**  
 Il est fortement recommandé de ne pas utiliser `PBKDF2` ou `Bcrypt` mais opté pour la fonction de dérivation de clé `Argon2`.
 C'est pourquoi, nous avons modifié le code source de l'algorithme de hachage de Bcrypt vers Argon2.
 
-Sources :
+**Sources :**  
 - https://medium.com/analytics-vidhya/password-hashing-pbkdf2-scrypt-bcrypt-and-argon2-e25aaf41598e
 - https://www.synetis.com/attaques_auxiliaires/
 - https://www.password-hashing.net/report-finalists.html
