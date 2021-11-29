@@ -46,14 +46,19 @@ Il existe deux versions principales : **`Argon2i`** qui est la plus sûre contre
 >Plus d'informations sur les attaques par canaux secondaires : https://www.synetis.com/attaques_auxiliaires/.
 </details>
 
-### Détails
+**Détails :**
 Les deux versions de l'algorithmes détiennent des paramètres communs :
 - Un `coût temps` qui définit le temps d'exécution.
 - Un `coût mémoire` qui définit l'utilisation de la mémoire.
 - Un `degré de parallélisme` qui définit le nombre de threads (fils en français). 
 
+**Conclusion :**
+Il est fortement recommandé de ne pas utiliser `PBKDF2` ou `Bcrypt` mais opté pour la fonction de dérivation de clé `Argon2`.
+C'est pourquoi, nous avons modifié le code source de l'algorithme de hachage de Bcrypt vers Argon2.
+
 Sources :
 - https://medium.com/analytics-vidhya/password-hashing-pbkdf2-scrypt-bcrypt-and-argon2-e25aaf41598e
 - https://www.synetis.com/attaques_auxiliaires/
 - https://www.password-hashing.net/report-finalists.html
+- https://medium.com/analytics-vidhya/password-hashing-pbkdf2-scrypt-bcrypt-and-argon2-e25aaf41598e
 
