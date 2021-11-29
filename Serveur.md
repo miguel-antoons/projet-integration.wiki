@@ -75,7 +75,11 @@ Cette opération est à effectuer régulièrement afin de conserver un système 
 
 L’une des premières actions à effectuer sur votre serveur est de configurer le service SSH en changeant le port d’écoute. Il est défini sur le port 22 par défaut. Par conséquent, les tentatives de piratage de serveurs par des robots cibleront ce port. La modification de ce paramètre à l’aide d’un autre port est une mesure simple pour renforcer la protection de votre serveur contre les attaques automatisées.
 
-## 2 . Utilisation de FailBan
+## 2. Authentification par clé : 
+
+L'équipe SmartFridge doit se connecter sur le VPS avec la passe phrase de leurs clé privée.
+
+## 3. Utilisation de FailBan
 
 * Fail2ban bloque les adresses IP appartenant à des hôtes qui tentent de casser la sécurité du système, pendant une période configurable (mise en quarantaine).
 
@@ -115,7 +119,7 @@ Par défaut la protection du service SSH est activée, pas les autres : Si votre
 > logpath  = /var/log/auth.log
 > maxretry = 6
 
-## 3. UFW 
+## 4. UFW 
 
 UFW est un nouvel outil de configuration simplifié en ligne de commande de Netfilter, qui donne une alternative à l'outil iptables. UFW devrait à terme permettre une configuration automatique du pare-feu lors de l'installation de programmes en ayant besoin. 
 
@@ -147,14 +151,6 @@ Activer UFW : ( c’est-à-dire appliquer les règles définies)
 
 * Une autorisation pour le port SSH
 * Une autorisation pour les ports HTTP et HTTPS
-
-## 4. Authentification par clé : 
-
-L'équipe SmartFridge doit se connecter sur le VPS avec la passe phrase de leurs clé privée.
-
-
-
-
 
 ##HTTPS à venir
 
