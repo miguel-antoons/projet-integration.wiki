@@ -52,6 +52,8 @@ Les deux versions de l'algorithmes détiennent des paramètres communs :
 - Un `coût mémoire` qui définit l'utilisation de la mémoire.
 - Un `degré de parallélisme` qui définit le nombre de threads (fils en français). 
 
+---
+
 **Conclusion :**
 Il est fortement recommandé de ne pas utiliser `PBKDF2` ou `Bcrypt` mais opté pour la fonction de dérivation de clé `Argon2`.
 C'est pourquoi, nous avons modifié le code source de l'algorithme de hachage de Bcrypt vers Argon2.
