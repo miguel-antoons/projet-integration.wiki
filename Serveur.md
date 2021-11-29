@@ -152,6 +152,21 @@ Activer UFW : ( c’est-à-dire appliquer les règles définies)
 * Une autorisation pour le port SSH
 * Une autorisation pour les ports HTTP et HTTPS
 
+## 5. rkhunter
+
+rkhunter (pour Rootkit Hunter) est un programme qui essaye de détecter les rootkits, portes dérobées et exploits. Pour cela, il compare le hash SHA256, SHA512, SH1 et MD5 des fichiers importants avec les hash connus, qui sont accessibles à partir d'une base de données en ligne. Il alerte également l'utilisateur lorsqu'il trouve des permissions qu'il juge anormales, des fichiers cachés, des chaînes suspectes dans le kernel etc. 
+
+La configuration de rkhunter se trouve dans les fichiers /etc/rkhunter.conf et /etc/default/rkhunter.
+
+En particulier, il peut être intéressant, dans /etc/default/rkhunter, d'indiquer les options :
+
+/etc/default/rkhunter
+
+* REPORT_EMAIL="he201794@students.ephec.be" ->  renseignez l'adresse de réception des rapports 
+* CRON_DAILY_RUN="yes" ->
+
+
+
 ##HTTPS à venir
 
 
