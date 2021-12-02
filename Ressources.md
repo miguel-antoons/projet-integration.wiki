@@ -29,6 +29,10 @@ API
 
 > * Coder, (29 juin 2021), How to make API calls using Android Volley Library | Android Studio | Kotlin |, Consulté le 1 novembre 2021, à l'adresse https://www.youtube.com/watch?v=pfqc7ajaLNE&ab_channel=Coder
 
+Notifications
+
+> * https://developer.android.com/training/notify-user/build-notification
+
 ## Backend
 
 Installation 
