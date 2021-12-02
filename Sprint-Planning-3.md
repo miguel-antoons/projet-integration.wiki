@@ -2,9 +2,9 @@
 
 Ce Sprint Planning 3 s’est déroulé : 
 
-* le jeudi 11/11/2021 à 14 h 00 , celui-ci a duré 1h15. 
+* le jeudi 21/11/2021 à 16h00 , celui-ci a duré 1h10. 
 * sur Discord
-* Les notes ont été prises par Maxime Danlee (Scrum Master).
+* Les notes ont été prises par Alexis Lapraille (Scrum Master).
 
 
 ### liste des US choisies, total de point (ou heures) : 
