@@ -72,3 +72,11 @@ Celui-ci a pour objectifs de :
 - Prévoir les différentes procédures de réponses aux personnes (consultation, destruction de données, portabilité de données), et de communication en cas d’incident
 - Tenir un journal interne des incidents de sécurité
 - Et, si l’activité de base est le profilage ou en cas d’utilisation d’outils d’observation (caméras de surveillance, géolocalisation…), désigner un DPO (Data Protection Officer). Ce dernier est une sorte de “commissaire” aux données (interne ou externe à l’entreprise)
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+
+### Habitude alimentaire - Données de santés sensibles
+
+Les données traitées reliées à la santé d'un individu sont soumises à des restrictions toutes particulières car considérées comme sensibles et de grande valeur. 
+En effet il est possible d'apprendre énormément d'informations sur un utilisateur juste grâce à ses habitudes alimentaires.
+Il est alors nécessaires de mettre en place une sécurité toutes particulières pour éviter la fuite de se genre d'information. 
