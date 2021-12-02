@@ -15,15 +15,15 @@ Pour effectuer les calcules nous utilisons un planning poker en ligne : https://
 
 Nous en avons conclue que pour le prochain sprint nous devrions : 
 
-`* US 08: Jumelage entre le Raspberry et l'application`
+`* TT 06: Préparation test intégration`
 
-`* US 09: Scan automatique des aliments`
+`* US 02: Ajouter et supprimer des aliments manuellement`
 
-`* TT 10: Préparation serveur`
+`* TT 09: Préparation test unitaire front end`
 
-`* US 10: RGPD`
+`* US 5.2 : Ajout QR code client`
 
-`* TT 11 : Communication entre le capteur de température et le Raspberry`
+`* US 01 : Menu d'Accueil`
 
 
 
