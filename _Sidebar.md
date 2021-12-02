@@ -65,9 +65,9 @@
 ## **Sécurité**
 
 * [Utilisateur](https://github.com/miguel-antoons/projet-integration/wiki/Utilisateur)
-* [SERVEUR](https://github.com/miguel-antoons/projet-integration/wiki/Serveur)
-* [WEB](https://github.com/miguel-antoons/projet-integration/wiki/Serveur-Web)
-* [Serveur Backend](https://github.com/miguel-antoons/projet-integration/wiki/Serveur-Backend)
+* [Serveur](https://github.com/miguel-antoons/projet-integration/wiki/Serveur)
+* [NginX](https://github.com/miguel-antoons/projet-integration/wiki/Serveur-Web)
+* [WSGI](https://github.com/miguel-antoons/projet-integration/wiki/Serveur-Backend)
 * [Serveur MongoDB](https://github.com/miguel-antoons/projet-integration/wiki/Serveur-MongoDb)
 
 ## **DevOps**
@@ -126,9 +126,10 @@
 
 **Sprint 4 - Mathis Product Owner**
 * [Daily Scrum](https://github.com/miguel-antoons/projet-integration/wiki/Daily-Scrum)
+* [Sprint Review](https://github.com/miguel-antoons/projet-integration/wiki/Sprint-4---Review)
 * [Sprint Retrospective](https://github.com/miguel-antoons/projet-integration/wiki/Sprint--4---Sprint-Retrospective)
 
 **Sprint 5 - Mathis Product Owner /Daily 1 : Ben-Tahri Merwane**
-
-[Daily Scrum](https://github.com/miguel-antoons/projet-integration/wiki/Daily-Scrum-5)
+* [Sprint Planning](https://github.com/miguel-antoons/projet-integration/wiki/Sprint-5---Sprint-planning)
+* [Daily Scrum](https://github.com/miguel-antoons/projet-integration/wiki/Daily-Scrum-5)
 
