@@ -73,6 +73,7 @@
 ## **DevOps**
 
 * [WorkFlow](https://github.com/miguel-antoons/projet-integration/wiki/WorkFlow)
+* [DevOps](https://github.com/miguel-antoons/projet-integration/wiki/DevOps)
 
 ## **GDPR**
 
