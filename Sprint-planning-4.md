@@ -2,9 +2,9 @@
 
 Ce Sprint Planning 4 s’est déroulé : 
 
-* le jeudi 29/11/2021 à 20h00 , celui-ci a duré 1h10. 
+* le jeudi 11/11/2021 à 14 h 00 , celui-ci a duré 1h15. 
 * sur Discord
-* Les notes ont été prises par Alexis Lapraille (Scrum Master).
+* Les notes ont été prises par Maxime Danlee (Scrum Master).
 
 
 ### liste des US choisies, total de point (ou heures) : 
