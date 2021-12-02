@@ -1,4 +1,4 @@
-# Sprint 2   Sprint Retrospective
+**responsable: Mathis**
 
 La rétrospective a eu lieu le vendredi de 11/11/2021 a 15h25, tous les membres étaient présents.
 
