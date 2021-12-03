@@ -39,8 +39,23 @@ Installation
 
 > * Pallets, Installation, Consulté le 25 Octobre 2021, à l'adresse https://flask.palletsprojects.com/en/1.1.x/installation/
 
+JWT FLASK
+
+> * Explication d'un authentification avec des tokens , Consulté le 3 décembre 2021 à l'addresse https://www.okta.com/fr/identity-101/what-is-token-based-authentication/
+
+> * Mise en place sur flask , Consulté le 3 décembre 2021 à l'addresse https://realpython.com/token-based-authentication-with-flask/#jwt-setup
+
+> * Comment utiliser les jetons sur flask , Consulté le 3 décembre 2021 à l'addresse https://youtu.be/xF30i_A6cRw
+
+> * Mise en place sur flask et MongoDB , Consulté le 3 décembre 2021 à l'addresse  https://www.datasciencelearner.com/flask-token-based-authentication-secure-api/
+
 ## MongoDB
 
 Installation
 
 > * MongoDB, Consulté le 10 Octobre 2021, à l'adresse https://docs.mongodb.com/manual/tutorial/install-mongodb-on-windows/
+
+Sécurité
+
+> Bases de sécurirté MongoDB , consulté le 20 octobre 2021 , à l'addresse https://www.mongodb.com/fr-fr/cloud/atlas/security
+> Sécurité sur un environement ubuntu , consulté le 20 octobre 2021  , à l'addresse https://www.digitalocean.com/community/tutorials/how-to-secure-mongodb-on-ubuntu-20-04-fr
