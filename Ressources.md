@@ -57,5 +57,5 @@ Installation
 
 Sécurité
 
-> Bases de sécurirté MongoDB , consulté le 20 octobre 2021 , à l'addresse https://www.mongodb.com/fr-fr/cloud/atlas/security
-> Sécurité sur un environement ubuntu , consulté le 20 octobre 2021  , à l'addresse https://www.digitalocean.com/community/tutorials/how-to-secure-mongodb-on-ubuntu-20-04-fr
+>  * Bases de sécurirté MongoDB , consulté le 20 octobre 2021 , à l'addresse https://www.mongodb.com/fr-fr/cloud/atlas/security
+>  * Sécurité sur un environement ubuntu , consulté le 20 octobre 2021  , à l'addresse https://www.digitalocean.com/community/tutorials/how-to-secure-mongodb-on-ubuntu-20-04-fr
