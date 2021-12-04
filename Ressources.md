@@ -43,6 +43,8 @@ JWT FLASK
 
 > * Explication d'un authentification avec des tokens , Consulté le 3 décembre 2021 à l'addresse https://www.okta.com/fr/identity-101/what-is-token-based-authentication/
 
+> * Définition d'un JSON Web Token (JWT) , Consulté le 4 décembre 2021 à l'addresse https://fr.wikipedia.org/wiki/JSON_Web_Token
+
 > * Mise en place sur flask , Consulté le 3 décembre 2021 à l'addresse https://realpython.com/token-based-authentication-with-flask/#jwt-setup
 
 > * Comment utiliser les jetons sur flask , Consulté le 3 décembre 2021 à l'addresse https://youtu.be/xF30i_A6cRw
