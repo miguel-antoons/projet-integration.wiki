@@ -1,0 +1,32 @@
+# Green IT
+
+Durant le développement de notre application, nous avons réfléchi sur comment rendre notre application la plus Green IT pour ce faire nous nous sommes basée sur un ensemble de techniques visant à réduire l’empreinte sociale, économique et environnementale du numérique. 
+
+Voici les différents aspects Green IT de SmartFridge : 
+
+### Physique
+
+> * Une fonctionnalité de notre projet est de permettre à un utilisateur de vérifier son temps utilisateurs du frigo avec un capteur de lumière, cela lui permettrait de surveiller si son frigo est ouvert ou non.
+> * Une fonctionnalité de notre projet est de permettre à un utilisateur de vérifier la température de son frigo et savoir si celui-ci à un souci.
+> * Nous utilisons une Rasberry Pie qui a une faible consommation d'énergie.
+
+### Application
+
+> * Nous enregistrons pour un utilisateur un minimum de données
+> * L'utilisateur peut supprimer ses données inutiles
+> * Les échanges de données avec le serveur et l'application son moindre
+> * Une application avec très peu d'image
+> * Pas de distractions , animations dans l'application
+ 
+### Serveur
+
+* Nous avons décidé de déployer plusieurs serveurs dans 1 seul à l'aide de technologies spécifique
+* Le serveur utilise seulement des services et programmes utiles au bon fonctionnement de l'application
+
+Nous nous sommes aussi basée sur Echelle de Lansink pour savoir quels déchets numériques notre application produite.
+   
+
+
+
+
+
