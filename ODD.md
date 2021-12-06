@@ -1,8 +1,8 @@
 # ODD 3 : Bonne santé et bien être      
 Selon le site officiel celle-ci est décrite comme suit,       
 
-« Permettre à tous de vivre en bonne santé et promouvoir le bien-être de tous à tout âge sont des conditions essentielles au développement durable.
-Actuellement, le monde est en proie à une crise sanitaire mondiale sans précédent — la COVID-19 provoque de grandes souffrances, déstabilise l’économie mondiale et bouleverse la vie de milliards de personnes dans le monde entier.        
+« Permettre à tous de vivre en bonne santé et promouvoir le bien-être de tous à tout âge sont des conditions essentielles au développement durable._
+Actuellement, le monde est en proie à une crise sanitaire mondiale sans précédent  la COVID-19 provoque de grandes souffrances, déstabilise l’économie mondiale et bouleverse la vie de milliards de personnes dans le monde entier.        
 Avant la pandémie, des progrès majeurs ont été accomplis pour améliorer la santé de millions de personnes. Des avancées significatives ont permis d’augmenter l’espérance de vie et de réduire certaines causes majeures de la mortalité infantile et maternelle. Davantage d’efforts sont requis pour éradiquer un large éventail de maladies et pour résoudre de nombreux enjeux sanitaires, qu’ils soient anciens ou nouveaux. En mettant l’accent sur un financement plus efficace des systèmes de santé, l’amélioration de l’assainissement et de l’hygiène et un meilleur accès aux professionnels de santé, des progrès significatifs peuvent être réalisés pour sauver des millions de vies. »     
     
 Pour faire le lien avec notre projet, qui pour rappel est de développer une application pour rendre un frigo banal en frigo intelligent, cela permettra donc de vérifier et contrôler les aliments qui sont consommés par l’utilisateur. Sur ces aliments il sera possible de consulter leur composition, leur Nutriscore (Valeur allant de A à D, A étant la meilleure note) et leurs kilocalories. Ce qui encouragera une alimentation plus saine et équilibrée.
