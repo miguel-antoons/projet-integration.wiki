@@ -85,6 +85,8 @@
 ## **RSE**
 
 * [Objectif](https://github.com/miguel-antoons/projet-integration/wiki/RSE)
+* [business model](https://github.com/miguel-antoons/projet-integration/wiki/business-model)
+
 
 ## **À mettre en avant**
 
