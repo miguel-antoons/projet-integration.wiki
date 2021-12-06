@@ -88,7 +88,7 @@
 * [ODD](https://github.com/miguel-antoons/projet-integration/wiki/ODD)
 * [Green IT](https://github.com/miguel-antoons/projet-integration/wiki/Green-IT)
 * [Business model](https://github.com/miguel-antoons/projet-integration/wiki/business-model)
-* [Accéssibilité](https://github.com/miguel-antoons/projet-integration/wiki/business-model)
+* [Accéssibilité](https://github.com/miguel-antoons/projet-integration/wiki/Accessibilit%C3%A9)
 
 
 ## **À mettre en avant**
