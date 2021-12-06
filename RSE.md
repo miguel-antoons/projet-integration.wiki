@@ -7,15 +7,7 @@
 - pas beaucoup pas beaucoup image , peu échange de données , 
 - données enregistrer son strictement néccesaires , utilisaterus peut supprimer ses données
 - 1 serveur pour 3 services , avec le strics minimums au fonctionnement de l'apps
-
-##buisness model
-
-- vendre le rasberry en tant que kit
-- une rasberry est fait pour peu chere , composant facilement changeable , configurable , des composant abordable et qui durent
-
-## Corp buisness
-
-- la vente des rasberry
+échelle lansink
 
 ## Gestion des déchets
 Le gaspillage alimentaire est un fléau d'une telle proportion qu'il est difficile d'imaginer tous les impacts que peuvent conduire celui-ci. Selon l'Organisation des Nations Unies pour l'alimentation et l'agriculture, 1/3 des produits alimentaires que le monde produit est gaspillé. Un produit sur trois, c'est un chiffre interpellant qui représente la quantité de nourriture que est _jetée_.
