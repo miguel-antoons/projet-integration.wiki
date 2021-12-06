@@ -12,7 +12,7 @@
 ## Gestion des déchets
 Le gaspillage alimentaire est un fléau d'une telle proportion qu'il est difficile d'imaginer tous les impacts que peuvent conduire celui-ci. Selon l'Organisation des Nations Unies pour l'alimentation et l'agriculture, 1/3 des produits alimentaires que le monde produit est gaspillé. Un produit sur trois, c'est un chiffre interpellant qui représente la quantité de nourriture que est _jetée_.
 
-L'application SmartFridge surveille la date de péremption des produits dans le(s) frigo(s) et/ou armoire(s) grâce à un inventaire détaillé des provisions. Le consommateur peut indiquer via un formulaire la date de péremption d'un produit. Des notifications lui sont alors envoyées lorsque la date de péremption des produits approche. Ce système évite donc grandement le gaspillage car l'utilisateur est averti lorsque un produit arrive à péremption.
+L'application SmartFridge surveille la date de péremption des produits dans le(s) frigo(s) et/ou armoire(s) grâce à un inventaire détaillé des provisions. Le consommateur peut indiquer via un formulaire la date de péremption d'un produit. Des notifications lui sont alors envoyées lorsque celle-ci approche. Ce système évite donc grandement le gaspillage car l'utilisateur est averti lorsque un produit arrive à péremption.
 
 ## Santé
 - facile de vérifier ce qui est consommer (Kcal, allergies,...)
