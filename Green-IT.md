@@ -20,8 +20,8 @@ Voici les différents aspects Green IT de SmartFridge :
  
 ### Serveur
 
-* Nous avons décidé de déployer plusieurs serveurs dans 1 seul à l'aide de technologies spécifique
-* Le serveur utilise seulement des services et programmes utiles au bon fonctionnement de l'application
+> * Nous avons décidé de déployer plusieurs serveurs dans 1 seul à l'aide de technologies spécifique
+> * Le serveur utilise seulement des services et programmes utiles au bon fonctionnement de l'application
 
 Nous nous sommes aussi basée sur Echelle de Lansink pour savoir quels déchets numériques notre application produite.
    
