@@ -18,6 +18,14 @@
 - la vente des rasberry
 
 ## Gestion des déchets
+Le gaspillage alimentaire est un fléau d'une telle proportion qu'il est difficile d'imaginer tous les impacts que peuvent conduire celui-ci. Selon l'Organisation des Nations Unies pour l'alimentation et l'agriculture, 1/3 des produits alimentaires que le monde produit est gaspillé. Un produit sur trois, c'est un chiffre interpellant qui représente la quantité de nourriture que est _jetée_.
+
+L'application SmartFridge surveille la date de péremption des produits dans le(s) frigo(s) et/ou armoire(s) grâce à un inventaire détaillé des provisions. Deux types d'encodages d'un produit sont disponibles :
+
+- Sur l'application : un formulaire est mis à disposition afin que l'utilisateur puisse encoder les informations relatives au produit (nom, quantité, date de péremption, catégorie et le lieu de stockage).
+
+- Via le scanneur du Raspberry (boîtier externe) : 
+
 - rappel date de péremption
 - éviter gaspillage
 
