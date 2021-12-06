@@ -71,6 +71,22 @@ Cette opération est à effectuer régulièrement afin de conserver un système 
 
 Pour sécuriser la communication entre le serveur et le client, l'utilisation d'HTTPS est indispensable. Pour ça, il faut que le port écoute uniquement sur le port 443 et non plus sur le port 80. Ensuite, à l'aide de certbot et d'un certificat venant de "Let's Encypt" il faut générer et renouveler régulièrement le certificat SSL. Dans la configuration de NginX on s'assure qu'on utilise bien le port 443 et on spécifie ou trouver les fichiers pour la certification et le chiffrement SSL. Enfin, on spécifie quelles versions de SSL/TLS utiliser. 
 
+TEST DU CERTIFICATS : 
+
+> * SSL Labs logo
+> * Home Projects Qualys Free Trial Contact
+
+![TEST QUALYS](https://media.discordapp.net/attachments/692057429143453706/917539866647076884/unknown.png)
+![TEST QUALYS 1](https://media.discordapp.net/attachments/692057429143453706/917539957680250930/unknown.png)
+
+*  www.immuniweb.com
+* https://www.immuniweb.com/ssl/smartfridge.online/GtvpUI2Q/
+
+![immuweb](https://media.discordapp.net/attachments/692057429143453706/917540582182752346/unknown.png)
+![immuweb1](https://cdn.discordapp.com/attachments/692057429143453706/917540921711681606/unknown.png)
+![immuweb 3](https://media.discordapp.net/attachments/692057429143453706/917541174980526080/unknown.png)
+
+
 
 
 
