@@ -167,7 +167,7 @@ En particulier, il peut être intéressant, dans /etc/default/rkhunter, d'indiqu
 
 
 
-##HTTPS à venir
+
 
 
 
