@@ -26,8 +26,8 @@ L'application SmartFridge surveille la date de péremption des produits dans le(
 
 - Via le scanneur du Raspberry (boîtier externe) : 
 
-- rappel date de péremption
-- éviter gaspillage
+`rappel date de péremption`
+`éviter gaspillage`
 
 ## Santé
 - facile de vérifier ce qui est consommer (Kcal, allergies,...)
