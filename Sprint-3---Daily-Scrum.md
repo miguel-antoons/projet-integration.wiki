@@ -1,5 +1,5 @@
 # Les responsables daily scrum sont Maxime Danlee et Mathis Dory.
-## 26-10-2021, 20h à 20h20
+## 26-10-2021, 20h à 20h20  - Scrum Master : Alexis
 Nous étions tous présent
 ### Eliott :  
 **avant :**   
@@ -39,7 +39,7 @@ Commencer la US connexion du client .
 **après :**    
 Terminer la US connexion du client. 
 
-## 28-10-2021, 10h40 à 10h50
+## 28-10-2021, 10h40 à 10h50  - Scrum Master : Mathis
 Nous étions tous présent
 ### Eliott :  
 **avant :**   
@@ -80,7 +80,7 @@ Faire US connexion du client
 Faire design connexion client  
 
 
-## 02-11-2021, 14h00 à 14h15
+## 02-11-2021, 14h00 à 14h15  - Scrum Master : Mathis
 Nous étions tous présent
 ### Eliott :  
 **avant :**   
@@ -126,7 +126,7 @@ Page login terminée
 **après :**    
 Testing sur la page login
 
-## 04-11-2021, 14h00 à 14h15
+## 04-11-2021, 14h00 à 14h15  - Scrum Master : Mathis
 Merwane était absent (Rendez-vous pour son stage)
 ### Eliott :  
 **avant :**   
