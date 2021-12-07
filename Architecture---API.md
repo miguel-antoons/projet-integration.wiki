@@ -18,38 +18,72 @@ Pour notre projet, nous utiliserons des API pour assurer l'échange de données 
 </thead>
 
 <body>
-
 <tr>
-<td>/api/users/id</td>
-<td>GET, POST, PUT, DELETE</td>
+<td>/api/login</td>
+<td>GET</td>
 <td>JSON</td>
-<td>Obtenez des inforamtions sur un utilisateur</td>
-</tr>
-
-<tr>
-<td>/api/login/</td>
-<td>POST, GET</td>
-<td>JSON</td>
-<td>Peremttre un login dans le programme</td>
-</tr>
-
-<tr>
-<td>/api/signIn/</td>
-<td>POST, GET</td>
-<td>JSON</td>
-<td>Enregistrer un utilisateur dans la base de données à l'aide d'un formulaire d'inscription</td>
+<td>Permet de se connecter et de récupérer les données du client</td>
 </tr>
 
 <tr>
 <td>/api/food</td>
 <td>POST, GET</td>
 <td>JSON</td>
-<td>Enregistrer, modifier, supprimer ou mettre à jour des produits dans le programme pour un frigo spécifique</td>
+<td>Enregistrer, ajouter des produits dans le programme pour un frigo spécifique</td>
+</tr>
+
+<tr>
+<td>/api/food/product_id</td>
+<td>PUT, DELETE</td>
+<td>JSON</td>
+<td>Modifier, supprimer un produit</td>
+</tr>
+
+<tr>
+<td>/api/addUser</td>
+<td>POST</td>
+<td>JSON</td>
+<td>Permet d'ajouter un utilisateur</td>
+</tr>
+
+<tr>
+<td>/api/email_verfication/email</td>
+<td>GET</td>
+<td>JSON</td>
+<td>Permet de vérifier si l'email existe déjà</td>
+</tr>
+
+<tr>
+<td>/api/username_verfication/username</td>
+<td>GET</td>
+<td>JSON</td>
+<td>Permet de vérifier si le nom d'utilisateur existe déjà</td>
+</tr>
+
+<tr>
+<td>/api/users/reset-password/checkemail</td>
+<td>PUT</td>
+<td>JSON</td>
+<td>Permet de vérifier si l'email existe et si oui, envoyer un mail avec un code de vérification</td>
+</tr>
+
+<tr>
+<td>/api/users/reset-password/checkcode</td>
+<td>PUT</td>
+<td>JSON</td>
+<td>Permet de vérifier le code de vérification</td>
+</tr>
+
+<tr>
+<td>/api/users/update-password</td>
+<td>PUT</td>
+<td>JSON</td>
+<td>Permet de modifier le password</td>
 </tr>
 
 <tr>
 <td>/api/temerature/fridge_id</td>
-<td>POST, GET</td>
+<td>GET, POST</td>
 <td>JSON</td>
 <td>Enregistrer, récupérer les informations sur la température d'un frigo spécifique</td>
 </tr>
@@ -61,12 +95,6 @@ Pour notre projet, nous utiliserons des API pour assurer l'échange de données 
 <td>Enregistrer, récupérer les informations sur la luminosité d'un frigo spécifique</td>
 </tr>
 
-<tr>
-<td>/api/addFood</td>
-<td>POST</td>
-<td>JSON</td>
-<td>Ajouter un aliment à la liste d'un utilisateur</td>
-</tr>
 
 
 </body>
