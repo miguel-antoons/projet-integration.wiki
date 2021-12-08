@@ -1,6 +1,4 @@
-## **Liens**
-
-* [Liens](https://github.com/miguel-antoons/projet-integration/wiki/Liens)
+* [Liens du Projet](https://github.com/miguel-antoons/projet-integration/wiki/Liens)
 
 ## **Ressources**
 
