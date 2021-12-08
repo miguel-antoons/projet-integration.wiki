@@ -1,9 +1,13 @@
 # Tests d'Intégration
-Des tests d'intégration vont être mis en place avec "tests containers" qui est une librairie externe pour Kotlin.
-Une image Docker Mongodb va être utilisée pour créer une base de données local pour ensuite pouvoir effectuer différents tests sur l'ajout d'aliment, enregistrement de nouveau client, ...
 
-Exemple de tests d'intégration :   
-source :   
-https://www.youtube.com/watch?v=gF-YG6YZxZk&ab_channel=KotlinbyJetBrains    
-https://www.youtube.com/watch?v=7ExYGJxGC8Q&ab_channel=SunilYadav   
+Pour les tests d'intégration du côté du front-end (écrits en kotlin)on utilise les même librairies qu'utilisés pour les tests unitaires. La différence avec les tests unitaires est l'utilisation des mock pour simuler un serveur web et simuler certains composants du programme. Les librairies utilisés sont donc : 
+* Pour la simulation de composants (classes, methodes) kotlin : Mockito, un librairie qui prend forme du coposant qu'on souhaite simuler et qui permet au développeur de prédéfinir les réponses de chaque méthode et/ou fonctions appartenants au composant simulé.
+* Pour la simulation d'un serveur web (pour les tests d'api) : MockWebServer, cette librairie permet de prédéfinir des réponses à envoyer au programme et également de récupérer les données envoyés par le programme kotlin. Par la suite, on commpare les éléments envoyés à ce qu'on attendais avoir.
+
+## Sources
+
+* <https://medium.com/@denais.jeremy/testing-your-api-calls-on-android-3e21af803a92>
+* <https://github.com/mockito/mockito-kotlin>
+* <https://github.com/square/okhttp/tree/master/mockwebserver>
+* <https://www.baeldung.com/kotlin/mockito>
  
