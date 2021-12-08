@@ -2,62 +2,105 @@
 
 ## FrontEnd
 
-**Formation**
+### Formation
 
-> * JetBrains, A modern programming language that makes developers happier. Consulté le 30 septembre 2021, à l'adresse https://kotlinlang.org/
-> * Graven, (23 janv. 2021), Créer une application mobile sur Android (Formation débutant), Consulté le 2 octobre 2021, à l'adresse https://youtu.be/WlDzTh4WXek
-> * E mds, (14 janv. 2018), TP Android n°2 : création d'une application, Consulté le 6 Octobre 2021, à l'adresse https://youtu.be/IvVhGmWxXvg
+* JetBrains, A modern programming language that makes developers happier. Consulté le 30 septembre 2021, à l'adresse https://kotlinlang.org/
+* Graven, (23 janv. 2021), Créer une application mobile sur Android (Formation débutant), Consulté le 2 octobre 2021, à l'adresse https://youtu.be/WlDzTh4WXek
+* E mds, (14 janv. 2018), TP Android n°2 : création d'une application, Consulté le 6 Octobre 2021, à l'adresse https://youtu.be/IvVhGmWxXvg
 
-**Chapitre précis**
+### RecyclerView
 
-RecyclerView
+* yoursTRULY, (18 août 2019), Recycler View with complete explanation | Android, Consulté le 14 octobre 2021, à l'adresse https://youtu.be/9rcrYFO1ogc?list=PLdHg5T0SNpN1OXi3WeKn4QcFwS7wXbUfq
+* CodeWithMazn, (10 sept. 2020), RecyclerView in Android Studio [Kotlin 2020], Consulté le 15 octobre 2021, à l'adresse https://www.youtube.com/watch?v=UCddGYMQJCo
 
-> * yoursTRULY, (18 août 2019), Recycler View with complete explanation | Android, Consulté le 14 octobre 2021, à l'adresse https://youtu.be/9rcrYFO1ogc?list=PLdHg5T0SNpN1OXi3WeKn4QcFwS7wXbUfq
-> * CodeWithMazn, (10 sept. 2020), RecyclerView in Android Studio [Kotlin 2020], Consulté le 15 octobre 2021, à l'adresse https://www.youtube.com/watch?v=UCddGYMQJCo
+### EditText et Formulaires
 
-EditText et Input
+* Code Step By Step, (19 août 2018), Android kotlin tutorial #3 get and set Text in Inputs, Consulté le 2 octobre 2021, à l'adresse https://www.youtube.com/watch?v=FE6Jr4fz13E
+* aman neekhara, (18 Feb, 2021), Android EditText in Kotlin, Consulté le 2 octobre 2021, à l'adresse https://www.geeksforgeeks.org/android-edittext-in-kotlin/
+* TutorialKart, (2021), Kotlin Android – Set OnClickListener for Button, Consulté le 25 octobre 2021, à l'adresse https://www.tutorialkart.com/kotlin-android/set-onclicklistener-button-kotlin-android/
+* Atif Pervaiz, (19 août 2018), Android kotlin tutorial #3 get and set Text in Inputs, Consulté le 12 octobre 2021, à l'adresse https://www.youtube.com/watch?v=QmEjLiR2rGU
+* AbhiAndroid, consulté le 13 octobre 2021, à l'adresse https://abhiandroid.com/ui/searchview
+* Codepath, consulté le 7 octobre 2021, à l'adresse https://guides.codepath.com/android/Working-with-the-EditText#references
 
-> * Code Step By Step, (19 août 2018), Android kotlin tutorial #3 get and set Text in Inputs, Consulté le 2 octobre 2021, à l'adresse https://www.youtube.com/watch?v=FE6Jr4fz13E
-> * aman neekhara, (18 Feb, 2021), Android EditText in Kotlin, Consulté le 2 octobre 2021, à l'adresse https://www.geeksforgeeks.org/android-edittext-in-kotlin/
+### API 
 
-Event
+* Coder, (29 juin 2021), How to make API calls using Android Volley Library | Android Studio | Kotlin |, Consulté le 1 novembre 2021, à l'adresse https://www.youtube.com/watch?v=pfqc7ajaLNE&ab_channel=Coder
 
-> * TutorialKart, (2021), Kotlin Android – Set OnClickListener for Button, Consulté le 25 octobre 2021, à l'adresse https://www.tutorialkart.com/kotlin-android/set-onclicklistener-button-kotlin-android/
-> * Atif Pervaiz, (19 août 2018), Android kotlin tutorial #3 get and set Text in Inputs, Consulté le 12 octobre 2021, à l'adresse https://www.youtube.com/watch?v=QmEjLiR2rGU
+### Notifications
 
-API 
+* https://developer.android.com/training/notify-user/build-notification
 
-> * Coder, (29 juin 2021), How to make API calls using Android Volley Library | Android Studio | Kotlin |, Consulté le 1 novembre 2021, à l'adresse https://www.youtube.com/watch?v=pfqc7ajaLNE&ab_channel=Coder
+### Autres
 
-Notifications
-
-> * https://developer.android.com/training/notify-user/build-notification
+* Android, consulté le 30 septembre 2021, à l'adresse https://developer.android.com/reference/java/util/Date
 
 ## Backend
 
-Installation 
+### Installation 
 
-> * Pallets, Installation, Consulté le 25 Octobre 2021, à l'adresse https://flask.palletsprojects.com/en/1.1.x/installation/
+* Pallets, Installation, Consulté le 25 Octobre 2021, à l'adresse https://flask.palletsprojects.com/en/1.1.x/installation/
 
-JWT FLASK
+### JWT Flask
 
-> * Explication d'un authentification avec des tokens , Consulté le 3 décembre 2021 à l'addresse https://www.okta.com/fr/identity-101/what-is-token-based-authentication/
+* Explication d'un authentification avec des tokens , Consulté le 3 décembre 2021 à l'addresse https://www.okta.com/fr/identity-101/what-is-token-based-authentication/
 
-> * Définition d'un JSON Web Token (JWT) , Consulté le 4 décembre 2021 à l'addresse https://fr.wikipedia.org/wiki/JSON_Web_Token
+* Définition d'un JSON Web Token (JWT) , Consulté le 4 décembre 2021 à l'addresse https://fr.wikipedia.org/wiki/JSON_Web_Token
 
-> * Mise en place sur flask , Consulté le 3 décembre 2021 à l'addresse https://realpython.com/token-based-authentication-with-flask/#jwt-setup
+* Mise en place sur flask , Consulté le 3 décembre 2021 à l'addresse https://realpython.com/token-based-authentication-with-flask/#jwt-setup
 
-> * Comment utiliser les jetons sur flask , Consulté le 3 décembre 2021 à l'addresse https://youtu.be/xF30i_A6cRw
+* Comment utiliser les jetons sur flask , Consulté le 3 décembre 2021 à l'addresse https://youtu.be/xF30i_A6cRw
 
-> * Mise en place sur flask et MongoDB , Consulté le 3 décembre 2021 à l'addresse  https://www.datasciencelearner.com/flask-token-based-authentication-secure-api/
+* Mise en place sur flask et MongoDB , Consulté le 3 décembre 2021 à l'addresse  https://www.datasciencelearner.com/flask-token-based-authentication-secure-api/
 
 ## MongoDB
 
-Installation
+### Installation
 
-> * MongoDB, Consulté le 10 Octobre 2021, à l'adresse https://docs.mongodb.com/manual/tutorial/install-mongodb-on-windows/
+* MongoDB, Consulté le 10 Octobre 2021, à l'adresse https://docs.mongodb.com/manual/tutorial/install-mongodb-on-windows/
+* MongoDB, consulté le 17 octobre 2021, à l'adresse https://docs.mongodb.com/manual/tutorial/install-mongodb-on-ubuntu/
 
-Sécurité
+### Sécurité
 
->  * Bases de sécurirté MongoDB , consulté le 20 octobre 2021 , à l'addresse https://www.mongodb.com/fr-fr/cloud/atlas/security
->  * Sécurité sur un environement ubuntu , consulté le 20 octobre 2021  , à l'addresse https://www.digitalocean.com/community/tutorials/how-to-secure-mongodb-on-ubuntu-20-04-fr
+* Bases de sécurirté MongoDB , consulté le 20 octobre 2021 , à l'addresse https://www.mongodb.com/fr-fr/cloud/atlas/security
+* Sécurité sur un environement ubuntu , consulté le 20 octobre 2021  , à l'addresse https://www.digitalocean.com/community/tutorials/how-to-secure-mongodb-on-ubuntu-20-04-fr
+
+## Raspberry PI
+
+* Emmet sur Pimylifeup, Consulté le 29 novembre 2021, à l'adresse https://pimylifeup.com/raspberry-pi-teamviewer/
+* joeId sur Stackoverflow, Consulté le 13 novembre 2021, à l'adresse https://stackoverflow.com/questions/287871/how-to-print-colored-text-to-the-terminal
+* Stan sur 42bots, Consulté le 10 Octobre 2021, à l'adresse https://42bots.com/tutorials/access-raspberry-pi-terminal-and-desktop-remotely-with-ssh-and-vnc/
+* James Adams, consulté le 29 octobre 2021, à l'adresse https://datasheets.raspberrypi.com/rpi4/raspberry-pi-4-reduced-schematics.pdf
+* goldilocks sur Stackoverflow, consulté le 20 novembre 2021, à l'adresse https://raspberrypi.stackexchange.com/questions/31725/gpio-pin-explanation
+
+### Scanneur Code-barre
+
+* Gus sur Pimylifeup, Consulté le 29 octobre 2021, à l'adresse https://pimylifeup.com/raspberry-pi-serial/
+* Weveshare, Consulté le 29 Octobre 2021, à l'adresse https://www.waveshare.com/w/upload/d/dd/Barcode_Scanner_Module_Setting_Manual_EN.pdf#page=12&zoom=100,116,185
+
+### Température & Humidité
+
+* Emmet sur Pymilifeup, Consulté le 3 décembre 2021, à l'adresse https://pimylifeup.com/raspberry-pi-humidity-sensor-dht22/
+* Adafruit, Consulté le 4 décembre 2021, à l'adresse https://github.com/adafruit/Adafruit_CircuitPython_DHT
+
+### Capteur de Luminosité
+
+* SHEDBOY71 sur pibits, Consulté le 3 décembre 2021, à l'adresse http://www.pibits.net/code/raspberry-pi-and-tsl2591-light-to-digital-converter-python-example.php
+* piddlerintheroot sur Instructables, Consulté le 16 novembre 2021, à l'adresse https://www.instructables.com/Lux-Sensor-TSL2561-Raspberry-Pi/
+
+## Tests
+
+### Unitaires & Intégration
+
+**Kotlin**  
+  
+* Android, consulté le 17 novembre 2021, à l'adresse https://developer.android.com/training/testing/unit-testing/local-unit-tests
+* Android, consulté le 17 novembre 2021, à l'adresse https://developer.android.com/codelabs/advanced-android-kotlin-training-testing-basics#5
+* Android, consulté le 18 novembre 2021, à l'adresse https://developer.android.com/guide/fragments/test
+* Section, consulté le 19 novembre 2021, à l'adresse https://www.section.io/engineering-education/building-local-unit-tests-in-android-kotlin/
+* Android, consulté le 21 novembre 2021, à l'adresse https://developer.android.com/guide/components/activities/testing
+* Brian Wang sur Medium, consulté le 21 novembre 2021, à l'adresse https://buyunwang.medium.com/android-fragment-test-with-espresso-mockk-kotlin-37ca2d70d4d2
+* Android, consulté le 22 novembre 2021, à l'adresse https://developer.android.com/training/testing/espresso
+* Android, consulté le 22 novembre 2021, à l'adresse https://developer.android.com/training/testing/espresso/intents
+* Android, consulté le 22 novembre 2021, à l'adresse https://developer.android.com/training/testing/espresso/lists
+* Jérémy Denais sur Medium, consulté le 25 novembre 2021, à l'adresse https://medium.com/@denais.jeremy/testing-your-api-calls-on-android-3e21af803a92
+* Jesse Wilson sur Stackoverflow, consulté le 25 novembre 2021, à l'adresse https://stackoverflow.com/questions/38519700/how-can-i-verify-the-content-of-a-post-body-with-mockwebserver
