@@ -1,54 +1,81 @@
 # Sprint 5 : Daily Scrum
 
-## Mardi 16-11-2021, 17h à 17h12 - Scrum Master : Alexis
+## Jeudi 02-12-2021, 17h30 à 17h36 - Scrum Master : Alexis
 
 Tout les membres sont présent.
 
 ### Eliott :  
 
-**avant :** 
+**avant :** Suite des maquettes, remplir l'Excel et continue la page "how to connect"
   
-**après :** 
+**après :** terminer "how to connect", terminer pop up et faire des tests
   
 ### Mathis :  
 
-**avant :** les données peuvent être GET, les aliments s'affichent directement dans la liste mais problèmes de compatibilité à résoudre
+**avant :** première version des notifications push
 
-**après :** gérer les update de bdd
+**après :** continuer notifs push et pop up de légende des ingrédients
   
 ### Alexis :  
 
-**avant :** le front end reset password et modifier les ids - wiki
+**avant :** wiki rgpd - devops - rse
 
-**après :** aider pour la fin de l'us reset password si besoin, wiki rgpd et us perso
+**après :** terminer wiki, souder raspberry, mock
   
 ### Merwane :  
 
-**avant :** terminer test api en python, ajouter les maquettes de connexion et les détaillés + trello (étape de la TT10)
+**avant :** container docker avec services qui fonctionnent ensemble - wiki - mock
 
-**après :** terminer l'us reset password
+**après :** déployer sur serveur l'application
 
 ### Miguel : 
 
-**avant :** test kotlin (presque tout fonctionne)  
+**avant :**   résolution de bug - pop up nutriscore, ecoscore etc. - résolution de test kotlin
   
-**après :** continuer test kotlin
+**après :** liaison Raspberry compte utilisateur avec QR code
 
 ### Maxime :  
 
-**avant :** lié les differentes pages a la page de connexion et les faire pop au lancement de l'appli
+**avant :** test mock 
 
-**après :** fonction qui vérifie si le login existe déjà et récupérer le mot de passe hashé  
+**après :** aider merwan sur vps
   
-## Jeudi 18 Novembre, 10h
+##  07-12-2021, 19h10 à 19h20 - Scrum Master : Alexis
 
-**Scrum master :** Miguel  
-**Absent(s) :** Personne
+Tout le monde est présent
+
+### Miguel
+
+**Avant** ajout compte utilisateur au Raspberry - scanneur peut scanner écran - Accessibilité - branchement capteur
+
+**Après** terminer connexion raspbarry a un compte - terminer pop up
+
+### Merwan
+
+**Avant** serveur https - deployer sur serveur - rse (green it)
+
+**Après** deploiment du systeme de token - creation automatique des container docker lors de push sur github
+
+### Mathis
+
+**Avant** rien depuis le dernier daily
+
+**Après** continuer notification push
+
+### Eliott
+
+**Avant** terminer page "how to connect"
+
+**Après** terminer testing des us qu'il a faites et full wiki
+
+### Maxime
+
+**Avant** sécuriser api avec les token
+
+**Après** wiki
 
 ### Alexis
 
-**Avant**  
-À terminé, ensemble avec les autres personnes responsables de cette user story, la US07 qui consistait à donner la possibilité à l'utilisateur de pouvoir réinitialiser son mot de pass en cas d'oubli (--> <https://trello.com/c/yB2RvxWa/45-us-07-reset-password>)  
+**Avant** souder hardware - présentation rse (odd, PowerPoint,...) - début récupération des données capteurs
   
-**Après**  
-Suite à ce daily scrum, Alexis compte se focaliser sur la partie RGPD du wiki. Plus précisément, il va s'informer sur ce qu'il faut documenter et implémenter dans notre application pour que notre projet soit conforme au RGPD.  
+**Après**   récup data capteur suite et transfère vers la bdd
