@@ -20,8 +20,14 @@ L'application SmartFridge surveille la date de péremption des produits dans le(
 Les images ci-dessus représentent les fonctionnalités que l'on a développées sur l'application concernant la gestion des déchets. On peut voir sur l'image de droite tous les aliments entreposés dans un espace de stockage (armoire, frigo, ...). Une gommette de couleur est associée à chaque produit en fonction de sa date de péremption.
 
 ## Santé
-- facile de vérifier ce qui est consommer (Kcal, allergies,...)
 
+Un des objectifs de l’emballage d’un produit, c’est de donner au consommateur les informations nécessaires concernant le produit, sa composition et son utilisation. L’emballage sert aussi de surface publicitaire pour le produit. L’objectif de cela est d’attirer l’oeil du consommateur et de le distinguer des autres produits similaires. Cependant, il s’avère parfois difficile de distinguer les vraies informations des annonces publicitaires.
+
+C'est pourquoi, l'application représente la quantité exacte des composants d'un produit : poids, matières grasses, protéines, glucides, énergie (kcal) ; mais également tous les ingrédients que composent un produit. 
+
+![image_exemple_produit](https://github.com/miguel-antoons/projet-integration/blob/master/maquette/exemple_produit.png)
+
+Pour conclure, grâce à l'application SmartFridge, le consommateur a accès facilement aux informations importantes d'un produit et lui permet de faire davantage attention aux aliments qu'il consomme.
 
 ## Accessibilité (plus facile d'accéder a la composition d'aliment)
 - Meilleure accessibilité aux informations pour les personnes avec une vue dégradée
