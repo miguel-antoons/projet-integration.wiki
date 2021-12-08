@@ -31,7 +31,7 @@ Pour conclure, grâce à l'application SmartFridge, le consommateur a accès fac
 
 ## Accessibilité
 
-> Qu'est ce que l'accessibilité 
+> **Qu'est ce que l'accessibilité numérique**
 
 L'accessibilité numérique est la capacité d'une application, d'un site web ou d'un logiciel à être accessible aux personnes ayant un handicap qui affecte la vision, l'ouïe, la cognition et / ou leurs fonctions motrices.
 
