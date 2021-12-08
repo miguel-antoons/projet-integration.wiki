@@ -1,6 +1,6 @@
 # Sprint 4 : Daily Scrum
 
-## Mardi 16-11-2021, 17h à 18h30 - Scrum Master : Alexis
+## Mardi 16-11-2021, 17h à 17h12 - Scrum Master : Alexis
 
 Tout les membres sont présent.
 
