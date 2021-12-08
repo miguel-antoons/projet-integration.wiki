@@ -80,3 +80,12 @@ Celui-ci a pour objectifs de :
 Les données traitées reliées à la santé d'un individu sont soumises à des restrictions toutes particulières car considérées comme sensibles et de grande valeur. 
 En effet il est possible d'apprendre énormément d'informations sur un utilisateur juste grâce à ses habitudes alimentaires.
 Il est alors nécessaires de mettre en place une sécurité toutes particulières pour éviter la fuite de se genre d'information. 
+
+
+--------------------------------------------------------------------------------------------------------------------------------------------------------
+
+### Suivi et traçabilité utilisateur
+
+Nous utilisons l'appendice Firebase mis a disposition par google, celui-ci permet de suivre précisément une multitude d'information liés au comportement de l'utilisateur sur notre application. Tel que son nombres clics sur certain boutons ou encore les chemin d'accès qu'il utilise le plus fréquemment. Toutes ces données sont donc récupérées par nous et par google.
+
+--------------------------------------------------------------------------------------------------------------------------------------------------------
