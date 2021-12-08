@@ -14,6 +14,11 @@ Le gaspillage alimentaire est un fléau d'une telle proportion qu'il est diffici
 
 L'application SmartFridge surveille la date de péremption des produits dans le(s) frigo(s) et/ou armoire(s) grâce à un inventaire détaillé des provisions. Le consommateur peut indiquer via un formulaire la date de péremption d'un produit. Des notifications lui sont alors envoyées lorsque celle-ci approche. Ce système évite donc grandement le gaspillage car l'utilisateur est averti lorsque un produit arrive à péremption.
 
+![image_exemple_legende](https://github.com/miguel-antoons/projet-integration/blob/master/maquette/exemple_l%C3%A9gende.png)
+![image_exemple_liste](https://github.com/miguel-antoons/projet-integration/blob/master/maquette/liste_produits_exemple.png)  
+
+Les images ci-dessus représentent les fonctionnalités que l'on a développées sur l'application concernant la gestion des déchets. On peut voir sur l'image de droite tous les aliments entreposés dans un espace de stockage (armoire, frigo, ...). Une gommette de couleur est associée à chaque produit en fonction de sa date de péremption.
+
 ## Santé
 - facile de vérifier ce qui est consommer (Kcal, allergies,...)
 
