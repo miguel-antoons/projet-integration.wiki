@@ -46,36 +46,36 @@ Tout le monde est présent
 
 ### Miguel
 
-**Avant** ajout compte utilisateur au Raspberry - scanneur peut scanner écran - Accessibilité - branchement capteur
+**Avant :** ajout compte utilisateur au Raspberry - scanneur peut scanner écran - Accessibilité - branchement capteur
 
-**Après** terminer connexion raspbarry a un compte - terminer pop up
+**Après :** terminer connexion raspbarry a un compte - terminer pop up
 
 ### Merwan
 
-**Avant** serveur https - deployer sur serveur - rse (green it)
+**Avant :** serveur https - deployer sur serveur - rse (green it)
 
-**Après** deploiment du systeme de token - creation automatique des container docker lors de push sur github
+**Après :** deploiment du systeme de token - creation automatique des container docker lors de push sur github
 
 ### Mathis
 
-**Avant** rien depuis le dernier daily
+**Avant :** rien depuis le dernier daily
 
-**Après** continuer notification push
+**Après :** continuer notification push
 
 ### Eliott
 
-**Avant** terminer page "how to connect"
+**Avant :** terminer page "how to connect"
 
-**Après** terminer testing des us qu'il a faites et full wiki
+**Après :** terminer testing des us qu'il a faites et full wiki
 
 ### Maxime
 
-**Avant** sécuriser api avec les token
+**Avant :** sécuriser api avec les token
 
-**Après** wiki
+**Après :** wiki
 
 ### Alexis
 
-**Avant** souder hardware - présentation rse (odd, PowerPoint,...) - début récupération des données capteurs
+**Avant :** souder hardware - présentation rse (odd, PowerPoint,...) - début récupération des données capteurs
   
-**Après**   récup data capteur suite et transfère vers la bdd
+**Après :**   récup data capteur suite et transfère vers la bdd
