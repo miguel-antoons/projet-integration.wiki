@@ -22,21 +22,14 @@ L'injection de données est l'utilisation de requêtes vers pirater votre applic
 **Solution :**
 > 1. S'assurer que Flask n'acceptent ou ne traitent pas les entrées de sources non autorisées et non vérifiées. De cette façon, les demandes provenant de sources non vérifiées seront bloquées ou sans surveillance.
 
-### 3. Erreurs de configuration du contrôle d'accès
-
-Les ​​niveaux de contrôle d'accès ACL vous aident à accorder différentes catégories d'accès aux utilisateurs de vos applications Web. Les membres de votre équipe devraient normalement avoir plus d'accès à vos applications Web que les utilisateurs généraux. En dehors de votre équipe, personne n'a d'activité accéder aux données sensibles sur vos applications Web.
-
-**Solution :**
-> 1.constamment examiner vos ACL pour vous assurer que toutes les parties utilisant vos applications Web ont le bon niveau d'accès. Donnez la priorité à l'accès à vos actifs les plus précieux pour éloigner les intrus. 
-
-### 4.   Erreurs de configuration du logiciel
+### 3.   Erreurs de configuration du logiciel
 
 Des erreurs de configuration sur le back-end pourraient entraîner un dysfonctionnement du front-end, exposant ainsi vos informations sensibles.
 
 **Solution :**
 > 1. bien vérifier les API et ce quelle retourne
 
-### 5.Broken Access Control
+### 4.Broken Access Control
 
 Le contrôle d'accès existe pour garantir ce que l'utilisateur authentifié est autorisé à faire.
 
@@ -44,3 +37,4 @@ Le contrôle d'accès existe pour garantir ce que l'utilisateur authentifié est
 **Solution :**
 > 1. Refuser par défaut sauf les ressources publiques.
 > 2. Limitez le taux d'accès à l'API pour réduire l'impact des attaques automatisées.
+> 3. Mise en place de JWT
