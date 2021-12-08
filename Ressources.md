@@ -104,3 +104,11 @@
 * Android, consulté le 22 novembre 2021, à l'adresse https://developer.android.com/training/testing/espresso/lists
 * Jérémy Denais sur Medium, consulté le 25 novembre 2021, à l'adresse https://medium.com/@denais.jeremy/testing-your-api-calls-on-android-3e21af803a92
 * Jesse Wilson sur Stackoverflow, consulté le 25 novembre 2021, à l'adresse https://stackoverflow.com/questions/38519700/how-can-i-verify-the-content-of-a-post-body-with-mockwebserver
+* baeldung, consulté le 26 novembre 2021, à l'adresse https://www.baeldung.com/kotlin/mockito
+  
+**Python & Flask**  
+  
+* Flask, consulté le 5 octobre 2021, à l'adresse https://flask.palletsprojects.com/en/2.0.x/testing/
+* Python, consulté le 14 octobre 2021, à l'adresse https://docs.python.org/3/library/unittest.html
+* Anthony Shaw sur RealPython, consulté le 14 novembre 2021, à l'adresse https://realpython.com/python-testing/
+* Aditya Sharma sur Datacamp, consulté le 20 novembre 2021, à l'adressee https://www.datacamp.com/community/tutorials/unit-testing-python
