@@ -26,7 +26,11 @@ Les images ci-dessus représentent les fonctionnalités que l'on a développées
 
 ## Santé
 
+> **Généralité**
+
 Un des objectifs de l’emballage d’un produit, c’est de donner au consommateur les informations nécessaires concernant le produit, sa composition et son utilisation. L’emballage sert aussi de surface publicitaire pour le produit. L’objectif de cela est d’attirer l’oeil du consommateur et de le distinguer des autres produits similaires. Cependant, il s’avère parfois difficile de distinguer les vraies informations des annonces publicitaires.
+
+> **Application**
 
 C'est pourquoi, l'application SmartFridge représente la quantité exacte des composants d'un produit : `poids`, `matières grasses`, `protéines`, `glucides`, `énergie (nombre de kcal)` ; mais également tous les `ingrédients` que composent un produit. 
 
