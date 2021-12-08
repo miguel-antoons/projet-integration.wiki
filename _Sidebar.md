@@ -65,7 +65,7 @@
 * [Utilisateur](https://github.com/miguel-antoons/projet-integration/wiki/Utilisateur)
 * [Serveur](https://github.com/miguel-antoons/projet-integration/wiki/Serveur)
 * [NginX](https://github.com/miguel-antoons/projet-integration/wiki/Serveur-Web)
-* [WSGI](https://github.com/miguel-antoons/projet-integration/wiki/Serveur-Backend)
+* [FLASK](https://github.com/miguel-antoons/projet-integration/wiki/Serveur-Backend)
 * [Serveur MongoDB](https://github.com/miguel-antoons/projet-integration/wiki/Serveur-MongoDb)
 * [API SECU](https://github.com/miguel-antoons/projet-integration/wiki/API-SECU)
 
