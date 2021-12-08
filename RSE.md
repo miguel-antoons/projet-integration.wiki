@@ -17,7 +17,7 @@ L'application SmartFridge surveille la date de péremption des produits dans le(
 ![image_exemple_legende](https://github.com/miguel-antoons/projet-integration/blob/master/maquette/exemple_l%C3%A9gende.png)
 ![image_exemple_liste](https://github.com/miguel-antoons/projet-integration/blob/master/maquette/liste_produits_exemple.png)  
 
-Les images ci-dessus représentent les fonctionnalités que l'on a développées sur l'application concernant la gestion des déchets. On peut voir sur l'image de droite tous les aliments entreposés dans un espace de stockage (armoire, frigo, ...). Une gommette de couleur est associée à chaque produit en fonction de sa date de péremption.
+Les images ci-dessus représentent les fonctionnalités que l'on a développées sur l'application concernant la gestion des déchets. On peut voir sur l'image de droite tous les aliments entreposés dans un espace de stockage (armoire, frigo, ...). De plus, une gommette de couleur est associée à chaque produit en fonction de sa date de péremption.
 
 ## Santé
 
