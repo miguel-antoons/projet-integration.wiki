@@ -26,8 +26,7 @@ Que ce soit moi qui les ai scanné ou que le scan ce soit fait automatiquement, 
 
 🪖 Maquette
 ==============
-
-coming soon          
+![Liste des produits](https://github.com/miguel-antoons/projet-integration/blob/master/maquette/liste_produits_exemple.png?raw=true)        
 
 
 >#### **API :**
