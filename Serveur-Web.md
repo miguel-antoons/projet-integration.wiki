@@ -86,6 +86,23 @@ TEST DU CERTIFICATS :
 ![immuweb1](https://cdn.discordapp.com/attachments/692057429143453706/917540921711681606/unknown.png)
 ![immuweb 3](https://media.discordapp.net/attachments/692057429143453706/917541174980526080/unknown.png)
 
+### CONFIGURATION NGINX
+
+1. la version du serveur Nginx est cachée
+
+![version nginx cachée](https://media.discordapp.net/attachments/692057429143453706/918424127017209886/unknown.png)
+
+2. Protection d'en têtes HTTP : 
+
+* Attaque de détournement de clic
+> add_header X-Frame-Options "SAMEORIGIN";
+* Protection X-XSS (protection X-XSS pour atténuer les attaques de script intersite.)
+> add_header X-XSS-Protection "1; mode=block";
+
+
+
+
+
 
 
 
