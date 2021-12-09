@@ -57,11 +57,11 @@ Cette opération est à effectuer régulièrement afin de conserver un système 
 
 
 
-### 3. Crypter la communication 
+### 1. Crypter la communication 
 
 Les données cryptées sont difficiles à interpréter, et peu de hackers sont capables de les déchiffrer avec succès. Configurez MongoDB pour utiliser TLS / SSL pour toutes les connexions entrantes et sortantes. Utilisez TLS / SSL pour chiffrer la communication entre les composants mongod et mongos d'un client MongoDB ainsi qu'entre toutes les applications et MongoDB
 
-### 4. Limiter l'exposition réseau
+### 2. Limiter l'exposition réseau
 
 Pour limiter l'exposition réseau, assurez-vous que MongoDB fonctionne sur un réseau sécurisé. Les administrateurs doivent autoriser uniquement les clients approuvés à accéder aux interfaces réseau et aux ports sur lesquels des instances MongoDB sont disponibles.
 
@@ -70,7 +70,7 @@ Notre base de données ne répond qu'aux requêtes localhost .
 Exemple : Autoriser les requêtes venant du serveur Backend uniquement.
 
 
-### 5. Vérification des comptes et bases de données par défaut 
+### 3. Vérification des comptes et bases de données par défaut 
 
 Lorsque vous créez une base de données dans MongoDB dont l'authentification n'est pas activée, l'utilisateur a tous les privilèges et rôles sur cette base de données, vous avez même accès à la base de données à distance si le pare-feu n'a pas le port 27017 bloqué.
 
@@ -84,6 +84,18 @@ local : une base de données réservée utilisée pour stocker les métadonnées
 
 
 A FAIRE : 
+
+### 1. Appliquer le contrôle d'accès et l'authentification 
+
+Pour chaque base de données ou collections un utilisateur + mot de passe fort définis est placer .
+ l'authentification nécessite que tous les utilisateurs fournissent des informations d'identification valides avant de pouvoir se connecter au serveur de base de données.
+
+### 2. Configurer le contrôle d'accès basé sur le rôle .
+
+Plutôt que de fournir un accès complet à un ensemble d'utilisateurs définir l'accès exact à un ensemble de besoins des utilisateurs. Suivez un principe de moindre privilège.
+
+Exemple : 
+Un rôle de lecture pour la collection Nourriture , et une autre pour l'écriture de la collection Température.
 
 
 
