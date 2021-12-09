@@ -55,17 +55,7 @@ La mise à jour des paquets eux-mêmes :
 
 Cette opération est à effectuer régulièrement afin de conserver un système à jour.
 
-### 1. Appliquer le contrôle d'accès et l'authentification 
 
-Pour chaque base de données ou collections un utilisateur + mot de passe fort définis est placer .
- l'authentification nécessite que tous les utilisateurs fournissent des informations d'identification valides avant de pouvoir se connecter au serveur de base de données.
-
-### 2. Configurer le contrôle d'accès basé sur le rôle .
-
-Plutôt que de fournir un accès complet à un ensemble d'utilisateurs définir l'accès exact à un ensemble de besoins des utilisateurs. Suivez un principe de moindre privilège.
-
-Exemple : 
-Un rôle de lecture pour la collection Nourriture , et une autre pour l'écriture de la collection Température.
 
 ### 3. Crypter la communication 
 
@@ -91,6 +81,9 @@ admin : cette base de données d'administration est de stocker les collections s
 local : une base de données réservée utilisée pour stocker les métadonnées du processus de réplication et d'autres données associées.
 
 **De base sur MongoDB , l'authentification n'est pas activer et aucuns utilisateurs n'est crée donc n'importe qui pourrait utiliser les données donc les premières taches est la création de rôles , utilisateurs approprier.**
+
+
+A FAIRE : 
 
 
 
