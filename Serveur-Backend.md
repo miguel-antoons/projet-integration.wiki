@@ -43,6 +43,23 @@ Le contrôle d'accès existe pour garantir ce que l'utilisateur authentifié est
 
 1. HTTPS
 
+FLASK est une application qui n'a pas de contact direct vers l'extérieur .
+Certificats auto-signés
+
+Nous avons     Pour exécuter la fonctionnalité https ou l'authentification SSL dans l'application flask, vous devez d'abord installer "pyOpenSSL" python en utilisant:
+
+* pip install pyopenssl
+
+> générer des certificats auto-signés , un nouveau certificat cert.pemavec sa clé privée correspondante dans key.pem, avec une période de validité de 365 jours.
+
+* openssl req -x509 -newkey rsa:4096 -nodes -out cert.pem -keyout key.pem -days 365
+
+* Copiez 'cert.pem' et 'kem.pem' générés dans flask
+
+> liens avec le certificat autosignée
+
+* Ajoutez ssl_context = ('cert.pem', 'key.pem') dans app.run ()
+
 
 
 
