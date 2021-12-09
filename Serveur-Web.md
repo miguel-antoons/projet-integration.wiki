@@ -2,7 +2,7 @@
 
 Pour notre projet SmartFridge , nous utilisons un serveur WEB Nginx sous forme de conteneur docker.
 
-`* Ce conteneur répondras aux requêtes de l'extérieur HTTP et HTTPS.`
+`* Ce conteneur répondras aux requêtes de l'extérieur HTTPS.`
 
 ## identification des risques
 
