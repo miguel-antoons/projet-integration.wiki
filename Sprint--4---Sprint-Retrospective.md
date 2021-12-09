@@ -30,4 +30,5 @@ On a bien travaillé, il faudrait faire fonctionner tous les tests pour la proch
 
 Alexis :
 
+Belle avancée, faudrait ce focus sur les tests pour la suite et il est satisfait de l'aspect global de l'application
 -
