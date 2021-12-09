@@ -38,3 +38,11 @@ Le contrôle d'accès existe pour garantir ce que l'utilisateur authentifié est
 > 1. Refuser par défaut sauf les ressources publiques.
 > 2. Limitez le taux d'accès à l'API pour réduire l'impact des attaques automatisées.
 > 3. Mise en place de JWT
+
+## Mise en place de la sécurité sur l'environnement Flask :
+
+1. HTTPS
+
+
+
+
