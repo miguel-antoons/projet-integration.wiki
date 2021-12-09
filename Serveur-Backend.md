@@ -60,6 +60,20 @@ Nous avons     Pour exécuter la fonctionnalité https ou l'authentification SSL
 
 * Ajoutez ssl_context = ('cert.pem', 'key.pem') dans app.run ()
 
+2. JWT
+
+Pour la sécurisation de nos API FLASK utilisant des données sensible nous avons mis en place des JSON Web Token (JWT) .
+
+* L'utilisateur de l'application smartfridge se connecte à son compte avec mot de passe et utilisateurs
+* Le serveur génère un jeton JWT avec une clée secrète + signatures
+* Le serveur envoie le jeton JWT à l'application 
+* L'application envoie le jeton JWT pour une ressource avec des informations secrète
+* Le serveur vérifie la signature du jeton JWT et récupère les informations du token
+* Envoie la réponses au client (Jeton Accepter/Refuser)
+
+
+
+
 
 
 
