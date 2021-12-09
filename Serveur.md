@@ -79,6 +79,12 @@ L’une des premières actions à effectuer sur votre serveur est de configurer 
 
 L'équipe SmartFridge doit se connecter sur le VPS avec la passe phrase de leurs clé privée.
 
+Windows : 
+A l'aide du client putty : 
+
+1. Génération de clefs d'authentification SSH via Putty : génération de clés **SSH-2-RSA** de 2048 bits, Une publique à mettre sur le serveur et un privée pour l'utilisateur.
+2. Ajout de la clée publique sur le serveur.
+
 ## 3. Utilisation de FailBan
 
 * Fail2ban bloque les adresses IP appartenant à des hôtes qui tentent de casser la sécurité du système, pendant une période configurable (mise en quarantaine).
