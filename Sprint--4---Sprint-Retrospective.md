@@ -28,5 +28,6 @@ Miguel :
 
 On a bien travaillé, il faudrait faire fonctionner tous les tests pour la prochaine fois et en rajouter
 
-Alexis : Belle avancée, faudrait ce focus sur les tests pour la suite et il est satisfait de l'aspect global de l'application
--
+Alexis : 
+
+Belle avancée, faudrait ce focus sur les tests pour la suite et il est satisfait de l'aspect global de l'application
