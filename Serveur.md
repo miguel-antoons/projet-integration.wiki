@@ -84,6 +84,7 @@ A l'aide du client putty :
 
 1. Génération de clefs d'authentification SSH via Putty : génération de clés **SSH-2-RSA** de 2048 bits, Une publique à mettre sur le serveur et un privée pour l'utilisateur.
 2. Ajout de la clée publique sur le serveur.
+3. Pour se connecter l'utilisateur doit mettre sa clée privée dans la configuration , ensuite il se connecte avec sa passe phrase
 
 ## 3. Utilisation de FailBan
 
