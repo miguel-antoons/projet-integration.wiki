@@ -2,7 +2,11 @@
 
 ## Schéma de l'architecture réseau
 
-![Schéma réseau](https://media.discordapp.net/attachments/692057429143453706/914530608615682058/Schema_dutilisation_de_SmartFridge.png?width=928&height=676)
+![Schéma réseau](https://media.discordapp.net/attachments/692057429143453706/919216975048245288/Schema_dutilisation_de_SmartFridge.png?width=1101&height=676)
+
+Voici le schéma architectural de notre projet intégration : 
+
+* **Le port HTTP effectue une redirection automatique vers le port HTTPS**
 
 ## Schéma fonctionnement de l'application
 
