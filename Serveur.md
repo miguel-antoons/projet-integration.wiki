@@ -39,7 +39,7 @@ Les ports qui n'ont pas utilités devront être fermés afin d'éviter des attaq
 **Solutions :**
 
 _1. Vérifier quelle sont les ports ouverts de notre VPS (netstat -taupe |grep LISTEN)_ <br>
-_2. N'utiliser que les ports nécessaires aux services _
+_2. N'utiliser que les ports nécessaires aux services_
 
 ### Usurpation d'identité  :
 
@@ -73,31 +73,32 @@ Cette opération est à effectuer régulièrement afin de conserver un système 
 
 ## 1 . Modifier le port d’écoute par défaut du service SSH
 
-L’une des premières actions à effectuer sur votre serveur est de configurer le service SSH en changeant le port d’écoute. Il est défini sur le port 22 par défaut. Par conséquent, les tentatives de piratage de serveurs par des robots cibleront ce port. La modification de ce paramètre à l’aide d’un autre port est une mesure simple pour renforcer la protection de votre serveur contre les attaques automatisées.
+L’une des premières actions à effectuer sur votre serveur est de configurer le service SSH en changeant le port d’écoute. Il est défini sur le port 22 par défaut. 
+Par conséquent, les tentatives de piratage de serveurs par des robots cibleront ce port. La modification de ce paramètre à l’aide d’un autre port est une mesure simple pour renforcer la protection de votre serveur contre les attaques automatisées.
 
 ## 2. Authentification par clé : 
 
-L'équipe SmartFridge doit se connecter sur le VPS avec la passe phrase de leurs clé privée.
+L'équipe SmartFridge doit se connecter sur le VPS avec **la clé PassPhrase**.
 
 Windows : 
-A l'aide du client putty : 
 
-1. Génération de clefs d'authentification SSH via Putty : génération de clés **SSH-2-RSA** de 2048 bits, Une publique à mettre sur le serveur et un privée pour l'utilisateur.
-2. Ajout de la clée publique sur le serveur.
-3. Pour se connecter l'utilisateur doit mettre sa clée privée dans la configuration , ensuite il se connecte avec sa passe phrase
+À l'aide du client putty : 
+
+1. Génération de clefs d'authentification SSH via PuttyKeyGen : génération de clés **SSH-2-RSA de 2048 bits**, Une publique à mettre sur le serveur et une privée pour l'utilisateur.
+Lors de la génération des clés nous devons mettre une **PassPhrase** pour se connecter au VPS sans mettre de mot de passe.
+2. Ajout de la clé publique sur le serveur.
+
+### Sur notre VPS : 
+
+> Pour se connecter l'utilisateur doit mettre sa clé privée dans la configuration, ensuite il se connecte avec sa **PassPhrase**.
+
+![PASSPHRASE VPS](https://media.discordapp.net/attachments/692057429143453706/919229266179272805/unknown.png)
 
 ## 3. Utilisation de FailBan
 
-* Fail2ban bloque les adresses IP appartenant à des hôtes qui tentent de casser la sécurité du système, pendant une période configurable (mise en quarantaine).
-
-* Il lit les logs de divers services (SSH, Apache, FTP…) à la recherche d'erreurs d'authentification répétées et ajoute une règle iptables pour bannir l'adresse IP de la source.
-
-* Il permet de ralentir les attaques par force brute, ainsi que les attaques par déni de service.
-
-Sur notre VPS : 
-## fail2ban
-
-fail2ban est une application qui analyse les logs de divers services (SSH, Apache, FTP…) en cherchant des correspondances entre des motifs définis dans ses filtres et les entrées des logs. Lorsqu'une correspondance est trouvée une ou plusieurs actions sont exécutées. Typiquement, fail2ban cherche des tentatives répétées de connexions infructueuses dans les fichiers journaux et procède à un bannissement en ajoutant une règle au pare-feu iptables ou nftables pour bannir l'adresse IP de la source. 
+> * Fail2ban bloque les adresses IP appartenant à des hôtes qui tentent de casser la sécurité du système, pendant une période configurable (mise en quarantaine).
+> * Il lit les logs de divers services (SSH, Apache, FTP…) à la recherche d'erreurs d'authentification répétées et ajoute une règle iptables pour bannir l'adresse IP de la source.
+> * Il permet de ralentir les attaques par force brute, ainsi que les attaques par déni de service.
 
 ### Configuration de Fail2Ban 
 
@@ -119,12 +120,22 @@ Ce fichier est beaucoup plus intéressant, il contient tous les services à moni
 2. Pour activer la surveillance d'un service, il suffit de placer la variable « enabled » à « true »
 Par défaut la protection du service SSH est activée, pas les autres : Si votre SSH n'écoute pas sur le port 22, pensez à le changer… (port = N° de port) 
 
-> [ssh]
+> [sshd]
 > enabled = true
 > port    = ssh
 > filter  = sshd
 > logpath  = /var/log/auth.log
 > maxretry = 6
+
+### Sur notre VPS : 
+
+Nous avons configuré FAIL2BAN pour la surveillance de notre service SSH : 
+
+`EXEMPLE : Je me suis trompé de mot de passe plusieurs fois.,une mail est envoyé pour me prévenir`
+
+![FAIL2BAN 1](https://media.discordapp.net/attachments/692057429143453706/919228326512590878/unknown.png)
+![FAIL2BAN 2](https://media.discordapp.net/attachments/692057429143453706/919228442074046514/unknown.png)
+
 
 ## 4. UFW 
 
@@ -154,23 +165,58 @@ Activer UFW : ( c’est-à-dire appliquer les règles définies)
 
 >  sudo ufw logging on
 
-### Configuration du Pare-Feu
 
-* Une autorisation pour le port SSH
+
+### Mise en place sur le VPS : Configuration du Pare-Feu
+
+* Une autorisation pour le port SSH 
+* Une autorisation pour le port SFTP
 * Une autorisation pour les ports HTTP et HTTPS
 
 ## 5. rkhunter
 
 rkhunter (pour Rootkit Hunter) est un programme qui essaye de détecter les rootkits, portes dérobées et exploits. Pour cela, il compare le hash SHA256, SHA512, SH1 et MD5 des fichiers importants avec les hash connus, qui sont accessibles à partir d'une base de données en ligne. Il alerte également l'utilisateur lorsqu'il trouve des permissions qu'il juge anormales, des fichiers cachés, des chaînes suspectes dans le kernel etc. 
 
-La configuration de rkhunter se trouve dans les fichiers /etc/rkhunter.conf et /etc/default/rkhunter.
+Outre ce fonctionnement, RKhunter va également partir en chasse de tout comportement suspect, des comportements susceptibles d'être le fruit d'une infection, par exemple :
 
+*     La présence de fichiers cachés inhabituels
+*     La présence de signatures de rootkits et malwares connus
+*     Les chaînes suspectes dans le kernel
+*     Les permissions anormales (exemple : une permission 777 sur /etc/shadow)
+*     Les ports en écoute
+*     Détails de configuration des services sensibles (SSH par exemple)
+
+
+La configuration de rkhunter se trouve dans les fichiers /etc/rkhunter.conf et /etc/default/rkhunter.
 En particulier, il peut être intéressant, dans /etc/default/rkhunter, d'indiquer les options :
 
-/etc/default/rkhunter
+### Mise en place sur le serveur 
 
-* REPORT_EMAIL="he201794@students.ephec.be" ->  renseignez l'adresse de réception des rapports 
-* CRON_DAILY_RUN="yes" ->
+> * REPORT_EMAIL="he201794@students.ephec.be" ->  renseignez l'adresse de réception des rapports 
+> * CRON_DAILY_RUN="yes" -> lancer le service
+
+
+**Événement important sur le VPS** :
+
+* les fichiers ne sont à jours
+* Un membre de smartfridge à créer un utilisateur et à mis des droits d'administrateur
+* L'option autoriser une connexion à root est accessible
+
+![RKHUNTER ALERTE](https://media.discordapp.net/attachments/692057429143453706/919234568849080370/unknown.png)
+
+**Vérification et tests des fichiers de configurations** : 
+
+à l'aide de la commande **rkhunter -c**
+
+![TEST RKHUNTER](https://www.it-connect.fr/wp-content-itc/uploads/2016/01/rkhunter-linux-securisation-05-730x190.jpg)
+
+
+
+
+
+
+
+
 
 
 
