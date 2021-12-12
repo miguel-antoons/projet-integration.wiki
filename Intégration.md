@@ -38,3 +38,5 @@ Durant le projet, le modèle Scrum sera utilisé. Ceci est un modèle de gestion
 ## Anthropologie / RSE
 
 Dans le cadre de ce projet, nous sommes appelés à faire en sorte que notre projet soit socialement responsable. C'est-à-dire, qu'il ait une empreinte carbone minimale et dans le cas idéal qu'il remplisse un ou plusieurs objectifs de développement durable ainsi que des objectifs d'accessibilité. C'est dans cette facette dur projet que le cours d'anthropologie/RSE intervient. En effet, ce cours nous sensibilise à ces différents sujets et nous apprend comment diriger notre projet de façons à ce qu'il remplisse ces critères.
+
+## Sécurité et réseau
