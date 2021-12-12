@@ -30,6 +30,11 @@
 
 * https://developer.android.com/training/notify-user/build-notification
 
+### Splash Screen
+
+* https://www.youtube.com/watch?v=F1u1ASc-2u8
+* https://developer.android.com/guide/topics/resources/animation-resource
+
 ### Autres
 
 * Android, consulté le 30 septembre 2021, à l'adresse https://developer.android.com/reference/java/util/Date
