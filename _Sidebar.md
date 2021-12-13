@@ -52,6 +52,7 @@
 * [Front-end](https://github.com/miguel-antoons/projet-integration/wiki/Architecture---Front-end)
 * [Back-end](https://github.com/miguel-antoons/projet-integration/wiki/Architecture---Back-End)
 * [Database](https://github.com/miguel-antoons/projet-integration/wiki/Architecture---Database)
+* [Docker](https://github.com/miguel-antoons/projet-integration/wiki/Architecture---Docker)
 * [API](https://github.com/miguel-antoons/projet-integration/wiki/Architecture---API)
 
 ## **Testing**
