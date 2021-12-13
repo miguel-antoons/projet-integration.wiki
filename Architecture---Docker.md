@@ -11,7 +11,7 @@ Tout se déploie à l'aide d'un docker-compose .
 ---
 
 Le réseau docker est créé directement sur le VPS et non via le docker-compose.<br>
-COMMANDE POUR UTILISER DOCKER-COMPOSE : 
+COMMANDE POUR UTILISER DOCKER-COMPOSE (être dans le même dossier que le docker-compose) : 
 * **sudo docker-compose build** -> Si vous modifiez le fichier Docker d'un service ou le contenu de son répertoire de construction, exécutez-le docker-compose buildpour le reconstruire.
 * **sudo docker-compose up** -> Démarrer une stack Docker Compose
 * **sudo docker-compose down** -> Détruire l'ensemble des ressources d'une stack 
