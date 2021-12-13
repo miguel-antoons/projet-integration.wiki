@@ -69,11 +69,7 @@
 * Bases de sécurirté MongoDB , consulté le 20 octobre 2021 , à l'adresse https://www.mongodb.com/fr-fr/cloud/atlas/security
 * Sécurité sur un environnement ubuntu , consulté le 20 octobre 2021  , à l'adresse https://www.digitalocean.com/community/tutorials/how-to-secure-mongodb-on-ubuntu-20-04-fr
 
-## VPS
 
-* Construire un conteneur docker flask et nginx , consulté le 18 octobre 2021 ,  à l'adresse https://pythonise.com/series/learning-flask/building-a-flask-app-with-docker-compose
-* Construire un conteneur docker flask et nginx (Vidéo), consulté le 18 octobre 2021 ,  à l'adresse https://www.youtube.com/watch?v=dVEjSmKFUVI
-* Construire un conteneur docker MongoDB ,  consulté le 18 octobre 2021 ,  à l'adresse , https://www.digitalocean.com/community/tutorials/how-to-set-up-flask-with-mongodb-and-docker
 
 *  Docker FLASK + NGINX + MONGODB,  consulté le 18 octobre 2021  ,   https://developpaper.com/deploying-nginxflaskmongo-with-docker/
 ## Raspberry PI
@@ -98,6 +94,13 @@
 
 * SHEDBOY71 sur pibits, Consulté le 3 décembre 2021, à l'adresse http://www.pibits.net/code/raspberry-pi-and-tsl2591-light-to-digital-converter-python-example.php
 * piddlerintheroot sur Instructables, Consulté le 16 novembre 2021, à l'adresse https://www.instructables.com/Lux-Sensor-TSL2561-Raspberry-Pi/
+
+
+## Docker
+
+* Construire un conteneur docker flask et nginx , consulté le 18 octobre 2021 ,  à l'adresse https://pythonise.com/series/learning-flask/building-a-flask-app-with-docker-compose
+* Construire un conteneur docker flask et nginx (Vidéo), consulté le 18 octobre 2021 ,  à l'adresse https://www.youtube.com/watch?v=dVEjSmKFUVI
+* Construire un conteneur docker MongoDB ,  consulté le 18 octobre 2021 ,  à l'adresse , https://www.digitalocean.com/community/tutorials/how-to-set-up-flask-with-mongodb-and-docker
 
 ## Tests
 
