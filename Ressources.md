@@ -36,7 +36,7 @@
 * https://stackoverflow.com/questions/60301296/how-to-use-camerax-with-previewview
 * https://github.com/ellasaro/BarcodeScannerSample/
 * https://developer.android.com/codelabs/camerax-getting-started#2
-* https://github.com/ellasaro/BarcodeScannerSample/blob/master/app/build.gradle
+
 
 ### Splash Screen
 
