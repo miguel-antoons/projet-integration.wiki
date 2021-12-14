@@ -30,6 +30,14 @@
 
 * https://developer.android.com/training/notify-user/build-notification
 
+### Caméra
+
+* https://developer.android.com/jetpack/androidx/releases/camera
+* https://stackoverflow.com/questions/60301296/how-to-use-camerax-with-previewview
+* https://github.com/ellasaro/BarcodeScannerSample/
+* https://developer.android.com/codelabs/camerax-getting-started#2
+* https://github.com/ellasaro/BarcodeScannerSample/blob/master/app/build.gradle
+
 ### Splash Screen
 
 * https://www.youtube.com/watch?v=F1u1ASc-2u8
