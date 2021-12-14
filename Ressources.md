@@ -37,6 +37,7 @@
 * https://github.com/ellasaro/BarcodeScannerSample/
 * https://developer.android.com/codelabs/camerax-getting-started#2
 * https://www.youtube.com/watch?v=drH63NpSWyk
+* https://c1ctech.com/android-scanning-barcode-qr-code-using-google-ml-kit-and-camerax/
 
 
 ### Splash Screen
