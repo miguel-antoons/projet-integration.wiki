@@ -47,7 +47,7 @@ Information du produit :
 
 **Tâches technique :**   
 - Communication entre l'application et la base de données 
-- Api mise en place 
+- Api mise en place (/api/food)
 - Sécurité de l'api avec des Tokens
    
 👷 **Maquette :**   
