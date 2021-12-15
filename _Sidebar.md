@@ -1,8 +1,5 @@
 * [Home](https://github.com/miguel-antoons/projet-integration/wiki)
 
-
-* [A mettre en avant](https://github.com/miguel-antoons/projet-integration/wiki/A-mettre-en-avant)
-
 ## **Ressources**
 
 * [Liens](https://github.com/miguel-antoons/projet-integration/wiki/Ressources)
@@ -96,7 +93,7 @@
 
 ## **À mettre en avant**
 
-* []()
+* [A mettre en avant](https://github.com/miguel-antoons/projet-integration/wiki/A-mettre-en-avant)
 
 ## **Installation**
 
