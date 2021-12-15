@@ -16,13 +16,13 @@
 
 ---
 
-📋 **Utilisateur :** 
+📋 **Utilisateurs :** 
 
-L'utilisateur est toute personne qui souhaite accéder à sa liste d'aliments.
+L'utilisateur est considéré comme toute personne qui souhaite accéder à sa liste d'aliments.
 
 ---
 
-📋 **Detail :**
+📋 **Détail :**
 
 En tant qu'utilisateur, je veux pouvoir trier ma liste d'aliments par catégorie ( produits laitiers, viandes, fruits, légumes, ...), par ordre alphabétique ou par date de péremption.
 
