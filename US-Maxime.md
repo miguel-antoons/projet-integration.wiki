@@ -40,6 +40,10 @@ Information du produit :
 - Je peux ajouter ou supprimer un produit qui n'a pas de code barre en rentrant les données manuellement
 - Lorsque j'ajoute manuellement un produit on me demande d'entrer la catégorie du produit.
 - Lorsque je scan automatiquement un produit, il reçoit la catégorie appropriée.
+- Je peux cliquer sur une icône + afin d'ajouter l'aliment désiré
+- Je peux entrer le code barre, nom, la quantité et la date de péremption de cet aliment
+- Je peux visionner la liste de tous mes aliments
+- Je peux cliquer sur - afin de supprimer un élément ou diminuer la quantité de l'aliment
 
 **Tâches technique :**   
 - Communication entre l'application et la base de données 
