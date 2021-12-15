@@ -33,7 +33,7 @@ Enfin l'utilisateur doit voir dans l'application une zone où il verra la tempé
 
 ### 👷 Maquette
 
-![Etat du Lieu de conservation d'aliments](https://raw.githubusercontent.com/miguel-antoons/projet-integration/master/maquette/home.png)
+![Etat du Lieu de conservation d'aliments](https://raw.githubusercontent.com/miguel-antoons/projet-integration/master/maquette/07.png)
 
 👩🏽 Vérificateur : 
 
