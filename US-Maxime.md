@@ -47,7 +47,8 @@ Information du produit :
 
 **Tâches technique :**   
 - Communication entre l'application et la base de données 
-- 
+- Api mise en place 
+- Sécurité de l'api avec des Tokens
    
 👷 **Maquette :**   
 <img src="https://raw.githubusercontent.com/miguel-antoons/projet-integration/master/maquette/09.png" width="300">
