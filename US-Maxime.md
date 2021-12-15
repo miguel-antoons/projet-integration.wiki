@@ -45,5 +45,5 @@ Information du produit :
 - Communication entre l'application et la base de données 
 - 
    
-👷 **Maquette :**
+👷 **Maquette :**   
 <img src="https://raw.githubusercontent.com/miguel-antoons/projet-integration/master/maquette/09.png" width="300">
