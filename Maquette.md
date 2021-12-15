@@ -4,6 +4,7 @@ Voici une première version du fonctionnement de notre projet dans son ensemble:
 
 ![Maquette du projet SmartFridge](https://media.discordapp.net/attachments/888370003504689152/889529659925090324/Screenshot_2021-09-20_at_17.10.49.png?width=599&height=676)
 
+
 ## Maquettes de l'application SmartFridge 
 
 La première page correspond à la page de chargement, celle-ci est vue par l'utilisateur lorsque qu'il lance l'application. Lorsque celle-ci est lancée, il arrivera sur l'écran d'accueil (_image 2_). Voici une petite explication des 3 boutons qui se trouvent sur celle-ci :
@@ -12,9 +13,8 @@ La première page correspond à la page de chargement, celle-ci est vue par l'ut
 >- **Ajout d'un aliment** est un bouton qui va renvoyer l'utilisateur vers un formulaire d'encodage d'un aliment bien spécifique.
 >- **Statistiques** est un bouton qui redirige l'utilisateur vers une page qui montre la température et l'hygrométrie d'un frigo. 
 
-![page_chargement.png](https://github.com/miguel-antoons/projet-integration/wiki/img/01.png)
-![page_home](https://github.com/miguel-antoons/projet-integration/wiki/img/07.png)
-
+<img src="https://github.com/miguel-antoons/projet-integration/wiki/img/01.png" width="300">
+<img src="https://github.com/miguel-antoons/projet-integration/wiki/img/07.png" width="300">
  
 ---
 
