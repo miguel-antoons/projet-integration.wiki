@@ -47,4 +47,4 @@ Information du produit :
    
 👷 **Maquette :**
 
-![Maquette](https://raw.githubusercontent.com/miguel-antoons/projet-integration/master/maquette/09.png)
+![Maquette](https://raw.githubusercontent.com/miguel-antoons/projet-integration/master/maquette/09.png =100x20)
