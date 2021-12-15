@@ -42,8 +42,9 @@ Information du produit :
 - Lorsque je scan automatiquement un produit, il reçoit la catégorie appropriée.
 
 **Tâches technique :**   
-Communication entre l'application et la base de données 
+- Communication entre l'application et la base de données 
+- 
    
 👷 **Maquette :**
 
-![Maquette](https://github.com/miguel-antoons/projet-integration/raw/master/maquette/ajout.png)
+![Maquette](https://raw.githubusercontent.com/miguel-antoons/projet-integration/master/maquette/09.png)
