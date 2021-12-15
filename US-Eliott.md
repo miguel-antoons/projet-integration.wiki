@@ -1,4 +1,4 @@
-## **US05 : Trier la liste des aliments**
+## **US14 : Trier la liste des aliments**
 
 :arrow_down_small: Kano : **Enthousiaste**
 
