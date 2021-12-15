@@ -51,4 +51,4 @@ Information du produit :
 - Sécurité de l'api avec des Tokens
    
 👷 **Maquette :**   
-<img src="https://github.com/miguel-antoons/projet-integration/wiki/img/04.png" width="300">
+<img src="https://github.com/miguel-antoons/projet-integration/wiki/img/10.png" width="300">
