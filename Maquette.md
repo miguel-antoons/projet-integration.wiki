@@ -40,7 +40,7 @@ Cette page affiche tous les aliments qui ont soit été introduits manuellement 
 
 ---
 
-![page_connection_SmartFridge](https://github.com/miguel-antoons/projet-integration/blob/develop/maquette/page_connecter_un_smartfridge.png)
+![page_connection_SmartFridge](https://github.com/miguel-antoons/projet-integration/wiki/img/02.png)
 
 ---
 
