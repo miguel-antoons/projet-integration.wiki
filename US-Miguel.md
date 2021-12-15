@@ -9,6 +9,9 @@ Le serveur web va ensuite rechercher (en utilisant l'API https://world.openfoodf
   
 * Nom
 * Quantité
+* Date de Péremption
+* La catégorie
+* L'emplacement du produit
 
 Enfin, l'utilisateur doit pouvoir entrer la date de péremption du produit scanné à l'aide de l'application.
 
