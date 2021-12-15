@@ -98,7 +98,7 @@
 
 * []()
 
-### **Installation**
+## **Installation**
 
 * [Manuel Backend](https://github.com/miguel-antoons/projet-integration/wiki/Manuel-Installation-Backend)
 * [Manuel Android](https://github.com/miguel-antoons/projet-integration/wiki/Manuel-Installation-Android)
@@ -113,7 +113,7 @@
 * [Merwane](https://github.com/miguel-antoons/projet-integration/wiki/R%C3%A9sum%C3%A9-Personnel-Merwane)
 * [Miguel](https://github.com/miguel-antoons/projet-integration/wiki/R%C3%A9sum%C3%A9-Personnel-Miguel)
 
-### Sprints
+## Sprints
 
 **Sprint 1 - Eliott Scrum Master - Mathis Product Owner**
 * [Sprint Planning](https://github.com/miguel-antoons/projet-integration/wiki/Sprint-Planning-1)
