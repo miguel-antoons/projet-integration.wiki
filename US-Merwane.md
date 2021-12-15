@@ -27,9 +27,9 @@ Enfin l'utilisateur doit voir dans l'application une zone où il verra la tempé
 
 ### ✅ Tâches Techniques
 
-* Connecter le capteur au Raspberry.
+* Connecter le capteur d'humidité et température au Raspberry.
 * Configurer le Raspberry pour utiliser le capteur.
-* Connecter le Raspberry à une base de données
+* Connecter le Raspberry à une base de données.
 
 ### 👷 Maquette
 
@@ -37,8 +37,8 @@ Enfin l'utilisateur doit voir dans l'application une zone où il verra la tempé
 
 👩🏽 Vérificateur : 
 
-Nom : X
-Groupe : X
+Nom : Cécile Bonnet
+Groupe : Cajacci Caméra IA 
 
 
 
