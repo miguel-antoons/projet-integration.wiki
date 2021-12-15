@@ -30,17 +30,15 @@ Cette page affiche tous les aliments qui ont soit été introduits manuellement 
 >   - `Noir` : Votre produit est périmé !
 
 
-![page_liste_produits](https://github.com/miguel-antoons/projet-integration/wiki/img/09.png)
-![page_légende](https://github.com/miguel-antoons/projet-integration/wiki/img/11.png)
+<img src="https://github.com/miguel-antoons/projet-integration/wiki/img/09.png" width="300">
+<img src="https://github.com/miguel-antoons/projet-integration/wiki/img/11.png" width="300">
 
 ---
-
-![page_détails_produit_01](https://github.com/miguel-antoons/projet-integration/wiki/img/12.png)
-![page_détails_produit_02](https://github.com/miguel-antoons/projet-integration/wiki/img/13.png)
+<img src="https://github.com/miguel-antoons/projet-integration/wiki/img/12.png" width="300">
+<img src="https://github.com/miguel-antoons/projet-integration/wiki/img/13.png" width="300">
 
 ---
-
-![page_connection_SmartFridge](https://github.com/miguel-antoons/projet-integration/wiki/img/02.png)
+<img src="https://github.com/miguel-antoons/projet-integration/wiki/img/02.png" width="300">
 
 ---
 
@@ -54,21 +52,20 @@ La première page permet à l'utilisateur d'encoder un aliment / produit manuell
 > - Catégorie  
 >   - Liste déroulante 
 
-![page_ajout_produit](https://github.com/miguel-antoons/projet-integration/wiki/img/10.png)
-![page_paramètres](https://github.com/miguel-antoons/projet-integration/wiki/img/14.png)
-
+<img src="https://github.com/miguel-antoons/projet-integration/wiki/img/10.png" width="300">
+<img src="https://github.com/miguel-antoons/projet-integration/wiki/img/14.png" width="300">
 
 ---
 
 
 
-Cette page permet à un utilisateur de l'application de pouvoir se créer un compte, pour pouvoir s'inscrire l'utilisateur devra nous fournir 3 informations .
+Cette page permet à un utilisateur de l'application de pouvoir se créer un compte, pour pouvoir s'inscrire l'utilisateur devra nous fournir 3 informations.
 
 > - **Pseudo** : Un pseudony unique pour un utilisateur
 > - **Mot de passe** : Un mot de passe fort , avec une confirmation de mot de passe.
 > - **L'addresse émail** : l'adresse émail unique de 'utilisateurs
 
-![Inscription compte](https://github.com/miguel-antoons/projet-integration/wiki/img/03.png)
+<img src="https://github.com/miguel-antoons/projet-integration/wiki/img/03.png" width="300">
 
 
 ---
@@ -79,7 +76,7 @@ Cette page est la page de connexion, elle permet à l'utilisateur d'accéder ces
 > - **Adresse Email** : L'utilisateur devra y insérer son adresse email pour se connecter.
 > - **Mot de passe** : L'utilisateur devra y insérer son mot de passe pour se connecter.
 
-![Page de connexion](https://github.com/miguel-antoons/projet-integration/wiki/img/02.png)
+<img src="https://github.com/miguel-antoons/projet-integration/wiki/img/02.png" width="300">
 
 
 ---
@@ -92,9 +89,9 @@ Voici les pages permettant à l'utilisateur de l'application SmartFridge de pouv
 > 2. Saissisez le code : L'utilisateur devra y insérer le code par mail pour pouvoir accéder à la page de changement de mot de passe.
 > 3. Mettre a jour le mot de passe : L'utilisateur devra y insérer ces nouveau mot de passe.
 
-![Oubli mot de passe](https://github.com/miguel-antoons/projet-integration/wiki/img/04.png)
-![Code vérification](https://github.com/miguel-antoons/projet-integration/wiki/img/05.png)
-![Page update password](https://github.com/miguel-antoons/projet-integration/wiki/img/06.png)
+<img src="https://github.com/miguel-antoons/projet-integration/wiki/img/04.png" width="300">
+<img src="https://github.com/miguel-antoons/projet-integration/wiki/img/05.png" width="300">
+<img src="https://github.com/miguel-antoons/projet-integration/wiki/img/06.png" width="300">
 
 
 
