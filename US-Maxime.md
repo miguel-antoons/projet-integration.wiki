@@ -48,3 +48,4 @@ Information du produit :
 👷 **Maquette :**
 
 ![Maquette](https://raw.githubusercontent.com/miguel-antoons/projet-integration/master/maquette/09.png =250x)
+<img src="https://raw.githubusercontent.com/miguel-antoons/projet-integration/master/maquette/09.png" width="200">
