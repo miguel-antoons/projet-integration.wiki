@@ -27,7 +27,7 @@ Il faut également que l'utilisateur puisse désactiver les notifications pour l
 * Je peux recevoir une notification sur mon téléphone (écran verrouillé et écran d'accueil) lorsque je ne me suis plus connecté sur l'application depuis plus de deux jours.
 * Je ne recois pas de notifications si j'ai ouvert l'application il y a moins de deux jours.
 * Dans ma liste de produits, je peux voir les produits presque périmés (3 jours) à l'aide d'une bulle de couleur à droite de sa ligne. La boule a une couleur différente en fonction de l'état du produit.
-* Je la notification à 12:00.
+* Je reçois la notification à 12:00.
 
 🪖 Maquette
 ==============
