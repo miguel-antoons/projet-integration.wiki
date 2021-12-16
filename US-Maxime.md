@@ -16,7 +16,7 @@ Grâce au logiciel / site web Scrum Poker Online : _[https://www.scrumpoker-onli
 
 En tant qu'utilisateur, je veux pouvoir ajouter manuellement un aliment à la liste de mon application (en entrant le code barre) afin de l'enregistrer dans le système. Je veux également avoir la possibilité de le supprimer. 
 
-Lors de l'ajout du produit, plusieurs informations sur celui-ci seront également rajouté à la base de données. Si le produit ne possède pas de code barre, le client pourra rajouter manuellement les différentes informations  du produit (nom, quantité, catégorie, ingrédients, date de péremption...). Le nom et la catégorie sera obligatoire.
+Lors de l'ajout du produit, plusieurs informations sur celui-ci seront également rajouté à la base de données. Si le produit ne possède pas de code barre, le client pourra rajouter manuellement les différentes informations du produit (nom, quantité, catégorie, ingrédients, date de péremption...). Le nom et la catégorie sera obligatoire.
 
 Un bouton + se trouvera à côté du frigo où l'on veut enregistrer le produit.
 
@@ -25,6 +25,7 @@ Information du produit :
 - la catégorie  
 - La date de péremption (si le client l'a indiqué dans l'application)
 - les ingrédients (récupéré grâce au code barre et une api)
+- l'emplacement
  
 
 
