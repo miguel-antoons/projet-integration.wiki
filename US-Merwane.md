@@ -37,7 +37,7 @@ Enfin l'utilisateur doit voir dans l'application une zone où il verra la tempé
 
 👩🏽 Vérificateur : 
 
-Nom : Cécile Bonnet
+Nom : Cécile Bonnet <br>
 Groupe : Cajacci Caméra IA 
 
 
