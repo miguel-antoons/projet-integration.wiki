@@ -24,11 +24,10 @@ Il faut également que l'utilisateur puisse désactiver les notifications pour l
 ✅ Critères de validation :
 ===============
 
-* Je peux recevoir une notification sur mon téléphone (écran verrouillé et écran d'accueil) lorsque j'ai un produit dans ma liste qui approche de sa date de péremption (3 jours) respectant le format suivant : "Le produit X approche de sa date de péremption, pensez à le manger !"
-* Je peux recevoir une notification sur mon téléphone (écran verrouillé et écran d'accueil) lorsque j'ai un produit dans ma liste qui périme le jour même respectant le format suivant : "Le produit X doit être mangé aujourd'hui !".
-* Je peux désactiver les notifs pour un produit et les réactiver si nécessaire.
+* Je peux recevoir une notification sur mon téléphone (écran verrouillé et écran d'accueil) lorsque je ne me suis plus connecté sur l'application depuis plus de deux jours.
+* Je ne recois pas de notifications si j'ai ouvert l'application il y a moins de deux jours.
 * Dans ma liste de produits, je peux voir les produits presque périmés (3 jours) à l'aide d'une bulle de couleur à droite de sa ligne. La boule a une couleur différente en fonction de l'état du produit.
-* Je reçois mes notifs chaque jour à midi sauf si il est 12:00 passé et que je rajoute un produit qui périme le jour même, dans ce cas-ci, je recois la notif dès que je scan l'article / ajoute l'article.
+* Je la notification à 12:00.
 
 🪖 Maquette
 ==============
