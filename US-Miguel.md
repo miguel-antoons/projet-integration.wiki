@@ -17,7 +17,7 @@ Enfin, l'utilisateur doit pouvoir entrer la date de péremption du produit scann
 
 ## 📌 Pré-requis
 
-* La squelette de l'application est créée et fonctionelle,
+* La squelette de l'application est créée et fonctionelle : la liste de produit doit être construite et peut faire des appels d'api à la base de données,
 * Le lecteur de code-barre est prêt pour l'installation,
 * Un serveur web de développement doit être disponible,
 * Une version de développement de la base de données est disponible,
@@ -29,6 +29,7 @@ Enfin, l'utilisateur doit pouvoir entrer la date de péremption du produit scann
 * Lorsque un prduit a été scanné par le Raspberry le nom, les ingrédients et la valeur nutritionelle est ajouté à la lsite des produits dans l'application, 
 * Lorsque un produit est ajouté à la liste de produits dans l'application, les champs nom, quantité et date de péremption restent modifiables,
 * Lorsque un produit n'est pas ajouté dans la liste, l'application notifie l'utilisateur de cert événement,
+* Lorsque une erreur se produit avec le code barre (code barre ilisible, produit scanné n'est pas retrouvé, ...) le raspberry n'envoi rien au serveur web et rien ne se passe au niveau de l'application.
 
 ## 👷 Maquette
 
