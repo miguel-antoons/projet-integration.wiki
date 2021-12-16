@@ -14,12 +14,10 @@ Enfin l'utilisateur doit voir dans l'application une zone où il verra la tempé
 
 * Le Raspberry est installé et fonctionnel.
 * le capteur d'humidité et de température doit être connectée au Raspberry et faire son travail.
-* les données doivent être envoyées du Raspberry vers une base de données
-* Une base de données doit être préparée pour réceptionner les données
-
-* Le squelette de l'application est créée et fonctionnelle pour recevoir les informations
-* L'application dois être connectée à la base de données 
-* Une page de l'application pour visionner La température et taux humidité
+* les données doivent être envoyées du Raspberry vers le VPS.
+* Une base de données doit être préparée pour réceptionner les données.
+* La page Lieux de stockage doit être faite pour réceptionner les données de températures et humiditées
+* L'application dois être connectée au VPS. 
 
 ### 🔍 Critères de validation
 
@@ -29,7 +27,7 @@ Enfin l'utilisateur doit voir dans l'application une zone où il verra la tempé
 
 * Connecter le capteur d'humidité et température au Raspberry.
 * Configurer le Raspberry pour utiliser le capteur.
-* Connecter le Raspberry à une base de données.
+* Connecter le Raspberry au VPS.
 
 ### 👷 Maquette
 
