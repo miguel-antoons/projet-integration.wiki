@@ -2,7 +2,33 @@
 
 ## US08 : État du lieu de conservation des aliments
 
+🕤 Story Points :
+
+    Sprint 1 : /
+    Sprint 5 : 8
+
+### 📌 Pré-requis
+
+* La page Lieux de stockage doit être faite pour réceptionner les données de températures et humidités.
+* L'application dois être connectée au VPS. 
+* Le Raspberry est installé et fonctionnel.
+* le capteur d'humidité et de température doit être connectée au Raspberry et faire son travail.
+* les données doivent être envoyées du Raspberry vers le VPS.
+* Une base de données doit être préparée pour réceptionner les données.
+   
+        
+--- 
+
+
 _**US** : En tant qu'utilisateur , j'aimerais pouvoir dans mon application avoir une zone me permettant la visualisation de la température et le taux d'humidité du lieu où sont conservé mes aliments._
+
+---
+
+### 📋 Utilisateurs :
+
+L'utilisateur est considéré comme toute personne qui possède un capteur de température et humidité sur son rasberry.
+
+---
 
 ### 📋 Description Technique
 
@@ -10,24 +36,22 @@ Pour ce faire , il faut que mon Raspberry soit dans le même lieu (frigo, armoir
 
 Enfin l'utilisateur doit voir dans l'application une zone où il verra la température et l'hygrométrie 
 
-### 📌 Pré-requis
-
-* Le Raspberry est installé et fonctionnel.
-* le capteur d'humidité et de température doit être connectée au Raspberry et faire son travail.
-* les données doivent être envoyées du Raspberry vers le VPS.
-* Une base de données doit être préparée pour réceptionner les données.
-* La page Lieux de stockage doit être faite pour réceptionner les données de températures et humiditées
-* L'application dois être connectée au VPS. 
+---
 
 ### 🔍 Critères de validation
 
-* Je peux capter la température et humidité à l'aide du Raspberry et ceux-ci apparaissent sur l'application.
+* Le rasberry doit capter les données datées automatiquement lorsqu'il y à un grand changement de températures ou d'humidité.
+* Le rasberry doit envoyer les données avec l'ID du rasberrry pour les liées à  l'utilisateur.
+* L'application SmartFridge doit pouvoir récupérer les données de températures et d'humidités pour l'utilisateur qui utilise le rasberry.
+* Je peux voir les données de températures et d'humidités datées dans la page Lieu de conservation de l'application SmartFridge.
+
 
 ### ✅ Tâches Techniques
 
 * Connecter le capteur d'humidité et température au Raspberry.
 * Configurer le Raspberry pour utiliser le capteur.
 * Connecter le Raspberry au VPS.
+
 
 ### 👷 Maquette
 
