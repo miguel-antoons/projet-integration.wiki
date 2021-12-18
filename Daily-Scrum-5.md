@@ -80,7 +80,7 @@ Tout le monde est présent
   
 **Après :**   récup data capteur suite et transfère vers la bdd
 
-# Sprint 6 : Daily Scrum  
+# Sprint 5 : Daily Scrum  
 
 ## Jeudi 09-12-2021, 9h40- Scrum Master : Eliott Lepage  
 
