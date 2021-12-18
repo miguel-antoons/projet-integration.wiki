@@ -2,6 +2,10 @@
 
 Pour le moment nous utilisons chacun une base de données locale. Avec deux collections, une "Users" et une "Aliments".
 
+
+## Schéma de la base de données SmartFridge:
+![schéma db](https://media.discordapp.net/attachments/692057429143453706/921890963083898990/unknown.png)
+
 ### "Aliments" exemple :  
 ```
 {  
@@ -37,9 +41,7 @@ Pour le moment nous utilisons chacun une base de données locale. Avec deux coll
    "password":"Miki1234"
 }
 
----
-## Schéma de la base de données SmartFridge:
-![Schéma mongodb](https://media.discordapp.net/attachments/888370003504689152/921465480131252255/unknown.png?width=949&height=676)
+
 ```
 ## Implémentation de la base de données en local :  
 1) télécharger Mondodb et Mongodb Compass [Download](https://www.mongodb.com/try/download/community)
