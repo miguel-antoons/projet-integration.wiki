@@ -27,9 +27,9 @@ Pour notre projet, nous utiliserons des API pour assurer l'échange de données 
 
 <tr>
 <td>/api/food</td>
-<td>POST, GET</td>
+<td>POST, GET/td>
 <td>JSON</td>
-<td>Enregistrer, ajouter des produits dans le programme pour un frigo spécifique</td>
+<td>POST pour ajouter des produits dans le programme pour un emplacement spécifique. GET pour mettre sa liste à jour.</td>
 </tr>
 
 <tr>
