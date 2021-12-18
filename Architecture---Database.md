@@ -36,6 +36,10 @@ Pour le moment nous utilisons chacun une base de données locale. Avec deux coll
    "pseudo":"Miki",
    "password":"Miki1234"
 }
+
+---
+## Schéma de la base de données SmartFridge:
+![Schéma mongodb](https://media.discordapp.net/attachments/888370003504689152/921465480131252255/unknown.png?width=949&height=676)
 ```
 ## Implémentation de la base de données en local :  
 1) télécharger Mondodb et Mongodb Compass [Download](https://www.mongodb.com/try/download/community)
