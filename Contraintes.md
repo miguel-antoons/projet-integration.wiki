@@ -1,7 +1,5 @@
 # Contraintes
 
-### Nécessite un smartphone
-
 ### Nécessite un Android, n'est pas disponible sur IOS
 
 ### Partie spécifique : scan d'un produit afin d'en obtenir la liste des ingrédients.
@@ -14,6 +12,11 @@
 ### Négligence des enfants
 - Les enfants n'auront peut-être pas toujours le réflexe de scanner le produit lorsqu'il sorte celui-ci du frigo.
 
-### Contraintes serveur ? Si serveur down ? Backup ? 
+### Ingrédients et date de péremption
+- La date de péremption des aliments doit être rentrée à la main. Les ingrédients sont affichés dans l'application uniquement si la personne à scanner le produit, il ne peut pas rentrer les ingrédients manuellement.
+
+
+### Contraintes serveur 
+- Nous n'avons qu'un serveur dédié à l'API et la base de données, si le serveur crash, aucun backup ou redirection des clients n'est prévu.
 
 ### ...
