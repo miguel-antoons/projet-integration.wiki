@@ -20,7 +20,9 @@ Pour conclure, nous avons dû consacrer beaucoup de temps à l'apprentissage de 
 
 Nous tenons à mettre en avant la **rigueur** apportée au framework SCRUM lors de ce projet. Comme montré ci-dessus, nous avons respecté les différentes étapes de SCRUM : sprint backlog, sprint planning, daily scrum, sprint retrospective, sprint review, ... Nous avons respecté à la lettre ces différents événements et nous avons pris des notes lorsque cela était nécessaire.
 
-### Connection de bout en bout (application, base de données, Raspberry)
+### Connexion de bout en bout (application, base de données, Raspberry)
 
+Toutes les connexions ont été pensées et mise en place par les membres de l'équipe SmartFridge , mettre nos savoirs en commun de 3 années à l'Ephec et en externe pour mettre en place l'architecture SmartFridge.
 
+Nous avons fonctionné par itération pour l'ensemble des éléments qui constituent nos connexions de l'application au Raspberry. 
 
