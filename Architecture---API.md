@@ -102,6 +102,13 @@ Pour notre projet, nous utiliserons des API pour assurer l'échange de données 
 <td>Récupérer la lumière, l'humidité et la température du frigo</td>
 </tr>
 
+<tr>
+<td>/api/environnement/temhumlight</td>
+<td>PUT</td>
+<td>JSON</td>
+<td>Ajoute la lumière, l'humidité et la température récupérer grâce au Raspberry</td>
+</tr>
+
 
 </body>
 </table>
