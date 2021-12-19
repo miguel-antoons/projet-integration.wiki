@@ -84,7 +84,7 @@
 
 ## **RSE**
 
-* [Gestion déchets + santé](https://github.com/miguel-antoons/projet-integration/wiki/RSE)
+* [Gestion des déchets + santé](https://github.com/miguel-antoons/projet-integration/wiki/RSE)
 * [ODD](https://github.com/miguel-antoons/projet-integration/wiki/ODD)
 * [Green IT](https://github.com/miguel-antoons/projet-integration/wiki/Green-IT)
 * [Business model](https://github.com/miguel-antoons/projet-integration/wiki/business-model)
