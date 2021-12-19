@@ -1,4 +1,4 @@
-# ODD 3 : Bonne santé et bien être      
+# ODD 3 : Bonne santé et bien-être      
 Selon le site officiel celle-ci est décrite comme suit,       
 
 « Permettre à tous de vivre en bonne santé et promouvoir le bien-être de tous à tout âge sont des conditions essentielles au développement durable._
