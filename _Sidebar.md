@@ -84,11 +84,11 @@
 
 ## **RSE**
 
-* [Points généraux](https://github.com/miguel-antoons/projet-integration/wiki/RSE)
+* [Gestion déchets + santé](https://github.com/miguel-antoons/projet-integration/wiki/RSE)
 * [ODD](https://github.com/miguel-antoons/projet-integration/wiki/ODD)
 * [Green IT](https://github.com/miguel-antoons/projet-integration/wiki/Green-IT)
 * [Business model](https://github.com/miguel-antoons/projet-integration/wiki/business-model)
-* [Accessibilité](https://github.com/miguel-antoons/projet-integration/wiki/Accessibilit%C3%A9)
+* [Accessibilité + infrastructure](https://github.com/miguel-antoons/projet-integration/wiki/Accessibilit%C3%A9)
 
 
 ## **À mettre en avant**
