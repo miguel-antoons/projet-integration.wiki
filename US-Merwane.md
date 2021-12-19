@@ -60,15 +60,15 @@ Enfin l'utilisateur doit voir dans l'application une zone où il verra la tempé
 
 ### Taches effectuer par membres
 
-Alexis : 
+**Lapraille Alexis :**
 
 * Un script qui récupère les données des capteurs.
 
-Maxime : 
+**Danlee Maxime :**
 
 * Liaison entre la page Smartfridge état des lieux et les données du rasberry sur le vps
 
-Merwane : 
+**Ben-Tahri Merwane :**
 
 * Envoie des données lors de changements de températures et humidités vers le VPS.
 
