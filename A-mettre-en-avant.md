@@ -15,5 +15,12 @@ Kotlin fût un nouveau langage à apprendre pour chacun des membres du groupe. C
 Le frontend fonctionne principalement avec des fichiers **.xml** qui sont eux mêmes instanciés via des fragments, class, views, ... Plus d'informations concernant les spécificités de Kotlin via ce [lien](https://medium.com/@jrm.guimberteau/pr%C3%A9sentation-de-kotlin-78bbdb712e15).  
 Pour conclure, nous avons dû consacrer beaucoup de temps à l'apprentissage de ce nouveau langage afin d'avancer dans le projet et enfin arriver à un résultat concluant. 
 
+### Le respect du framework SCRUM
+<img src="https://github.com/miguel-antoons/projet-integration/blob/master/SCRUM_smartfrige.png" width="900">  
+
+Nous tenons à mettre en avant la rigueur apportée au framework SCRUM lors de ce projet. Comme montré ci-dessus, nous avons respecté les différentes étapes de SCRUM : sprint backlog, sprint planning, daily scrum, sprint retrospective, sprint review, ... 
+
+### 
+
 
 
