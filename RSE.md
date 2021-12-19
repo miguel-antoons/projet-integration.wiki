@@ -15,6 +15,8 @@ L'application SmartFridge surveille la date de péremption des produits dans le(
 
 Les images ci-dessus représentent les fonctionnalités que l'on a développées sur l'application concernant la gestion des déchets. On peut voir sur l'image de droite tous les aliments entreposés dans un espace de stockage (armoire, frigo, ...). De plus, une gommette de couleur est associée à chaque produit en fonction de sa date de péremption.
 
+---
+
 ## Santé
 
 > **Généralité**
@@ -30,6 +32,8 @@ C'est pourquoi, l'application SmartFridge représente la quantité exacte des co
 
 Pour conclure, grâce à l'application SmartFridge, le consommateur a accès facilement aux informations importantes d'un produit et lui **permet de faire davantage attention aux aliments qu'il consomme**.
 
+---
+
 ## Accessibilité
 
 > **Qu'est ce que l'accessibilité numérique**
@@ -40,22 +44,8 @@ Pour aider les personnes handicapées, il existe plusieurs types d'outils techno
 
 > **Application**
 
-
+---
 
 ## Infrastructure 
 - Innovation 
-
-## OOD
-
-- ODD12 : 
-- ODD3 : nutriscore
-- ODD13 : 
-
-## Green IT
-
-pas beaucoup image , peut échange de données , 
-
-ANDROID : 
-pas distraction , pas animation , apps sttaiques , image et bouton légendér , bon contraste , pas délai expiration formulaire , content description pour image et icone , des textes néccésaire
-ajouter des textes description et 
 
