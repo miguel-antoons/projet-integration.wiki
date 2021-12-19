@@ -35,6 +35,13 @@ Nous nous sommes aussi basée sur Echelle de Lansink pour savoir quels déchets 
 - données enregistrer son strictement néccesaires , utilisaterus peut supprimer ses données
 - 1 serveur pour 3 services , avec le strics minimums au fonctionnement de l'apps
 échelle lansink
+
+```
+pas beaucoup image , peut échange de données , 
+
+ANDROID : 
+pas distraction , pas animation , apps sttaiques , image et bouton légendér , bon contraste , pas délai expiration formulaire , content description pour image et icone , des textes néccésaire
+ajouter des textes description et ```
    
 
 
