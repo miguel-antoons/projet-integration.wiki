@@ -18,7 +18,7 @@ Pour conclure, nous avons dû consacrer beaucoup de temps à l'apprentissage de 
 ### Le respect du framework SCRUM
 <img src="https://github.com/miguel-antoons/projet-integration/blob/master/SCRUM_smartfrige.png" width="900">  
 
-Nous tenons à mettre en avant la rigueur apportée au framework SCRUM lors de ce projet. Comme montré ci-dessus, nous avons respecté les différentes étapes de SCRUM : sprint backlog, sprint planning, daily scrum, sprint retrospective, sprint review, ... 
+Nous tenons à mettre en avant la **rigueur** apportée au framework SCRUM lors de ce projet. Comme montré ci-dessus, nous avons respecté les différentes étapes de SCRUM : sprint backlog, sprint planning, daily scrum, sprint retrospective, sprint review, ... 
 
 ### 
 
