@@ -32,6 +32,3 @@ C'est pourquoi, l'application SmartFridge représente la quantité exacte des co
 
 Pour conclure, grâce à l'application SmartFridge, le consommateur a accès facilement aux informations importantes d'un produit et lui **permet de faire davantage attention aux aliments qu'il consomme**.
 
-## Infrastructure 
-- Innovation 
-
