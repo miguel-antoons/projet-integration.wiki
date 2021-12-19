@@ -1,11 +1,11 @@
-### Aspects du projet à  mettre en valeur
+## Aspects du projet à  mettre en valeur
 
 
-#### Utilisation d'un Raspberry
+### Utilisation d'un Raspberry
 
 Durant notre projet nous avons décidé d'utiliser une raspberry qui permet de travailler en coalition avec notre application. Une application connectée et à un raspberry pour automatiser certaines tâches.
 
-#### Création d'une application mobile avec le langage Kotlin:
+### Création d'une application mobile avec le langage Kotlin:
 
 **Kotlin** est un langage de programmation orienté objet, qui a été développé et mis au point par l’entreprise _JetBrains_ (éditeur de l'IDE IntelliJ) en 2016. Kotlin s’inspire fortement de **Java** : ces deux langages de programmation ne sont certes pas compatibles, mais Kotlin peut être transformé en bytecode lisible par une machine virtuelle Java (JVM), il est donc 100 % interopérable. Il est fortement utilisé pour du développement mobile, c'est l'usage que nous en avons fait dans le cadre de ce projet.
 
