@@ -1,4 +1,4 @@
-## Accessibilité
+### Accessibilité
 
 > **Qu'est ce que l'accessibilité numérique ?**
 
@@ -10,6 +10,8 @@ Pour aider les personnes handicapées, il existe plusieurs types d'outils techno
 
 **...**
 
-## Infrastructure 
+---
+
+### Infrastructure 
 
 > **Innovation**
