@@ -1,6 +1,6 @@
 # US Personnelle de Merwane
 
-## US08 : État du lieu de conservation des aliments
+## US12 : État du lieu de conservation des aliments
 
 🕤 Story Points :
 
