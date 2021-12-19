@@ -11,7 +11,7 @@ SmartFridge est un projet qui consiste à veiller sur ses aliments dans son frig
 
 # Créateurs 
 
-* Eliott Lepage
+* [Eliott Lepage](https://github.com/Eliott-Lepage)
 * Mathis Dory
 * Merwane Ben-Tahri
 * Miguel Antoons
