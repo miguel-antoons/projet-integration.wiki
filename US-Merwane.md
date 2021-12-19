@@ -12,8 +12,9 @@
 * La page Lieux de stockage doit être faite pour réceptionner les données de températures et humidités.
 * L'application dois être connectée au VPS. 
 * Le Raspberry est installé et fonctionnel.
-* le capteur d'humidité et de température doit être connectée au Raspberry et faire son travail.
-* les données doivent être envoyées du Raspberry vers le VPS.
+* Le capteur d'humidité et de température doit être connectée au Raspberry.
+* Les capteurs doivent fonctionner automatiquement.
+* Les données doivent être envoyées du Raspberry vers le VPS.
 * Une base de données doit être préparée pour réceptionner les données.
    
         
@@ -56,6 +57,20 @@ Enfin l'utilisateur doit voir dans l'application une zone où il verra la tempé
 ### 👷 Maquette
 
 ![Etat du Lieu de conservation d'aliments](https://raw.githubusercontent.com/miguel-antoons/projet-integration/master/maquette/07.png)
+
+### Taches effectuer par membres
+
+Alexis : 
+
+* Un script qui récupère les données des capteurs.
+
+Maxime : 
+
+* Liaison entre la page Smartfridge état des lieux et les données du rasberry sur le vps
+
+Merwane : 
+
+* Envoie des données lors de changements de températures et humidités vers le VPS.
 
 👩🏽 Vérificateur : 
 
