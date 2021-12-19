@@ -137,3 +137,7 @@
 * Python, consulté le 14 octobre 2021, à l'adresse https://docs.python.org/3/library/unittest.html
 * Anthony Shaw sur RealPython, consulté le 14 novembre 2021, à l'adresse https://realpython.com/python-testing/
 * Aditya Sharma sur Datacamp, consulté le 20 novembre 2021, à l'adressee https://www.datacamp.com/community/tutorials/unit-testing-python
+
+### A mettre en avant 
+* Présentation de Kotlin, consulté le 19 décembre 2021, à l'adresse https://medium.com/@jrm.guimberteau/pr%C3%A9sentation-de-kotlin-78bbdb712e15
+* Développement web vs développement Android : Que choisir ?, consulté le 19 décembre 2021, https://mobiskill.fr/blog/conseils-emploi-tech/developpement-web-vs-developpement-android-que-choisir/
