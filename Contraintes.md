@@ -14,9 +14,6 @@
 ### Négligence des enfants
 - Les enfants n'auront peut-être pas toujours le réflexe de scanner le produit lorsqu'il sorte celui-ci du frigo.
 
-### Si le client détient **deux** frigos ? 
-- Acheter deux boîtiers ? Faire des allers-retours vers son deuxième frigo ? 
-
 ### Contraintes serveur ? Si serveur down ? Backup ? 
 
 ### ...
