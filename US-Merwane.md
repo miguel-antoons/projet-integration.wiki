@@ -41,7 +41,7 @@ Enfin l'utilisateur doit voir dans l'application une zone où il verra la tempé
 
 ### 🔍 Critères de validation
 
-* Le rasberry doit capter les données datées automatiquement lorsqu'il y à un grand changement de températures ou d'humidité.
+* Le rasberry doit capter les données automatiquement lorsqu'il y à un grand changement de températures ou d'humidité.
 * Le rasberry doit envoyer les données avec l'ID du rasberrry pour les liées à  l'utilisateur.
 * L'application SmartFridge doit pouvoir récupérer les données de températures et d'humidités pour l'utilisateur qui utilise le rasberry.
 * Je peux voir les données de températures et d'humidités datées dans la page Lieu de conservation de l'application SmartFridge.
