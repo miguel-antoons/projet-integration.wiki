@@ -95,6 +95,12 @@ Pour notre projet, nous utiliserons des API pour assurer l'échange de données 
 <td>Enregistrer, récupérer les informations sur la luminosité d'un frigo spécifique</td>
 </tr>
 
+<tr>
+<td>/api/environnement</td>
+<td>GET</td>
+<td>JSON</td>
+<td>Récupérer la lumière, l'humidité et la température du frigo</td>
+</tr>
 
 
 </body>
