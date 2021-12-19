@@ -18,5 +18,3 @@
 
 ### Contraintes serveur 
 - Un seul serveur est prévu pour l'api, le serveur web et la base de données, si le serveur crash, aucun backup ou redirection des clients n'est prévu.
-
-### ...
