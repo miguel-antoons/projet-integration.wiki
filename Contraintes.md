@@ -2,7 +2,7 @@
 
 ### Nécessite un Android, n'est pas disponible sur IOS
 
-### Partie spécifique : scan d'un produit afin d'en obtenir la liste des ingrédients.
+### Langue de l'application
 - L'API nous permet uniquement d'afficher des articles rédigés en français. Par exemple, elle n'affiche pas les produits rédigés en néerlandais.
 
 ### Obligation de tout scanner lors du retour des courses
