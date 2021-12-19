@@ -1,14 +1,5 @@
 # Objectif liés à notre projet 
 
-## Green IT
-- Utilisation Raspberry ( moindre consommation )
-- Vérification du temps pendant lequel la lumière est allumée
-- la température du frigo 
-- pas beaucoup pas beaucoup image , peu échange de données , 
-- données enregistrer son strictement néccesaires , utilisaterus peut supprimer ses données
-- 1 serveur pour 3 services , avec le strics minimums au fonctionnement de l'apps
-échelle lansink
-
 ## Gestion des déchets
 
 > **Généralité**
