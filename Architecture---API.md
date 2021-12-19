@@ -109,6 +109,26 @@ Pour notre projet, nous utiliserons des API pour assurer l'échange de données 
 <td>Ajoute la lumière, l'humidité et la température récupérer grâce au Raspberry</td>
 </tr>
 
+<tr>
+<td>/api/locations</td>
+<td>GET, PUT</td>
+<td>JSON</td>
+<td>Permet d'ajouter ou modifier la location du Raspberry</td>
+</tr>
+
+<tr>
+<td>/api/raspberry</td>
+<td>POST, PUT, GET</td>
+<td>JSON</td>
+<td>Permet de lier un Raspberry à un utilisateur, de le modifier ou de récupérer les informations de celui-ci</td>
+</tr>
+
+<tr>
+<td>/api/raspberry/<raspberry_id></td>
+<td>DELETE</td>
+<td>JSON</td>
+<td>Permet de supprimer un Raspberry</td>
+</tr>
 
 </body>
 </table>
