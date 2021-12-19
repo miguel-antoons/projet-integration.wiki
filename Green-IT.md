@@ -25,6 +25,8 @@ Voici les différents aspects Green IT de SmartFridge :
 
 Nous nous sommes aussi basée sur Echelle de Lansink pour savoir quels déchets numériques notre application produite.
 
+---
+
 > **Brouillon / idées :**
 - Utilisation Raspberry ( moindre consommation )
 - Vérification du temps pendant lequel la lumière est allumée
