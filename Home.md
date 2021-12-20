@@ -3,7 +3,7 @@ Welcome to the projet-integration wiki!
 # Projet d'intégration : SmartFridge
 Projet d'intégration à l'Ephec
 
-SmartFridge est un projet qui consiste à veiller sur ses aliments dans son frigo et de vérifier l'état de son frigo. Ce projet devra remplir certaines fonctionelitées différentes telles que : 
+SmartFridge est un projet qui consiste à veiller sur ses aliments dans son frigo et de vérifier l'état de son frigo. Ce projet devra remplir certaines fonctionnalitées différentes telles que : 
 
 * Le scan des aliments
 * Analyse de la qualité de l'air/température du frigo
