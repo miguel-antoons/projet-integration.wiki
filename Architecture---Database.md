@@ -1,6 +1,6 @@
 # Database
 
-Pour le moment nous utilisons chacun une base de données locale. Avec deux collections, une "Users" et une "Aliments".
+Pour le moment nous utilisons chacun une base de données en local. Avec deux collections, une `Users` et une `Aliments`.
 
 
 ## Schéma de la base de données SmartFridge:
@@ -44,8 +44,8 @@ Pour le moment nous utilisons chacun une base de données locale. Avec deux coll
 
 ```
 ## Implémentation de la base de données en local :  
-1) télécharger Mondodb et Mongodb Compass [Download](https://www.mongodb.com/try/download/community)
-2) lancer MongoDB Compass et cliquer sur connect
+1) Télécharger Mondodb et Mongodb Compass [Download](https://www.mongodb.com/try/download/community)
+2) Lancer MongoDB Compass et cliquer sur connect
 3) Créer une nouvelle base de données "SmartFridge"
 4) Créer deux nouvelles collections Users et Aliments
 
