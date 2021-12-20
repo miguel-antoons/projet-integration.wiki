@@ -27,5 +27,5 @@ Prenons l'exemple d'une personne qui effectue des courses pour un montant total 
 - La date de péremption des aliments doit être rentrée à la main. Les ingrédients sont affichés dans l'application uniquement si la personne à scanner le produit. La possibilité d'introduire manuellement des ingrédients n'est pas possible.
 
 
-### Contraintes côté serveur 
+#### Contraintes côté serveur 
 - Un seul serveur est prévu pour l'API, le serveur web et la base de données, si le serveur `crash`, aucun `backup` ou redirection des clients n'est prévu.
