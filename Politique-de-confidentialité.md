@@ -72,5 +72,5 @@ Vous disposez de différents droits :
 ---
 
 #### Comment nous contacter ?
-Si vous avez des questions concernant l’utilisation de vos données personnelles visée par la présente politique, vous nous contacter par e-mail à l’adresse xxx@xxx.xx.
+Si vous avez des questions concernant l’utilisation de vos données personnelles visée par la présente politique, vous nous contacter par e-mail à l’adresse smart.fridge.teams@gmail.com.
 
