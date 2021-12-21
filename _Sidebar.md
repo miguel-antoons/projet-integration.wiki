@@ -1,4 +1,5 @@
 * [Home](https://github.com/miguel-antoons/projet-integration/wiki)
+* [Installation](https://github.com/miguel-antoons/projet-integration/installation)
 
 ## **Ressources**
 
