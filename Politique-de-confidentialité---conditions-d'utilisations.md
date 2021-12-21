@@ -50,7 +50,7 @@ Nous traitons vos données personnelles en vue de vous fournir les services que 
 ---
 
 #### Qui a accès à vos données et à qui sont-elles transférées ?
-Les uniques personnes ayant accès à vos données sont les développeurs qui lorsque qu'une maintenance ou une demande particulière d'un client doit être effectuée. Mais aucun intervenant externe au secteur de développement n'a accès aux données. Nous nous assurons qu'ils traitent vos données d'une manière sûre et respectueuse. De manière plus générale, nous ne vendons aucune de vos données personnelles à des tiers.
+Les uniques personnes ayant accès à vos données sont les développeurs qui, lorsque qu'une maintenance ou une demande particulière d'un client doit être effectuée, ont indirectement accès à vos données à caractère personnel. Mais aucun intervenant externe au secteur de développement n'a accès aux données. Nous nous assurons qu'ils traitent vos données d'une manière sûre et respectueuse. De manière plus générale, nous ne vendons aucune de vos données personnelles à des tiers.
 
 ---
 
