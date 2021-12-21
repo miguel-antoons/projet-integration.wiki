@@ -55,7 +55,7 @@ Les uniques personnes ayant accès à vos données sont les développeurs qui, l
 ---
 
 #### Combien de temps conservons-nous vos données ?
-Nous conservons vos données personnelles pour un temps indéterminé. Une chose importante à souligner est le fait que tout utilisateur est autorisé à supprimer son compte ainsi que les données qui le contiennent via un bouton "Supprimer mon compte" sur la page Paramètres de notre application SmartFridge.
+Nous conservons vos données personnelles pour une durée de 3 ans comme le stipule la loi. Une chose importante à souligner est le fait que tout utilisateur est autorisé à supprimer son compte ainsi que les données qui le contiennent via un bouton "Supprimer mon compte" sur la page Paramètres de notre application SmartFridge.
 
 ---
 
