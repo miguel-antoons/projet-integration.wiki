@@ -81,6 +81,7 @@
 * [Spécificités liées à notre projet](https://github.com/miguel-antoons/projet-integration/wiki/Sp%C3%A9cificit%C3%A9-%C3%A0-notre-projet)
 * [Implémentation technique](https://github.com/miguel-antoons/projet-integration/wiki/Impl%C3%A9mentations-techniques-RGPD)
 * [Registre des traitements](https://github.com/miguel-antoons/projet-integration/wiki/Registre-des-traitements)
+* [Politique de confidentialité](https://github.com/miguel-antoons/projet-integration/wiki/Politique-de-confidentialit%C3%A9---conditions-d'utilisations)
 
 ## **RSE**
 
