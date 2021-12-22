@@ -1,10 +1,11 @@
 ## **US14 : Trier la liste des aliments**
-
 :arrow_down_small: Kano : **Enthousiaste**
 
 🕤 **Story Points :**
 
 - Sprint 6 : **3**
+
+---
 
 📌 **Preconditions :**
 
@@ -16,13 +17,13 @@
 
 ---
 
-📋 **Utilisateurs :** 
+📋 **Utilisateur :** 
 
-L'utilisateur est considéré comme toute personne qui souhaite accéder à sa liste d'aliments.
+L'utilisateur est toute personne qui souhaite accéder à sa liste d'aliments.
 
 ---
 
-📋 **Détail :**
+📋 **Detail :**
 
 En tant qu'utilisateur, je veux pouvoir trier ma liste d'aliments par catégorie ( produits laitiers, viandes, fruits, légumes, ...), par ordre alphabétique ou par date de péremption.
 
@@ -79,6 +80,6 @@ En tant qu'utilisateur, je veux pouvoir trier ma liste d'aliments par catégorie
 
 ---
 
-✏️ **Maquette :**
+✏️ ** Maquette :**
 
 ![ajout](https://raw.githubusercontent.com/miguel-antoons/projet-integration/master/maquette/09.png)
