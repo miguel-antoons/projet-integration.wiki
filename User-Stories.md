@@ -1,66 +1,66 @@
-# User Stories
+## User Stories
 
-## US 01 : Menu d'Accueil
-
-
-## US 02: Ajouter et supprimer des aliments manuellement
+### US 01 : Menu d'Accueil
 
 
-## US 03: Menu de Navigation
+### US 02: Ajouter et supprimer des aliments manuellement
 
 
-## US 04: Sauvegarde de mes listes
+### US 03: Menu de Navigation
 
 
-## US 5.1 : Inscription du compte
+### US 04: Sauvegarde de mes listes
 
 
-## US 5.2 : Ajout QR code client
+### US 5.1 : Inscription du compte
 
 
-## US 06 : Connexion à mon compte
+### US 5.2 : Ajout QR code client
 
 
-## US 07 : Reset Password
+### US 06 : Connexion à mon compte
 
 
-## US 08: Jumelage entre le Raspberry et l'application
+### US 07 : Reset Password
 
 
-## US 09: Scan automatique des aliments
+### US 08: Jumelage entre le Raspberry et l'application
 
 
-## US 10: RGPD
+### US 09: Scan automatique des aliments
 
 
-## US 11 : Notifications
+### US 10: RGPD
 
 
-## US 12 : État du lieu de conservation des aliments
+### US 11 : Notifications
+
+
+### US 12 : État du lieu de conservation des aliments
 
 
 
-## US 13 : Page Connecter un SmartFridge
+### US 13 : Page Connecter un SmartFridge
 
 
-## US 14 : Trier la liste des aliments
+### US 14 : Trier la liste des aliments
 
 
-## US 15 : Barre de recherche
+### US 15 : Barre de recherche
 
 
-## US 16 : 
+### US 16 : 
 
 
-## US 17 : Scan téléphone
+### US 17 : Scan téléphone
 
 
-## US 18: Création d'une vidéo marketing
+### US 18: Création d'une vidéo marketing
 
 
-## US 19: Paramètres
+### US 19: Paramètres
 
 
-## US 20: PlayStore
+### US 20: PlayStore
 
 
