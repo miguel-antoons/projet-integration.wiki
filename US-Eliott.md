@@ -80,6 +80,6 @@ En tant qu'utilisateur, je veux pouvoir trier ma liste d'aliments par catégorie
 
 ---
 
-✏️ ** Maquette :**
+✏️ **Maquette :**
 
 ![ajout](https://raw.githubusercontent.com/miguel-antoons/projet-integration/master/maquette/09.png)
