@@ -47,4 +47,4 @@ Notre utilisateur pourra retrouver :
 
 ## Logo
 Nous avons opté pour une représentation d'un frigo connecté (intelligent) qui représente notre projet, le fait de pouvoir accéder n'importe ou aux éléments de notre frigo est représenté via une image de WiFi centrale.
-![SmartFridge Logo](https://cdn.discordapp.com/attachments/888370003504689152/891639599049351168/logo.png)
+<img src="https://cdn.discordapp.com/attachments/888370003504689152/891639599049351168/logo.png" width="350">
