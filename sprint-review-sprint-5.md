@@ -29,13 +29,16 @@ Nous avons implémenté la possibilité d'ajouter des aliments manuellement, c'e
 
 ### Modification et suppression d'aliments 
 
-La possibilité de modifier 
+La possibilité de modifier et supprimer les aliments ajouté manuellement 
 
-### Gérer les différents emplacement (frigo, armoire,...)
+### Gérer les différents emplacements (frigo, armoire,...)
 
+La fonctionnalité pour de créer des emplacements temporaire et y joindre des aliments. Bien sur tout les emplacements sont envoyés dans le backend pour permettre a l'utilisateur de se déconnecter sans perde toutes ses données.
 
+### Démo connecter un Raspberry et scanner un aliments
 
+Vidéo de présentation concrète qui reprend la marche à suivre pour scanner un aliment et l'ajouter à l'application
 
 ## Feedback du Client
 
-Le client étati généralement satisfait de l'avancement du sprint 4. Néanmoins, il a cité qu'il fallait réussir à finir un maximum de l'application malgré le peu de temps qui reste. Enfin, il a indiqué qu'il fallait bien veiller à bien finir une fonctionnalité, et de faire attention aux détails.  
+Le client est satisfait de l'avancement de l'application. Il n'avait pas de remarque particulière.
