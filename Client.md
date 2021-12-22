@@ -15,7 +15,7 @@ Une réunion est organisé avec le client lors de chaque sprint review. Plus pr�
 
 ## Notes prises durant les réunions pour connaître les envies et avis du client
 
-Voir la section **sprint revieuw** :
+Voir la section **sprint review** :
 
 - Sprint 1 : [lien vers review](https://github.com/miguel-antoons/projet-integration/wiki/Sprint-1---Sprint-Review)
 - Sprint 2 : [lien vers review](https://github.com/miguel-antoons/projet-integration/wiki/Sprint-2---Sprint-Review)
