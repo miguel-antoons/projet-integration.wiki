@@ -3,21 +3,25 @@
 ## E2E c'est quoi ?
 
 Les tests End to End (de bout en bout) sont une technique utilisée pour vérifier si une application (web, mobile…) se comporte comme prévu, du début à la fin.
-Ils consistent à vérifier que l’utilisateur final puisse achever les principaux scénarios d’utilisation de l’application.
+Ils consistent à vérifier que l’utilisateur final puisse achever les principaux scénarios d’utilisation de l’application. Cependant, dans le monde du mobile, on parle plus souvent de tests UI ( User Interface ) .
 
 ### Les limites
 
-* Il est important de noter que les tests E2E sont limités au DOM.
 * On ne teste que ce qui est accessible par l’utilisateur final.
 * Ces tests sont souvent fragiles et peu adaptable.
-* Ils prennent du temps à mettre en place.
-* Ils valident quelques scénarios mais ne remplacent pas l'utilisateur final. 
+* Ils prennent du temps à mettre en place et sont lourds à exécuter.
+* Ils valident quelques scénarios, mais ne remplacent pas l'utilisateur final. 
 
 ## Nos options
 
-### Ionic et Cypress
+### Firebase Test Lab
 
-![](https://cypress-io.ghost.io/blog/content/images/2020/06/Screen-Shot-2020-06-22-at-10.20.16-PM.png)
+![](https://i.ytimg.com/vi/4_ZEEX1x17k/maxresdefault.jpg)
+
+### Espresso
+
+![](https://i1.wp.com/peirr.com/wp-content/uploads/2016/06/espresso_test_recorder-e1465550966921.png?fit=700%2C342&ssl=1)
+
 
 ### Appium
 
@@ -33,6 +37,14 @@ C'est un Framework d'automatisation de test pour plusieurs types d'applications 
 * Mobile
 
 Il fonctionne sur émulateur et smartphone
+
+## Nos tests
+
+### Nous avons d'abord utilisé Espresso, mais ces tests sont lourds à exécuter et sont très capricieux, car il demande un long débogage après leur enregistrement. Nous le avons donc abandonné au profit de Firebase TestLab. Néanmoins, ils se trouvent toujours dans le dossier AndroidTest sous le nom de UITestsV2. Firebase TestLab record un fichier json que nous devons importer sur le site afin de lancer une simulation. Voici les résultats de nos derniers tests:
+
+![](https://00f74ba44bd7f0225d16eb5f2d2d98ca36ae20128b-apidata.googleusercontent.com/download/storage/v1/b/test-lab-2srcw859it26q-yphm7cs8hxz3s/o/web-build_2021-12-22T22:39:02.462Z_1zms%2Fblueline-28-en_US-portrait%2Fartifacts%2Foutput%2Fsitemap.png?jk=AFshE3XTbG-_6kLu6EYaKIC0P63R8VSsphJU17TUbF7svSc8IcBVskn7pBrF_PUquNnP8EBYEGUNDP99WYeDVRHw5Ae5Ex0dD8oDcNruGDauSD0oQ_5XaWK4Mypt6Ka0qFa8jc-jyIbtGwZYap6gLpGbs3fBxu_bV0bQ5OfOQaL4omhxux8ee0ttnyYT_YP5DHAPehHGFYAvJGPe8BThEMkM5urzSwq4JliIRfz-q9DEXhormRtAX_rPY59DanRoFf2_XECE_KhhKn9t179p8b7_o1Id2JAGyWWCMJY2W6h0kIovTSIuu45Yx62TQU2B_r6nOaQ0JRtq7NszmFOBg2XZEgQPYbY9SWHBKYBSxtiO9T9lC_upUkfPJcTmaP2jQn-wdV5DtDAJPVYKRtPyR9GtmuZO3Jso8P3VSiELqDbpFAVnLVdF3n5Ciy289LlD9GQuVyPWST4YSIiKGzCqj1b5s74Y1dNmCSC6gIM612b1kZDxpooAe-xcVoLNpm_O_3mrBBoK6OZvqJ5kpVRZYiRZVMgfarD866Y7j-ZVFq4oo-PHLCepuRG4AwLoOjqcJvNnKvUv_gWPWSw60aTVYX0U69vnDrffQD_xZnh01Jw4a6WwypOU2q7ei559tiBXptKn9R5vmvPYTQZbH0qXa7MbbtjJNggzYmRxdMksOUHJjhoQ_Bpv2kseK65ZeGo374VzW3N4MBs-ugRADHiheForIvP5qTcOMA5xhFCXzbrwcwmM_iML4y9dzI43LrqdEiuLPVxHpPN7ol0Z0NIWjWFb-Hx74yp1pOOA4YrG31l_nJBgnzHcwEK3MTXecUvHLm79na8oFlkpAgz2GNCwSXPtL0mBtT3ZTHjji6kZFsclZsW1Hy1aPfeZq7SOy8h1Kndr-7NlvwdZMV-zmeRj_LM8A5UN-rxMpo0surWO3swVbNtCRJwpskDzPu2JI0VT2Amu3si_EYsS65H7zX0tfZMD3NGn1ZVMS3KH71djGESwCESgiLh6cTRXRxiy7SmCrGeVn7OpY5Qg7DJkHKx2zAI79NvnYTTfEeoPHlSYbagRNoQsDrLwXsnd3EfQjVmGqCC7uovwaYHNihu_Uj6GFISStKd9&isca=1)
+
+![](https://storage.cloud.google.com/test-lab-2srcw859it26q-yphm7cs8hxz3s/web-build_2021-12-22T22%3A39%3A02.462Z_1zms%2Fblueline-28-en_US-portrait%2Fvideo.mp4?authuser=0)
 
 ----------------------------------------------------------------------------------------
 
