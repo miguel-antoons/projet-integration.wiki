@@ -1,4 +1,4 @@
-Sprint 5 Sprint Rétrospective
+Sprint 5 : Sprint Rétrospective   
 La rétrospective a eu lieu le lundi de 29/11/2021 à 15 h, tous les membres étaient présents.
 
 Dans ce Sprint Rétrospective toute l'équipe s'est réunie pour discuter de l'avancement du projet, chacun donne son avis de l'avancement du projet.
