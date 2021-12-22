@@ -19,7 +19,7 @@
 
 ## **Backlog**
 
-* [Types d'Utilisateurs](https://github.com/miguel-antoons/projet-integration/wiki/Personas)
+* [Types d'utilisateurs](https://github.com/miguel-antoons/projet-integration/wiki/Personas)
 * [User Stories](https://github.com/miguel-antoons/projet-integration/wiki/User-Stories)
 * [Technical Tasks](https://github.com/miguel-antoons/projet-integration/wiki/Technical-Tasks)
 
