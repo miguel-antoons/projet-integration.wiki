@@ -13,7 +13,7 @@ Ce projet est conçu pour les personnes ayant tendance à oublier des aliments d
 Une réunion est organisé avec le client lors de chaque sprint review. Plus précisément toutes les 2 semaines.
 
 
-## Notes prises durant les réunions pour connaître les envies et avis du client
+### Notes prises durant les réunions pour connaître les envies et avis du client
 
 Voir la section **sprint review** :
 
