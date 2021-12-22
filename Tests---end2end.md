@@ -38,7 +38,7 @@ Il fonctionne sur émulateur et smartphone
 
 ### Les sources  
 
-https://saucelabs.com/blog/can-selenium-be-used-for-mobile-testing
-https://www.guru99.com/introduction-to-selendroid.html
-https://www.youtube.com/watch?v=cZlm9J0C5GA
-https://www.cypress.io/how-it-works/
+- https://saucelabs.com/blog/can-selenium-be-used-for-mobile-testing
+- https://www.guru99.com/introduction-to-selendroid.html
+- https://www.youtube.com/watch?v=cZlm9J0C5GA
+- https://www.cypress.io/how-it-works/
