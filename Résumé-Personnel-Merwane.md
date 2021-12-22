@@ -8,7 +8,7 @@
 
 * Mettre en place une architecture de A-Z pensée par l'équipe smartfridge , nous avons défini une architecture réseau partant d'une application mobile liée à un raspberry jusqu'au serveur en ligne (VPS).
 * Comprendre qu'une application mobile est différente d'un site web, mais le fonctionnement derrière reste le même.
-* La découverte de nouvelles technologies comme le langage de programmation pour mobile **Kotline** ou un système de gestion de base de données orienté documents **MongoDB**.
+* La découverte de nouvelles technologies comme le langage de programmation pour mobile **Kotlin** ou un système de gestion de base de données orienté documents **MongoDB**.
 
 ## Ce que j'ai apprécié ou pas
 
