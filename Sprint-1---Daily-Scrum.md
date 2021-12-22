@@ -1,4 +1,4 @@
-## Sprint 1 - Daily Scrum
+## Sprint 1 - Daily Scrum - Responsable : Eliott Lepage (Scrum Master). 
 
 ## Daily Scrum 01
 > Ce Daily Scrum s’est déroulé ce lundi 30 septembre à 9h30. Celui-ci a duré 25 minutes. Les notes ont été prise par **Eliott Lepage** (Scrum Master).
