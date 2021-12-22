@@ -118,17 +118,18 @@ Pour notre projet, nous utiliserons des API pour assurer l'échange de données 
 
 <tr>
 <td>/api/raspberry</td>
-<td>POST, PUT, GET</td>
+<td>POST, PUT, GET, DELETE</td>
 <td>JSON</td>
-<td>Permet de lier un Raspberry à un utilisateur, de le modifier ou de récupérer les informations de celui-ci</td>
+<td>Permet de lier un Raspberry à un utilisateur, de le modifier, de récupérer ou de supprimer les informations de celui-ci</td>
 </tr>
 
 <tr>
-<td>/api/raspberry/<raspberry_id></td>
+<td>/api/account</td>
 <td>DELETE</td>
 <td>JSON</td>
-<td>Permet de supprimer un Raspberry</td>
+<td>Permet de supprimer toutes les informations d'un utilisateur </td>
 </tr>
+
 
 </body>
 </table>
