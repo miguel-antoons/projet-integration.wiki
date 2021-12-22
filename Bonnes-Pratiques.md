@@ -26,3 +26,10 @@
 * On met le trello à jour une fois qu'on a terminé une User Story/Tâche Technique.
 * Lorsqu'on ajoute une carte au trello, on s'assure que la carte à un titre, une description complète et les pièces jointes éventuels (maquette, shémas, liens vers une autre description).
 * On essaye de mettre à jour (via les commentaires sur une carte par exemple) l'avancement de la user story / tâche technique.
+
+## Utilisation du linter de PyCharm/Visual Studio Code et d'Android Studio
+Un `linter` est une pratique qui vise à améliorer la qualité du code et celui-ci est directement implémenté dans notre IDE Android Studio et PyCharm. Il permet de détecter des erreurs de syntaxes et ainsi proposer à l'utilisateur de corriger celles-ci. 
+
+## Pull request
+Les `Pull Request` permettent d'informer les autres des modifications que nous avons apportées à une branche. Une fois qu'une pull request est ouverte, on peut discuter et examiner les modifications potentielles avec les développeurs/collaborateurs et ajouter des commits de suivi avant que les modifications ne soient fusionnées dans la branche de base.
+Ceci permet donc d'avoir un oeil sur les modifications faites par chacun avant que celles-ci soient merge sur la branche develop. Pour conclure, la pull request évite de merge des bugs ou des erreurs de code.
