@@ -1,6 +1,6 @@
 ## Flask local : 
 
-## Mise en place du backend en local
+### Mise en place du backend en local
 
 Ceci sont les étapes à suivre afin de mettre en place le backend en local ainsi que de le mettre à jour.
 
