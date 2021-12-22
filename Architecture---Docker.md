@@ -3,6 +3,7 @@
 Pour la partie docker de notre VPS nous utilisons un réseau docker ainsi que 3 conteneurs docker: 
 * Un réseau docker en **172.20.0.0/24**
 * Un conteneur Nginx
+* Un conteneur Certbot
 * Un conteneur Flask
 * Un conteneur MongoDb
 
@@ -17,7 +18,7 @@ COMMANDE POUR UTILISER DOCKER-COMPOSE (être dans le même dossier que le docker
 * **sudo docker-compose down** -> Détruire l'ensemble des ressources d'une stack 
 
 
-## Docker-compose
+## [Docker Compose](https://github.com/miguel-antoons/projet-integration/blob/develop/docker-compose.yml)
 
 version: "3.7"
 
@@ -30,12 +31,27 @@ services:
     build: ./nginx <br>
     container_name: nginx <br>
     restart: always <br>
+    volumes: <br>
+          - ./nginx/logs/nginx.log:/etc/nginx/main_access.log:rw <br>
+          - ./certbot/conf:/etc/nginx/ssl:ro <br>
+          - ./certbot/data:/var/www/certbot:ro <br>
+
     ports: <br>
       - "80:80" <br>
       - "443:443" <br>
     networks: <br>
       default: <br>
         ipv4_address: 172.20.0.5 <br>
+> **Conteneur Certbot:**<br>
+ certbot: <br>
+    image: certbot/certbot:latest <br>
+    container_name: certbot <br>
+    entrypoint: "/bin/sh -c 'trap exit TERM; while :; do certbot renew; sleep 12h & wait $${!}; done;'" <br>
+    volumes: <br>
+        - ./certbot/conf:/etc/letsencrypt:rw <br>
+        - ./certbot/logs:/var/log/letsencrypt:rw <br>
+        - ./certbot/data:/var/www/certbot:rw <br>
+
 
 > **Serveur Flask configuration** <br>
 
@@ -103,6 +119,9 @@ networks:<br>
 > COPY nginx.conf /etc/nginx/conf.d/
 > COPY headers_secure.conf /etc/nginx/snippets/headers_secure.conf
 
+## [Fichier NGINX](https://github.com/miguel-antoons/projet-integration/tree/develop/nginx)
+
+
 ---
 
 ## Flask conteneur
@@ -152,6 +171,7 @@ Nous ne pouvons pas faire communiquer un  Nginx comme serveur Web HTTP et un fla
 > **run the command to start uWSGI**
 * CMD ["uwsgi", "app.ini"]
 
+## [Fichier FLASK](https://github.com/miguel-antoons/projet-integration/tree/develop/flask)
 ---
 
 ## MongoDB conteneur
@@ -170,3 +190,5 @@ Nous ne pouvons pas faire communiquer un  Nginx comme serveur Web HTTP et un fla
 * RUN apt install openssl -y
 
 * COPY mongod.conf /etc
+
+## [Fichier MongoDB](https://github.com/miguel-antoons/projet-integration/tree/develop/mongodb)
