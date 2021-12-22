@@ -1,9 +1,9 @@
 # Sprint Review 5
 
-**Responsable :** Alexis Lapraille 
-**Date & Heure :** 10/12/2021 16h30
-**Lieux :** En ligne, Discord  
-**Absents :** Tout le monde était présent  
+**Responsable :** Alexis Lapraille      
+**Date & Heure :** 10/12/2021 16h30          
+**Lieux :** En ligne, Discord          
+**Absents :** Tout le monde était présent         
 
 ## Éléments présentés
 
