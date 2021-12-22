@@ -8,18 +8,18 @@ Voici les différentes fonctionnalités dont sera composé notre projet :
  * Mesurer le temps pendant lequel la lumière est allumée (du coup temps d'utilisation du frigo).
 Le projet permettra à l’utilisateur de recevoir les informations des éléments de son frigo et l'état de son frigo lui-même partout où il va avec notre application. 
 L'utilisateur pourra avoir une liste d'information concernant ses aliments comme : 
-> * Le fabricant de l'aliment.
+> * La marque.
 > * Le nom de l'aliment.
 > * Le poids de l'aliment.
 > * La date limite de consommation.
 À l'aide d'une machine que nous configurons l'utilisateur aura aussi la possibilité de voir l'état de son frigo tel que :
-> * L'humidité contenue dans le frigo.
+> * L'humidité du frigo.
 > * La température du frigo.
-> * La lumière qui permettrait de mesurer son temps de fonctionnement pour savoir du coup temps d'utilisation du frigo.
+> * La lumière qui permettrait de mesurer son temps de fonctionnement pour savoir le temps d'utilisation du frigo.
 La machine sera reliée à l'application qui permettra de recevoir les informations en temps réel.
 ## Fonctionnement et Installation
 ### Partie Physique
-La pièce mère de notre projet est **un Raspberry pie **que nous utilisons comme scanner, capteur humidité et lumière et mesure de températures.
+La pièce mère de notre projet est **un Raspberry pie** que nous utilisons comme scanner, capteur d'humidité et de lumière et mesure de la température.
 
 ![Frigo intélligent](https://cdn.discordapp.com/attachments/888370003504689152/891692169017057381/shema_de_frigo.png)
 
