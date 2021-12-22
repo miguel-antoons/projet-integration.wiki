@@ -14,7 +14,7 @@ Le Sprint 3 (Mercredi 12/11/21) :
 
 * [Sprint 3](https://github.com/miguel-antoons/projet-integration/wiki/Sprint-3---Sprint-Review)
 
-Le Sprint 4 (Mercredi 10/12/21) : 
+Le Sprint 4 (Mercredi 01/12/21) : 
 
 * [Sprint 4](https://github.com/miguel-antoons/projet-integration/wiki/Sprint-4---Sprint-Review)
 
