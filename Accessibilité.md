@@ -8,7 +8,9 @@ Pour aider les personnes handicapées, il existe plusieurs types d'outils techno
 
 > **Application**
 
-**...**
+- Pour les personnes daltoniennes ou mal voyantes, nous avons changé le contraste de notre application. 
+- Pour les personnes aveugles ou mal voyantes, l'application est totalement compatible avec les programmes comme Talkback qui permettent de dire à voix hautes sur quel bouton se trouve l'utilisateur.
+- 
 
 ---
 
