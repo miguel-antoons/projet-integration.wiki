@@ -7,7 +7,7 @@ Le DevOps est un mouvement qui vise à concilier deux corps de métier : le dév
 
 Le développement de l'application se déroule en équipe .
 
-## Test automatiser : 
+## Tests automatisés : 
 
 Nous effectuons des tests automatiser à l'aide du Git Action , pour l'instant nous avons des tests unitaires et d'intégration qui sont testé à chaque push sur le github
 
