@@ -39,6 +39,6 @@ La fonctionnalité pour de créer des emplacements temporaire et y joindre des a
 
 Vidéo de présentation concrète qui reprend la marche à suivre pour scanner un aliment et l'ajouter à l'application
 
-## Feedback du Client
+## Feedback du client
 
 Le client est satisfait de l'avancement de l'application. Il n'avait pas de remarque particulière.
