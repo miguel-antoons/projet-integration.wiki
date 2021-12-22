@@ -68,7 +68,7 @@
 * [NginX](https://github.com/miguel-antoons/projet-integration/wiki/Serveur-Web)
 * [FLASK](https://github.com/miguel-antoons/projet-integration/wiki/Serveur-Backend)
 * [Serveur MongoDB](https://github.com/miguel-antoons/projet-integration/wiki/Serveur-MongoDb)
-* [API SECU](https://github.com/miguel-antoons/projet-integration/wiki/API-SECU)
+* [Sécurisation API](https://github.com/miguel-antoons/projet-integration/wiki/API-SECU)
 
 ## **DevOps**
 
