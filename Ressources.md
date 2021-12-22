@@ -105,6 +105,10 @@
 * SHEDBOY71 sur pibits, Consulté le 3 décembre 2021, à l'adresse http://www.pibits.net/code/raspberry-pi-and-tsl2591-light-to-digital-converter-python-example.php
 * piddlerintheroot sur Instructables, Consulté le 16 novembre 2021, à l'adresse https://www.instructables.com/Lux-Sensor-TSL2561-Raspberry-Pi/
 
+### WebHook
+
+* serveur webhook pour exécuter des commandes shell, Consulté le 20 décembre 2021 , à l'adresse https://github.com/adnanh/webhook
+
 
 ## Docker
 
