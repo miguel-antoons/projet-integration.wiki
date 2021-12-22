@@ -18,4 +18,9 @@ Nous tenons à mettre en avant la **rigueur** apportée au framework SCRUM lors 
 
 ### Pull request
 
+Les `Pull Request` permettent d'informer les autres des modifications que nous avons apportées à une branche. Une fois qu'une pull request est ouverte, on peut discuter et examiner les modifications potentielles avec les développeurs/collaborateurs et ajouter des commits de suivi avant que les modifications ne soient fusionnées dans la branche de base. Ceci permet donc d'avoir un oeil sur les modifications faites par chacun avant que celles-ci soient merge sur la branche develop.
+
+> **En pratique**
+Il ne s'agissait plus uniquement de faire un `git add .` , `git commit -m " "` et git push. Toute une procédure était de mise afin que la pull request puisse être créée et reviewer par les autres membres du groupe. 
+
 
