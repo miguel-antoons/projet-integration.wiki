@@ -16,7 +16,6 @@
 * [Description](https://github.com/miguel-antoons/projet-integration/wiki/Client)
 * [Utilisateurs Cibles](https://github.com/miguel-antoons/projet-integration/wiki/Utilisateurs-Cibles)
 * [Réunions](https://github.com/miguel-antoons/projet-integration/wiki/R%C3%A9unions-Client)
-* [Notes](https://github.com/miguel-antoons/projet-integration/wiki/Notes-R%C3%A9unions)
 
 ## **Backlog**
 
