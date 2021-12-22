@@ -1,4 +1,4 @@
-# La sécurisation de notre serveur en Ligne.
+# La sécurisation de notre serveur en ligne.
 
 Pour notre projet SmartFridge , nous utilisons un serveur en ligne : 
 
