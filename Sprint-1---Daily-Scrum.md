@@ -1,7 +1,7 @@
 ## Sprint 1 - Daily Scrum
 
-## 30/09/2021 - 9h30
-
+### Daily Scrum
+> Ce Daily Scrum s’est déroulé ce lundi 30 septembre à 9h30. Celui-ci a duré 25 minutes. Les notes ont été prise par **Eliott Lepage** (Scrum Master).
 
 Nous avons brièvement discuté lors de ce premier Daily Scrum de ce que chacun a déjà réalisé et ce qu’il compte réaliser.
 > Tout le monde était présent !
@@ -21,7 +21,9 @@ La semaine qui suit, Miguel va commencer/terminer l’US02 : ‘Ajouts et suppre
 
 Enfin, **Eliott** a qu’en a lui travaillé sur le wiki (US personnelle, User Stories, …), sur les maquettes et il s’est également renseigné sur Kotline ainsi que MongoDB. Il compte terminer les maquettes et commencer l’US01 : _‘Menu d’accueil’_.
 
-## 05/10/2021 - 16h10
+### Daily Scrum 02
+
+> Ce Daily Scrum s’est déroulé ce lundi 05 octobre à 16h10. Celui-ci a duré 15 minutes. Les notes ont été prise par **Eliott Lepage** (Scrum Master).
 
 Nous avons brièvement discuté de ce que chacun a déjà réalisé et ce qu’il compte réaliser.
 > Tout le monde était présent !
@@ -84,7 +86,9 @@ Ce que **Eliott** compte réaliser avant la fin de ce premier sprint :
 >- Terminer la _`US01 : Menu d'accueil`_.
 >- Terminer sa US personnelle. 
 
-## 07/10/2021 - 12h05
+### Daily Scrum 03
+
+> Ce Daily Scrum s’est déroulé ce lundi 07 octobre à 12h05. Celui-ci a duré 20 minutes. Les notes ont été prise par **Eliott Lepage** (Scrum Master).
 
 Nous avons brièvement discuté de ce que chacun a déjà réalisé et ce qu’il compte réaliser.
 > Tout le monde était présent !
