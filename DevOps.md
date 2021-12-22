@@ -1,6 +1,6 @@
-# DEVOPS SMARTFRIDGE
+# DEVOPS SmartFridge
 
-Le DevOps est un mouvement qui vise à concilier deux corps de métier : le développeur logiciel (dev) d'une part, l’administrateur de systèmes et d'architectures (ops) d'autre part. 
+Le DevOps est un mouvement qui vise à concilier deux corps de métier : le développeur logiciel (DEV) d'une part, l’administrateur de systèmes et d'architectures (OPS) d'autre part. 
 
 
 ## Aspect Développement : 
@@ -9,13 +9,13 @@ Le développement de l'application se déroule en équipe .
 
 ## Tests automatisés : 
 
-Nous effectuons des tests automatiser à l'aide du Git Action , pour l'instant nous avons des tests unitaires et d'intégration qui sont testé à chaque push sur le github
+Nous effectuons des tests automatisés à l'aide du Git Action , pour l'instant nous avons des tests unitaires et d'intégration qui sont testé à chaque push sur le github
 
 ## Aspect OPS : 
 
 Le déploiement de u backend s'effectue sous conteneurs docker.
 
-## Test et déploiement automatiser : 
+## Test et déploiement automatisé : 
 
 [Git actions](https://github.com/miguel-antoons/projet-integration/blob/develop/.github/workflows/unittest.yml)
 
