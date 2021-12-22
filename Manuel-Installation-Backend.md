@@ -1,4 +1,4 @@
-## Flask local : 
+## FLASK en local : 
 
 ### Mise en place du backend en local
 
