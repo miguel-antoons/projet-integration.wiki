@@ -99,8 +99,6 @@
 ## **Installation**
 
 * [Manuel Backend](https://github.com/miguel-antoons/projet-integration/wiki/Manuel-Installation-Backend)
-* [Manuel Android](https://github.com/miguel-antoons/projet-integration/wiki/Manuel-Installation-Android)
-* [Manuel MongoDB](https://github.com/miguel-antoons/projet-integration/wiki/Manuel-Installation-MongoDb)
 
 ## **Résumés personnels**
 
