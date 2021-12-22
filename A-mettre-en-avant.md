@@ -20,7 +20,8 @@ Nous tenons à mettre en avant la **rigueur** apportée au framework SCRUM lors 
 
 Les `Pull Request` permettent d'informer les autres des modifications que nous avons apportées à une branche. Une fois qu'une pull request est ouverte, on peut discuter et examiner les modifications potentielles avec les développeurs/collaborateurs et ajouter des commits de suivi avant que les modifications ne soient fusionnées dans la branche de base. Ceci permet donc d'avoir un oeil sur les modifications faites par chacun avant que celles-ci soient merge sur la branche develop.
 
-> **En pratique**
+> **En pratique :**  
+
 Il ne s'agissait plus uniquement de faire un `git add .` , `git commit -m " "` et `git push` comme en BAC 2. Toute une procédure était de mise afin que la pull request puisse être créée et reviewée par les autres membres du groupe. Le reviewer a accès à tous les fichiers et toutes les modifications qui ont été effectuées, ainsi il vérifie si aucune erreur a été commise. Si des erreurs sont détectées, le reviewer refuse le merge de la branche sur develop.
 
 > **La procédure à suivre afin de créer la pull review :**
