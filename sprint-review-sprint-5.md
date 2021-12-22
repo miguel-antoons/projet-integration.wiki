@@ -2,7 +2,7 @@
 
 **Responsable :** Alexis Lapraille      
 **Date & Heure :** 10/12/2021 16h30          
-**Lieux :** En ligne, Discord          
+**Lieu :** En ligne, Discord          
 **Absents :** Tout le monde était présent         
 
 ## Éléments présentés
