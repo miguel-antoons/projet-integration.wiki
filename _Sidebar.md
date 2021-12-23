@@ -1,5 +1,6 @@
 * [Home](https://github.com/miguel-antoons/projet-integration/wiki)
 * [Installation application](https://github.com/miguel-antoons/projet-integration/wiki/installation)
+* [Vidéo SmartFridge]( https://youtu.be/oAOlOZdKw2w)
 
 ## **Ressources**
 
