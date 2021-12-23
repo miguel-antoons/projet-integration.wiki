@@ -24,24 +24,6 @@ Voici les différents aspects Green IT de SmartFridge :
 > * Le serveur utilise seulement des services et programmes utiles au bon fonctionnement de l'application
 
 Nous nous sommes aussi basée sur Echelle de Lansink pour savoir quels déchets numériques notre application produite.
-
----
-
-> **Brouillon / idées :**
-- Utilisation Raspberry ( moindre consommation )
-- Vérification du temps pendant lequel la lumière est allumée
-- la température du frigo 
-- pas beaucoup pas beaucoup image , peu échange de données , 
-- données enregistrer son strictement néccesaires , utilisaterus peut supprimer ses données
-- 1 serveur pour 3 services , avec le strics minimums au fonctionnement de l'apps
-échelle lansink
-
-```
-pas beaucoup image , peut échange de données , 
-
-ANDROID : 
-pas distraction , pas animation , apps sttaiques , image et bouton légendér , bon contraste , pas délai expiration formulaire , content description pour image et icone , des textes néccésaire
-ajouter des textes description et ```
    
 
 
