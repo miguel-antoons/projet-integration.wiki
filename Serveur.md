@@ -31,10 +31,10 @@ _3. Utiliser la plus grande gamme de symboles et de caractères possibles_ <br>
 _4. Éviter l’emploi de mots communs_ <br>
 _5. Limitation temporelle des connexions(Fail2Ban)_ 
 
-### Attaque sur un port non-utilisé :
+### Attaque sur un port non utilisé :
 
 Durant la configuration du VPS nous utilisons différents services qui nécessitent l'utilisation de ports spécifiques pour leurs utilisations.
-Les ports qui n'ont pas utilités devront être fermés afin d'éviter des attaques sur ces ports non-utiliser.
+Les ports qui n'ont pas utilités devront être fermés afin d'éviter des attaques sur ces ports non utiliser.
 
 **Solutions :**
 
